@@ -1,0 +1,7 @@
+repository = "https://github.com/sj96/gauge-open-idea-plugin"
+suggest = ["env/default/default.properties"]
+
+[[versions]]
+version = "0.9.0"
+package = "https://github.com/sj96/gauge-open-idea-plugin/releases/download/v0.9.0/sj96.gauge-0.9.0.oiplugin"
+sha256 = "c4d2d6bc83f8008bd538b8b52525d47e8e94c8b3a5da151731aa02d1312d58a3"
