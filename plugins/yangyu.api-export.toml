@@ -5,3 +5,8 @@ suggest = ["pom.xml", "build.gradle", "build.gradle.kts"]
 version = "0.8.1"
 package = "https://github.com/YangYu10410/api-export/releases/download/v0.8.1/yangyu.api-export-0.8.1.oiplugin"
 sha256 = "19048c512335f8c6057f7c8b45ad924540a0c18027fa365d88fc2c38a6ced70f"
+
+[[versions]]
+version = "0.8.2"
+package = "https://github.com/YangYu10410/api-export/releases/download/v0.8.2/yangyu.api-export-0.8.2.oiplugin"
+sha256 = "1e65e94b6e9601ee4158fb0a35b2fdf5463860a11524dbed6999eccf995acac5"
