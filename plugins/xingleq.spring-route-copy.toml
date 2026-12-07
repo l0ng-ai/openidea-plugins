@@ -4,3 +4,8 @@ repository = "https://github.com/xingleq/openidea-spring-route-copy"
 version = "0.1.1"
 package = "https://github.com/xingleq/openidea-spring-route-copy/releases/download/v0.1.1/xingleq.spring-route-copy-0.1.1.oiplugin"
 sha256 = "6ae552ea817bf1d4a7579659e851089187f591315bcdfa0a8dcd5d1904a49224"
+
+[[versions]]
+version = "0.1.2"
+package = "https://github.com/xingleq/openidea-spring-route-copy/releases/download/v0.1.2/xingleq.spring-route-copy-0.1.2.oiplugin"
+sha256 = "ffdfd46800fb89985e02fe194ccff626f13e863196ceff990dc821ba973c3b1a"
