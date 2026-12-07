@@ -1,0 +1,7 @@
+repository = "https://github.com/muyiluop/openidea-plugins/tree/main/plugins/jvm-default-parameters"
+suggest = ["pom.xml", "build.gradle", "build.gradle.kts"]
+
+[[versions]]
+version = "0.7.0"
+package = "https://github.com/muyiluop/openidea-plugins/releases/download/jvm-default-parameters-v0.7.0/muyiluop.jvm-default-parameters-0.7.0.oiplugin"
+sha256 = "197d181b6ee3b25fc9d27ca3b5fa333cdbd004cec6cddad5946b80741494dcd9"
