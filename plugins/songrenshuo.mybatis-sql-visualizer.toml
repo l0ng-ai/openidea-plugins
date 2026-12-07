@@ -4,4 +4,4 @@ suggest = ["pom.xml", "build.gradle", "build.gradle.kts"]
 [[versions]]
 version = "2026.12.7"
 package = "https://github.com/SongRenShuo/openidea-mybatis-sql-visualizer/releases/download/2026.12.7/songrenshuo.mybatis-sql-visualizer-2026.12.7.oiplugin"
-sha256 = "eb05c6cebb127d29c10566a3a68115267d7efd6bb9b367ca355197ea2ed5425b"
+sha256 = "f529895f3390ab4fe1b7d364fbdec7aada11a1cb0728505ade18076ade2bd000"
