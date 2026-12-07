@@ -1,0 +1,6 @@
+repository = "https://github.com/muutot/openidea-pr-review-lens"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/muutot/openidea-pr-review-lens/releases/download/v0.1.0/muutot.pr-review-lens-0.1.0.oiplugin"
+sha256 = "7ef93d56e7465d927477e9d9a16fc62728130fbac72a394455fb4d5a7c0f080e"
