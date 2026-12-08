@@ -1,0 +1,6 @@
+repository = "https://github.com/xxkatt/openidea-turbo-console-log"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/xxkatt/openidea-turbo-console-log/releases/download/v0.1.0/xxkatt.turbo-console-log-0.1.0.oiplugin"
+sha256 = "a0b501c489f768212e11149d4894e1470f46d9cc75ad85ec8af9fa35b9e1f560"
