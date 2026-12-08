@@ -1,0 +1,7 @@
+repository = "https://github.com/siriusfreak/gleisdreieck"
+suggest = ["MODULE.bazel", "WORKSPACE", "WORKSPACE.bazel", "WORKSPACE.bzlmod", ".bazelversion", ".bazelproject"]
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/siriusfreak/gleisdreieck/releases/download/v0.1.0/gleisdreieck.bazel-0.1.0.oiplugin"
+sha256 = "2550666dc49d010973e6273b355b3c353d82846df295d0bcc0690b6c60922bd6"
