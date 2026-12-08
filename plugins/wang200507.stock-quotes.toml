@@ -9,3 +9,8 @@ sha256 = "f3a79ebc816d14bccd6ac454acc09608ac168904a0ec34969ca1795dc35afc52"
 version = "0.2.2"
 package = "https://github.com/wang200507/openidea-stock-quotes/releases/download/v0.2.2/wang200507.stock-quotes-0.2.2.oiplugin"
 sha256 = "b68a87f142aa28cc98528af81c84d2acf677c33984ffb59f60aecabea9940c51"
+
+[[versions]]
+version = "0.2.3"
+package = "https://github.com/wang200507/openidea-stock-quotes/releases/download/v0.2.3/wang200507.stock-quotes-0.2.3.oiplugin"
+sha256 = "6d56a485382f36e5c3516bfe3987f53ba8d94d1f1778886fd6f00d2fb4370c7c"
