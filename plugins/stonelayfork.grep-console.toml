@@ -1,11 +1,11 @@
-repository = "https://github.com/stonelayfork/grep-console"
+repository = "https://github.com/stonelayfolk/grep-console"
 
 [[versions]]
 version = "0.1.1"
-package = "https://github.com/stonelayfork/grep-console/releases/download/v0.1.1/stonelayfork.grep-console.0.1.1.oiplugin"
-sha256 = "1aaed01525c8949348a428b8ebb9cf7eb2431ae1634c5880332e3c7ca22ccc4f"
+package = "https://github.com/stonelayfolk/grep-console/releases/download/v0.1.1/stonelayfork.grep-console.0.1.1.oiplugin"
+sha256 = "3ad16f664dddc999ad17b34f33fdae80517fab659f37458ff8be6b446dfe10c2"
 
 [[versions]]
 version = "0.1.0"
-package = "https://github.com/stonelayfork/grep-console/releases/download/v0.1.0/stonelayfork.grep-console.0.1.0.oiplugin"
+package = "https://github.com/stonelayfolk/grep-console/releases/download/v0.1.0/stonelayfork.grep-console.0.1.0.oiplugin"
 sha256 = "6ceefb1704d31ca1797bcc0cee250384254b3742fc12051fd1dfce4b877dc320"
