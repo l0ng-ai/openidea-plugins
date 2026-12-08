@@ -5,3 +5,8 @@ suggest = ["MODULE.bazel", "WORKSPACE", "WORKSPACE.bazel", "WORKSPACE.bzlmod", "
 version = "0.1.0"
 package = "https://github.com/siriusfreak/gleisdreieck/releases/download/v0.1.0/gleisdreieck.bazel-0.1.0.oiplugin"
 sha256 = "2550666dc49d010973e6273b355b3c353d82846df295d0bcc0690b6c60922bd6"
+
+[[versions]]
+version = "0.1.1"
+package = "https://github.com/siriusfreak/gleisdreieck/releases/download/v0.1.1/gleisdreieck.bazel-0.1.1.oiplugin"
+sha256 = "5dc2968d2eedc37ac79b0407a48c6169d69fdae53219edf47b289e513b19f63e"
