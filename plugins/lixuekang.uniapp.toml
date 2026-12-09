@@ -1,0 +1,7 @@
+repository = "https://github.com/xuekangli/uniapp-support"
+suggest = ["pages.json", "src/pages.json"]
+
+[[versions]]
+version = "0.1.7"
+package = "https://github.com/xuekangli/uniapp-support/releases/download/v0.1.7/lixuekang.uniapp-0.1.7.oiplugin"
+sha256 = "1852ba81e492a33262c1640e0aa265800cabb87e23d982bf9b24fc3a4012b206"
