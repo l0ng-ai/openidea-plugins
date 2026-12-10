@@ -1,0 +1,6 @@
+repository = "https://github.com/linhaogit/xcode-theme"
+
+[[versions]]
+version = "1.0.0"
+package = "https://github.com/linhaogit/xcode-theme/releases/download/v1.0.0/linhaogit.xcode-theme-1.0.0.oiplugin"
+sha256 = "b9a7f4ba59ae56a691ab73de774262b507777acd5c13c00869ba947839300c18"
