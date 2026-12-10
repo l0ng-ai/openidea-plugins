@@ -1,0 +1,7 @@
+repository = "https://github.com/lukashornych/openidea-hole-plugin"
+suggest = [".hole/settings.json"]
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/lukashornych/openidea-hole-plugin/releases/download/v0.1.0/lukashornych.hole-0.1.0.oiplugin"
+sha256 = "c4024de1b5ab7dd25d40909638a0347663ff55c5b4e479636683d962bf1aaa59"
