@@ -1,0 +1,6 @@
+repository = "https://github.com/defimore/openidea-crypto-price"
+
+[[versions]]
+version = "0.1.1"
+package = "https://github.com/defimore/openidea-crypto-price/releases/download/v0.1.1/zry.crypto-price-0.1.1.oiplugin"
+sha256 = "4ddbfaf637bd3a2301bebbc9cdb9ffa776fd21935490c59a17d4e7a932bf5247"
