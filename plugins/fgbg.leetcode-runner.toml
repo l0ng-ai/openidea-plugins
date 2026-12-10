@@ -14,3 +14,8 @@ sha256 = "dc772a2cca08dc723457b442177509398ea6bf99085ef1f6332463412106efc4"
 version = "0.1.4"
 package = "https://github.com/xuhuafeifei/leetcode-runner-rust/releases/download/v0.1.4/fgbg.leetcode-runner-0.1.4.oiplugin"
 sha256 = "24c3f0c2dbdf4510ae6b28a6ec461e208cdef501db0a74aa3bb945eafeb7338f"
+
+[[versions]]
+version = "0.1.6"
+package = "https://github.com/xuhuafeifei/leetcode-runner-rust/releases/download/v0.1.6/fgbg.leetcode-runner-0.1.6.oiplugin"
+sha256 = "9ce0f149dbdb4f4f280e5d0173012e1fd9129c55928af5ccf7d6f07b049258a0"
