@@ -2,6 +2,6 @@ repository = "https://github.com/wjw-gavin/openidea-kit"
 suggest = ["package.json"]
 
 [[versions]]
-version = "0.1.1"
-package = "https://github.com/wjw-gavin/openidea-kit/releases/download/npm-version-hover-v0.1.1/wjw-gavin.npm-version-hover-0.1.1.oiplugin"
-sha256 = "31f188fbc5be840db037dec6ad9b5e8ca39a22e1484a516eef45f6a19a007d42"
+version = "0.1.2"
+package = "https://github.com/wjw-gavin/openidea-kit/releases/download/npm-version-hover-v0.1.2/wjw-gavin.npm-version-hover-0.1.2.oiplugin"
+sha256 = "00716c402b40c805193f6dcfb1b9813c471fa35e961d0c9660dfb3af8f9bb1b5"
