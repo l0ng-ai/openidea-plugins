@@ -16,6 +16,6 @@ package = "https://github.com/rakmaster/claudesurf/releases/download/v0.2.0/rakm
 sha256 = "c2757bcac464e4c8cbe371ef4ae94377c8774ef30bd4206c8306e7e3eb3fd243"
 
 [[versions]]
-version = "0.2.1"
-package = "https://github.com/rakmaster/claudesurf/releases/download/v0.2.1/rakmaster.claudesurf-0.2.1.oiplugin"
-sha256 = "5c0f9354318b24499742fb037a922548ae338bc57744fe516d880a17bbc55732"
+version = "0.2.2"
+package = "https://github.com/rakmaster/claudesurf/releases/download/v0.2.2/rakmaster.claudesurf-0.2.2.oiplugin"
+sha256 = "659e75575811e6c0b16158cf1e6b88d5a437dfcc1ffb55f763723fd11cb67d78"
