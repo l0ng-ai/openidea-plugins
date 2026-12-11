@@ -1,0 +1,7 @@
+repository = "https://github.com/treedeepc/oidea-code-atlas"
+suggest = ["Cargo.toml", "Cargo.lock"]
+
+[[versions]]
+version = "0.1.11"
+package = "https://github.com/treedeepc/oidea-code-atlas/releases/download/v0.1.11/treedeep.atlas-0.1.11.oiplugin"
+sha256 = "f2b293ba0c74094756266b7cd04f8494c99c20123d1fc4d95e6546e4705bc012"
