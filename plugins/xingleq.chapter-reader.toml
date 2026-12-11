@@ -4,3 +4,9 @@ repository = "https://github.com/xingleq/openidea-moyu-reader"
 version = "0.3.2"
 package = "https://github.com/xingleq/openidea-moyu-reader/releases/download/v0.3.2/xingleq.chapter-reader-0.3.2.oiplugin"
 sha256 = "fb546136f073192e52c09325be99c7a98804a8f7996a786e6bb3ff81ce1bd6cc"
+
+
+[[versions]]
+version = "0.4.1"
+package = "https://github.com/xingleq/openidea-moyu-reader/releases/download/v0.4.1/xingleq.chapter-reader-0.4.1.oiplugin"
+sha256 = "cdcb1530fac14a142c5cad8e7e8de50c68e6bfb3c8304a02dd4b4d0529e31a33"
