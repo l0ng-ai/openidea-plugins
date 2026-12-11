@@ -1,0 +1,6 @@
+repository = "https://github.com/MyrQv0x/openidea-tokyo-night"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/MyrQv0x/openidea-tokyo-night/releases/download/v0.1.0/myrqv0x.tokyo-night-0.1.0.oiplugin"
+sha256 = "df8fdf2a4cbba8081db3dc83fc4da01f45cf2b0d1e50c24b586fdccbf9547948"
