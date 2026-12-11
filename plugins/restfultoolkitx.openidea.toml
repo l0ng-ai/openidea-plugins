@@ -1,0 +1,6 @@
+repository = "https://github.com/startones/RestfulToolkitX-OpenIDEA"
+
+[[versions]]
+version = "0.1.1"
+package = "https://github.com/startones/RestfulToolkitX-OpenIDEA/releases/download/v0.1.1/restfultoolkitx.openidea-0.1.1.oiplugin"
+sha256 = "e2a9cb4b6a33ec34b326f976630c7d1c6e817508c9eacd32571eb740983bb023"
