@@ -1,0 +1,1 @@
+Register zry.stock-price 0.1.9
