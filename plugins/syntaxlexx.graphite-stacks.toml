@@ -1,0 +1,6 @@
+repository = "https://github.com/syntaxlexx/openidea-graphite"
+
+[[versions]]
+version = "0.2.15"
+package = "https://github.com/syntaxlexx/openidea-graphite/releases/download/v0.2.15/syntaxlexx.graphite-stacks-0.2.15.oiplugin"
+sha256 = "c7af37919e4afc29c2867e7de1e2eabfbdafced0471137529c62d0bea1b62055"
