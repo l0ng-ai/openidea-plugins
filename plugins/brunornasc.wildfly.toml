@@ -4,3 +4,8 @@ repository = "https://github.com/brunornasc/openidea-wildfly-plugin"
 version = "0.1.0"
 package = "https://github.com/brunornasc/openidea-wildfly-plugin/releases/download/v0.1.0/brunornasc.wildfly-0.1.0.oiplugin"
 sha256 = "7c1f0b3619dfa01c4a31a6d95cdbac755960dadf132c69ccce252b1a1206b594"
+
+[[versions]]
+version = "0.2.0"
+package = "https://github.com/brunornasc/openidea-wildfly-plugin/releases/download/v0.2.0/brunornasc.wildfly-0.2.0.oiplugin"
+sha256 = "8cf6dccbeec087a3c9b3824e8d2c4c94070bb1c5281c5725e4206bcd6f82d20b"
