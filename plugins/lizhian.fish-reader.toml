@@ -1,0 +1,6 @@
+repository = "https://github.com/lizhian/openidea-fish-reader"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/lizhian/openidea-fish-reader/releases/download/v0.1.0/lizhian.fish-reader-0.1.0.oiplugin"
+sha256 = "6f3665a48e8c07cc4c12900845d12b33aead0259a810307eba3c8d42dc587db7"
