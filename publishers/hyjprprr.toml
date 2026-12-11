@@ -1,0 +1,6 @@
+# Copy to l0ng-ai/openidea-plugins: publishers/hyjprprr.toml
+name = "hyjprprr"
+owners = ["hyjprprr"]
+# Replace with the public key printed by: openidea-plugin keygen hyjprprr.key
+keys = ["UyHz9P4oJiLitCRnxIBOPxk6tUA8TNrBq94Lu+GIR/g="]
+revoked-keys = []

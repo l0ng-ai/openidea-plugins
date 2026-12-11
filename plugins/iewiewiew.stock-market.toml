@@ -1,0 +1,11 @@
+repository = "https://github.com/iewiewiew/extensions"
+
+[[versions]]
+version = "0.0.1"
+package = "https://github.com/iewiewiew/extensions/releases/download/v1.0.0/iewiewiew.stock-market-0.0.1.oiplugin"
+sha256 = "d54905b09246489fb8787365ebcee1841810bde5bd40c95175befef6855a5c88"
+
+[[versions]]
+version = "0.0.2"
+package = "https://github.com/iewiewiew/extensions/releases/download/openidea-stock-market-v0.0.2/iewiewiew.stock-market-0.0.2.oiplugin"
+sha256 = "3ed73a98ef73a552896bed84cdd7e9876e9f1977d0c0b9766d6fd7392cd6f91a"

@@ -1,0 +1,6 @@
+repository = "https://github.com/wildcatDownstairs/openidea-ios-assets"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/wildcatDownstairs/openidea-ios-assets/releases/download/v0.1.0/wildcatdownstairs.ios-assets-0.1.0.oiplugin"
+sha256 = "9ad5028a33007402ad160fbb87995c5cfaad06c277d5f0fb8720a96658c45b55"

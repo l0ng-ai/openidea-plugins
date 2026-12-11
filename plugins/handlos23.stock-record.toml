@@ -1,0 +1,11 @@
+repository = "https://github.com/handlos23/openidea-stock-record"
+
+[[versions]]
+version = "1.0.0"
+package = "https://github.com/handlos23/openidea-stock-record/releases/download/v1.0.0/handlos23.stock-record-1.0.0.oiplugin"
+sha256 = "63ffb1eeb0090d3fff1e0eb8069cc8bc0c58232040ce06ead54fcc1f48be027a"
+
+[[versions]]
+version = "1.0.1"
+package = "https://github.com/handlos23/openidea-stock-record/releases/download/v1.0.1/handlos23.stock-record-1.0.1.oiplugin"
+sha256 = "9df65c5500aae29d90dd254fdd8283d117cddb1698e106a7ff8b00c54c2c66f0"

@@ -24,3 +24,8 @@ sha256 = "06b2ecdafa9e7a2e2edaba93b85dbeb2ce280bfcde6a1051fa6729f3a3231b90"
 version = "0.7.4"
 package = "https://github.com/resetmylife/openidea-vibing-reading/releases/download/v0.7.4/coder.vibing-reading-0.7.4.oiplugin"
 sha256 = "d1674afe084aca4daeb001bc3d5def35a04d331cf86be97c344ba15d6fbc3180"
+
+[[versions]]
+version = "0.7.5"
+package = "https://github.com/resetmylife/openidea-vibing-reading/releases/download/v0.7.5/coder.vibing-reading-0.7.5.oiplugin"
+sha256 = "d13aeb848ed70edbc23810a65f533f0be281a6f603d79e1850ed923fb5f81a70"

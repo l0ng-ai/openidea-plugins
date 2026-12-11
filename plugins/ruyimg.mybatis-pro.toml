@@ -1,0 +1,40 @@
+repository = "https://github.com/RuyimgByCN/openidea-mybatis-pro"
+suggest = [
+  "pom.xml",
+  "build.gradle",
+  "build.gradle.kts",
+  "src/main/resources/mybatis-config.xml",
+  "src/main/resources/application.yml",
+  "src/main/resources/application.yaml",
+  "src/main/resources/application.properties",
+]
+
+[[versions]]
+version = "0.5.4"
+package = "https://github.com/RuyimgByCN/openidea-mybatis-pro/releases/download/v0.5.4/ruyimg.mybatis-pro-0.5.4.oiplugin"
+sha256 = "0950f11b1c831e28ea3792411705266ac90cb8026014351dcda99fe6828be778"
+
+[[versions]]
+version = "0.5.7"
+package = "https://github.com/RuyimgByCN/openidea-mybatis-pro/releases/download/v0.5.7/ruyimg.mybatis-pro-0.5.7.oiplugin"
+sha256 = "24ce44bace069673668d8a334003ec06d989e2ae51ce86519d6d79a73b7f032d"
+
+[[versions]]
+version = "0.5.8"
+package = "https://github.com/RuyimgByCN/openidea-mybatis-pro/releases/download/v0.5.8/ruyimg.mybatis-pro-0.5.8.oiplugin"
+sha256 = "7ae19f43ce1863dff6873193b126a558b07c90cf9931dfc7bc7f585c97fb0dd5"
+
+[[versions]]
+version = "0.6.1"
+package = "https://github.com/RuyimgByCN/openidea-mybatis-pro/releases/download/v0.6.1/ruyimg.mybatis-pro-0.6.1.oiplugin"
+sha256 = "d2954e4f24018425553076425092e54f47c5cda1d4f251de6d61cbd6929f3dd7"
+
+[[versions]]
+version = "0.6.2"
+package = "https://github.com/RuyimgByCN/openidea-mybatis-pro/releases/download/v0.6.2/ruyimg.mybatis-pro-0.6.2.oiplugin"
+sha256 = "392d44c1f858118ab89860e293f29f664da86b2f364b37d40055aab8b3cad5e0"
+
+[[versions]]
+version = "0.6.3"
+package = "https://github.com/RuyimgByCN/openidea-mybatis-pro/releases/download/v0.6.3/ruyimg.mybatis-pro-0.6.3.oiplugin"
+sha256 = "eb2e62c4cc2cdcab43caf2753e2dddf4e4a4b5ae4652ce6e2034a4863377adb9"

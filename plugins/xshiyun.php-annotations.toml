@@ -1,0 +1,6 @@
+repository = "https://github.com/xshiyun/PHP-Annotations-for-OpenIDEA"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/xshiyun/PHP-Annotations-for-OpenIDEA/releases/download/v0.1.0/xshiyun.php-annotations-0.1.0.oiplugin"
+sha256 = "2aeb36ac39c327cc9bda9668339a23a5eb244716f274207cc410ab3ee54f9272"

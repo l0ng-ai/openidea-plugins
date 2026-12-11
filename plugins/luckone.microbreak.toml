@@ -1,0 +1,11 @@
+repository = "https://github.com/13989182073/openidea-microbreak"
+
+[[versions]]
+version = "1.0.0"
+package = "https://github.com/13989182073/openidea-microbreak/releases/download/v1.0.0/luckone.microbreak-1.0.0.oiplugin"
+sha256 = "8d05ec5f0b3f057969c8ec18cbfdd82137279ed8588245fa4c354d426db79648"
+
+[[versions]]
+version = "1.0.1"
+package = "https://github.com/13989182073/openidea-microbreak/releases/download/v1.0.1/luckone.microbreak-1.0.1.oiplugin"
+sha256 = "c4251ce24de9cbf69209f4f40e6a9ce4b3684d83583c7305eba337642f48759f"

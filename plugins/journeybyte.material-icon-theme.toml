@@ -1,0 +1,6 @@
+repository = "https://github.com/journeybyte/openidea-material-icon-theme"
+
+[[versions]]
+version = "5.40.1"
+package = "https://github.com/journeybyte/openidea-material-icon-theme/releases/download/v5.40.1/journeybyte.material-icon-theme-5.40.1.oiplugin"
+sha256 = "a9a9e2e7bbf897f4df20d5b9aa8544295e135b3f1006f80cfd0cae0f46073725"

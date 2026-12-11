@@ -15,3 +15,8 @@ sha256 = "2b7aeef4bedb018158915f095a7a751ac7d6a05a330352578a16936d6354d1c9"
 version = "0.1.10"
 package = "https://github.com/qigao/slates-openidea/releases/download/v0.1.10/qigao.slate-0.1.10-signed.oiplugin"
 sha256 = "8ca614714597b3464e0e5234db75b562495a723bfe8043effca0d2780dc97376"
+
+[[versions]]
+version = "0.1.11"
+package = "https://github.com/qigao/slates-openidea/releases/download/v0.1.11/qigao.slate-0.1.11-signed.oiplugin"
+sha256 = "be2e21d0874bdf45bf9571e9f4349ca4bb520590c032f6b204e13378c4f37944"

@@ -9,3 +9,8 @@ sha256 = "40e26dd8cc695d58dcb5d5ab50474b334b8510f1a69ccd1f71048ddbeafd6870"
 version = "1.1.0"
 package = "https://github.com/MrBoombastic/OpenIDEA-DiscordPresence/releases/download/v1.1.0/mrboombastic.discord-presence-1.1.0.oiplugin"
 sha256 = "2735abc4821f222896b8dc0b4e323737da4834b39c73c99f8a561a2cf796f2f1"
+
+[[versions]]
+version = "1.2.0"
+package = "https://github.com/MrBoombastic/OpenIDEA-DiscordPresence/releases/download/v1.2.0/mrboombastic.discord-presence-1.2.0.oiplugin"
+sha256 = "26e08db26ff19f8945069928f4e005be558cdee63ac9fb9157bf871c3bbe7107"

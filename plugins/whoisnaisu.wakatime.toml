@@ -1,0 +1,7 @@
+repository = "https://github.com/whoisnaisu/openidea-wakatime"
+suggest = [".wakatime-project"]
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/whoisnaisu/openidea-wakatime/releases/download/v0.1.0/whoisnaisu.wakatime-0.1.0.oiplugin"
+sha256 = "a4a1dd35eef7f35b94810b0f172816cb41d04120e24b01bae83fb9b5a7d0d9bc"

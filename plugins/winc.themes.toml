@@ -1,0 +1,11 @@
+repository = "https://github.com/Luffy17111/openidea-winc-themes"
+
+[[versions]]
+version = "0.2.720"
+package = "https://github.com/Luffy17111/openidea-winc-themes/releases/download/v0.2.720/winc.themes-0.2.720.oiplugin"
+sha256 = "39bba607352ab781ad1633a798b72f0f41a69a5db5228bade17ad8d0fa6bb04c"
+
+[[versions]]
+version = "0.2.719"
+package = "https://github.com/Luffy17111/openidea-winc-themes/releases/download/v0.2.719/winc.themes-0.2.719.oiplugin"
+sha256 = "f5acee5e7df58f09a3cdcc76975e608d3bf7687da602972274035533bb79ae98"

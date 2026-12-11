@@ -1,0 +1,6 @@
+repository = "https://github.com/sanyatuning/openidea-sonarlint"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/sanyatuning/openidea-sonarlint/releases/download/v0.1.0/sanyatuning.sonarlint-0.1.0.oiplugin"
+sha256 = "665598ef56aa228a86c505b7edbab70dc476b6d1c41bc77058e59b6a351cd4f3"

@@ -1,0 +1,4 @@
+name = "AiOne"
+owners = ["onekr-billy"]                 # GitHub accounts that may change these entries
+keys = ["0vuagGLRT6WBqg7e6bgXjg8DMGDd1l+Y/OM1qo6PJ7s="]            # add new keys here; older ones stay valid
+revoked-keys = []                  # keys whose packages must no longer install

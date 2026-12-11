@@ -9,3 +9,18 @@ sha256 = "99468b72dabca29f0be322af0db6497393e48cf76fb6f43f716222d72e96ed68"
 version = "0.2.0"
 package = "https://github.com/song-cc-rock/openidea-extra-icons/releases/download/v0.2.0/song-cc-rock.extra-icons-0.2.0.oiplugin"
 sha256 = "42f2432e0faa3eea6399c1416f4b50aa1ff2ac12a79f9c0a49191e7a1e468102"
+
+[[versions]]
+version = "0.3.0"
+package = "https://github.com/song-cc-rock/openidea-extra-icons/releases/download/v0.3.0/song-cc-rock.extra-icons-0.3.0.oiplugin"
+sha256 = "7390a5ead41aa4ccda63a396535412e9e8b0b73f1cda6c204ceb120973f3fa5c"
+
+[[versions]]
+version = "0.4.0"
+package = "https://github.com/song-cc-rock/openidea-extra-icons/releases/download/v0.4.0/song-cc-rock.extra-icons-0.4.0.oiplugin"
+sha256 = "c016fca3ac88125c7ef291ccef56ea0e187109f4cb767a277285d94e9c33674e"
+
+[[versions]]
+version = "0.4.1"
+package = "https://github.com/song-cc-rock/openidea-extra-icons/releases/download/v0.4.1/song-cc-rock.extra-icons-0.4.1.oiplugin"
+sha256 = "af9aed188c81966da0ae7c325e7188ebf184b3b07a8cd2ab1f68bd9bdb88b7d8"

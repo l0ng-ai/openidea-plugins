@@ -1,0 +1,6 @@
+repository = "https://github.com/shuimo0413/openIDEA-FastTAB"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/shuimo0413/openIDEA-FastTAB/releases/download/v0.1.0/shuimo0413.fast-tab-0.1.0.oiplugin"
+sha256 = "1cf4824d972458de7520c7ed655bc07f97873c90223631dd4e78faac8dc064de"

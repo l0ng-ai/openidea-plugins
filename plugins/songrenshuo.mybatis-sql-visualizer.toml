@@ -1,0 +1,18 @@
+repository = "https://github.com/SongRenShuo/openidea-mybatis-sql-visualizer"
+suggest = ["pom.xml", "build.gradle", "build.gradle.kts"]
+
+[[versions]]
+version = "2026.12.7"
+package = "https://github.com/SongRenShuo/openidea-mybatis-sql-visualizer/releases/download/2026.12.7/songrenshuo.mybatis-sql-visualizer-2026.12.7.oiplugin"
+sha256 = "f529895f3390ab4fe1b7d364fbdec7aada11a1cb0728505ade18076ade2bd000"
+
+# 2026-12-08：正式版 `2026.12.8` 双端发布。本轮修的是发行链：市场索引条目的 `digest` 一直填的是
+# 发行包的 sha256，而宿主装包时比对的是「清单声明文件集」的内容摘要（`package_digest`），两者不等
+# 就整包拒收（`the download does not match the marketplace's entry`），已装的插件还会被移出安装目录。
+# 本版把索引 digest 按内容摘要回填，并补了算它的工具与两道守卫（digest 不得等于 sha256、条目能力集
+# 必须等于清单）。插件代码与能力面未变，升级不需要重新授权。
+# 验证：CI 自报 == GitHub 资产 == Gitee 资产，sha256 取这一轮的资产值；两端下载后实算同值。
+[[versions]]
+version = "2026.12.8"
+package = "https://github.com/SongRenShuo/openidea-mybatis-sql-visualizer/releases/download/2026.12.8/songrenshuo.mybatis-sql-visualizer-2026.12.8.oiplugin"
+sha256 = "2ac977adcb7cbb4bbeb76997b0f04e0e7da7e5abad130ff906576898f88fe428"

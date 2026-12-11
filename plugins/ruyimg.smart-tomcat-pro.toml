@@ -1,0 +1,25 @@
+repository = "https://github.com/RuyimgByCN/openidea-smart-tomcat-pro"
+suggest = [
+  "src/main/webapp/WEB-INF/web.xml",
+  "WebContent/WEB-INF/web.xml",
+  "web/WEB-INF/web.xml",
+  "webapp/WEB-INF/web.xml",
+  "pom.xml",
+  "build.gradle",
+  "build.gradle.kts",
+]
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/RuyimgByCN/openidea-smart-tomcat-pro/releases/download/v0.1.0/ruyimg.smart-tomcat-pro-0.1.0.oiplugin"
+sha256 = "355e84af2cf2d5714ec15271834dfa6f72fe98befef56658ba0de86b6e368c28"
+
+[[versions]]
+version = "0.2.0"
+package = "https://github.com/RuyimgByCN/openidea-smart-tomcat-pro/releases/download/v0.2.0/ruyimg.smart-tomcat-pro-0.2.0.oiplugin"
+sha256 = "cbc01ebd208d7dc97d6e8de19f161dc43441b8d54967dcb83f8afc0321fb0890"
+
+[[versions]]
+version = "0.3.1"
+package = "https://github.com/RuyimgByCN/openidea-smart-tomcat-pro/releases/download/v0.3.1/ruyimg.smart-tomcat-pro-0.3.1.oiplugin"
+sha256 = "760f6108e66b6e0fd7922fe608f555ecf0e951b194c72b8f084631a97236e230"

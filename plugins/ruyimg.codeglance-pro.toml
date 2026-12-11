@@ -4,3 +4,8 @@ repository = "https://github.com/RuyimgByCN/openidea-codeglance-pro"
 version = "0.1.0"
 package = "https://github.com/RuyimgByCN/openidea-codeglance-pro/releases/download/v0.1.0/ruyimg.codeglance-pro-0.1.0.oiplugin"
 sha256 = "6ddba043a440908e067dee8b8c2ee27c7ba18a3084ee6750659a6086f76ec836"
+
+[[versions]]
+version = "0.2.1"
+package = "https://github.com/RuyimgByCN/openidea-codeglance-pro/releases/download/v0.2.1/ruyimg.codeglance-pro-0.2.1.oiplugin"
+sha256 = "4bfccf15cfea7616f5815de61dcb5d73fffb4b0e1ca9675aa7adfc7eef88be70"

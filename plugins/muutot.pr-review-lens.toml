@@ -1,0 +1,16 @@
+repository = "https://github.com/muutot/openidea-pr-review-lens"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/muutot/openidea-pr-review-lens/releases/download/v0.1.0/muutot.pr-review-lens-0.1.0.oiplugin"
+sha256 = "7ef93d56e7465d927477e9d9a16fc62728130fbac72a394455fb4d5a7c0f080e"
+
+[[versions]]
+version = "1.0.0"
+package = "https://github.com/muutot/openidea-pr-review-lens/releases/download/v1.0.0/muutot.pr-review-lens-1.0.0.oiplugin"
+sha256 = "ea1b33c5452efb8b2faf5bf393f049037750f34d7868950a78f5d277bdb31318"
+
+[[versions]]
+version = "1.0.1"
+package = "https://github.com/muutot/openidea-pr-review-lens/releases/download/v1.0.1/muutot.pr-review-lens-1.0.1.oiplugin"
+sha256 = "033746d526a67272a0d4b40ff34804485d0e6c3d7b0215a88a658b78aeaf7fdf"

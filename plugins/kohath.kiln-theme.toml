@@ -1,0 +1,10 @@
+repository = "https://github.com/A11Might/kiln-theme-openidea"
+
+# OpenIDEA port of danvega/kiln-theme v0.1.1 (MIT © Dan Vega): warm charcoal
+# and cream surfaces with a clay orange accent. Pure theme plugin — no code,
+# two themes with editor schemes, UI tokens re-mapped to OpenIDEA's native
+# theme system.
+[[versions]]
+version = "0.1.1"
+package = "https://github.com/A11Might/kiln-theme-openidea/releases/download/v0.1.1/kohath.kiln-theme-0.1.1.oiplugin"
+sha256 = "0c3aca1656d54dd7fbe7633f3296f8437f69bc7e8a71a8622b3d99b6ae792f5e"

@@ -1,0 +1,16 @@
+repository = "https://github.com/wang200507/openidea-stock-quotes"
+
+[[versions]]
+version = "0.2.0"
+package = "https://github.com/wang200507/openidea-stock-quotes/releases/download/v0.2.0/wang200507.stock-quotes-0.2.0.oiplugin"
+sha256 = "f3a79ebc816d14bccd6ac454acc09608ac168904a0ec34969ca1795dc35afc52"
+
+[[versions]]
+version = "0.2.2"
+package = "https://github.com/wang200507/openidea-stock-quotes/releases/download/v0.2.2/wang200507.stock-quotes-0.2.2.oiplugin"
+sha256 = "b68a87f142aa28cc98528af81c84d2acf677c33984ffb59f60aecabea9940c51"
+
+[[versions]]
+version = "0.2.3"
+package = "https://github.com/wang200507/openidea-stock-quotes/releases/download/v0.2.3/wang200507.stock-quotes-0.2.3.oiplugin"
+sha256 = "0f098471a6de074644a703109c87ad69ba2c563257a71114203be971fc6f4b99"

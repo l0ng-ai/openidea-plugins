@@ -5,3 +5,8 @@ suggest = ["pubspec.yaml"]
 version = "0.1.1"
 package = "https://github.com/xirf/openidea-flutter/releases/download/v0.1.1/xirf.flutter-0.1.1.oiplugin"
 sha256 = "8395284c5d370734b79269c61752db15eea698d994ca3e8f69beeed2194cd7df"
+
+[[versions]]
+version = "0.1.2"
+package = "https://github.com/xirf/openidea-flutter/releases/download/v0.1.2/xirf.flutter-0.1.2.oiplugin"
+sha256 = "7d213ee35337f21d57cfa33f6bb52a94a258ae7962fdc202a95522ad3c493540"

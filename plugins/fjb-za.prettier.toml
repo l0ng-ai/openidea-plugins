@@ -1,0 +1,7 @@
+repository = "https://github.com/FJB-ZA/openidea-prettier"
+suggest = [".prettierrc", ".prettierrc.json", ".prettierrc.js", ".prettierrc.cjs", ".prettierrc.mjs", ".prettierrc.yaml", "prettier.config.js", "prettier.config.mjs"]
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/FJB-ZA/openidea-prettier/releases/download/v0.1.0/fjb-za.prettier-0.1.0.oiplugin"
+sha256 = "22367acf5ec7401862fd17ad6a174906c523f88c8600d1d8d29b11f41616824d"

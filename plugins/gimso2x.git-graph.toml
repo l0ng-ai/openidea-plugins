@@ -1,0 +1,11 @@
+repository = "https://github.com/gimso2x/openidea-git-graph"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/gimso2x/openidea-git-graph/releases/download/v0.1.0/gimso2x.git-graph-0.1.0.oiplugin"
+sha256 = "933431281d11a3f8e57bd82b2818ecf51a6289beaa154bbe9bcc16406809bf54"
+
+[[versions]]
+version = "0.1.1"
+package = "https://github.com/gimso2x/openidea-git-graph/releases/download/v0.1.1/gimso2x.git-graph-0.1.1.oiplugin"
+sha256 = "7bca9e97cf76a4f91d41306a111e20464776815daba196ff6b5066c1724764d3"

@@ -9,3 +9,18 @@ sha256 = "c77d3cd1ec47732aad87a328992f70878425c16de69043119bc29a12493f99bd"
 version = "0.1.1"
 package = "https://github.com/wildcatDownstairs/openidea-ios-simulator/releases/download/v0.1.1/wildcatdownstairs.ios-simulator-0.1.1.oiplugin"
 sha256 = "52b165a11f521399f24187881fe8d0ea22538aaef1e119cda6fd0bcfeee3f0f0"
+
+[[versions]]
+version = "0.1.2"
+package = "https://github.com/wildcatDownstairs/openidea-ios-simulator/releases/download/v0.1.2/wildcatdownstairs.ios-simulator-0.1.2.oiplugin"
+sha256 = "4e759c6f4cd1370b23b0a4d8c3daa150c9b353c9866199524ebacf72655c7af3"
+
+[[versions]]
+version = "0.1.3"
+package = "https://github.com/wildcatDownstairs/openidea-ios-simulator/releases/download/v0.1.3/wildcatdownstairs.ios-simulator-0.1.3.oiplugin"
+sha256 = "ca026b03eee0dc106f9f9c13807eb3a2a5da5c644900b0f1e08e5883d3b87c9e"
+
+[[versions]]
+version = "0.1.4"
+package = "https://github.com/wildcatDownstairs/openidea-ios-simulator/releases/download/v0.1.4/wildcatdownstairs.ios-simulator-0.1.4.oiplugin"
+sha256 = "fa7eb64388e4200c52e1a5500952b7137c46a4ecf53f6917f5a3c4909878fd81"

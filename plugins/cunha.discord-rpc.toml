@@ -1,6 +1,16 @@
 repository = "https://github.com/MathCunha16/OpenIDEA-Discord-RCP"
 
 [[versions]]
+version = "0.5.1"
+package = "https://github.com/MathCunha16/OpenIDEA-Discord-RCP/releases/download/v0.5.1/cunha.discord-rpc-0.5.1.oiplugin"
+sha256 = "b78d969cbc45a2dcc174474571ffc8846dde66a659e3d884d220d88437b4d3e0"
+
+[[versions]]
+version = "0.5.0"
+package = "https://github.com/MathCunha16/OpenIDEA-Discord-Rcp/releases/download/v0.5.0/cunha.discord-rpc-0.5.0.oiplugin"
+sha256 = "cec92bcb20b3ce1d99bf4c8d9a9ff73492b84f032b55cf2e95fbdba04b446bcd"
+
+[[versions]]
 version = "0.4.1"
 package = "https://github.com/MathCunha16/OpenIDEA-Discord-Rcp/releases/download/v0.4.1/cunha.discord-rpc-0.4.1.oiplugin"
 sha256 = "4ad800f0390affd5b787724778519196d9afb97560fe838b724e10880fefc117"

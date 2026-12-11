@@ -4,3 +4,8 @@ repository = "https://github.com/wildcatDownstairs/openidea-ios-crashlog"
 version = "0.1.1"
 package = "https://github.com/wildcatDownstairs/openidea-ios-crashlog/releases/download/v0.1.1/wildcatdownstairs.ios-crashlog-0.1.1.oiplugin"
 sha256 = "a0dc3a149e3f57923509f92defe2e41770a2bf69378c3b9fa4964387e8f8135d"
+
+[[versions]]
+version = "0.1.2"
+package = "https://github.com/wildcatDownstairs/openidea-ios-crashlog/releases/download/v0.1.2/wildcatdownstairs.ios-crashlog-0.1.2.oiplugin"
+sha256 = "fb7607e2cdb99b07790c5ad0827ffd0da7c8552a835a1d542c5f2b83b815e14a"

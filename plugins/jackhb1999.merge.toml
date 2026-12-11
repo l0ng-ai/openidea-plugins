@@ -1,0 +1,44 @@
+repository = "https://github.com/jackhb1999/merge"
+
+# 0.2.1 is the first version listed here: it keeps the bytes of the working
+# file when a hunk is staged (a missing final newline stays missing, the CR of
+# a CRLF file survives) and treats `+++` and `---` inside a hunk as content.
+# The 0.2.0 release was never listed: it was withdrawn by the registry review.
+[[versions]]
+version = "0.2.1"
+package = "https://github.com/jackhb1999/merge/releases/download/v0.2.1/jackhb1999.merge-0.2.1.oiplugin"
+sha256 = "d401663801387d4a010676eae57ba602a7c25e1bea4b74c7cbc1e76a4dcc7ab6"
+
+# 0.2.2 keeps the page stable (no flicker), windows long diffs, shows one file
+# per tab, refreshes both file lists after git actions, and simplifies loading.
+[[versions]]
+version = "0.2.2"
+package = "https://github.com/jackhb1999/merge/releases/download/v0.2.2/jackhb1999.merge-0.2.2.oiplugin"
+sha256 = "47ac01e1cbb56243610663445e89537caa68463e00b17db811a93cd5c798cfe5"
+
+# 0.2.3 lists every worktree in the opened folder by relative path, closes
+# dropdowns after a choice, runs pull/push in a cancellable task, and reads
+# diffs once per section with a size guard. The published asset was replaced
+# to decode git-quoted UTF-8 path bytes before matching full diffs.
+[[versions]]
+version = "0.2.3"
+package = "https://github.com/jackhb1999/merge/releases/download/v0.2.3/jackhb1999.merge-0.2.3.oiplugin"
+sha256 = "d5f3032a2d931e0a230de7794033357c094110b3c03a6de9ec5105953595c5c8"
+
+# 0.2.4 makes the Refresh button and reopening the view re-read git status,
+# so a staged-then-edited file returns to the working area. It also decodes
+# git-quoted UTF-8 path bytes before matching files in a full diff.
+[[versions]]
+version = "0.2.4"
+package = "https://github.com/jackhb1999/merge/releases/download/v0.2.4/jackhb1999.merge-0.2.4.oiplugin"
+sha256 = "5ced3c63d756a6634167d7f7eb76a3d02668a61899278bc91c4ce0d99afffd6b"
+
+# 0.2.5 adds pull/push remote-branch selectors on the header line, refreshes
+# the working and staged files even when a git action times out, remembers each
+# choice per repository and local branch through host storage, and shows merge
+# conflicts in the working area with Accept remote / Use local actions. Push no
+# longer defaults to an unrelated remote branch such as main.
+[[versions]]
+version = "0.2.5"
+package = "https://github.com/jackhb1999/merge/releases/download/v0.2.5/jackhb1999.merge-0.2.5.oiplugin"
+sha256 = "551a1bdb8d99e7f1090a4c90073c5706ee7f0c9d2a0d53938e7ac882ed3d1ec8"

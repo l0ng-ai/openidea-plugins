@@ -78,7 +78,8 @@ suggest = ["pom.xml", "build.gradle.kts"]
 
 The marketplace shows the repository as the plugin's homepage when its
 manifest names none, and how often its packages were downloaded from the
-index release.
+index release, counting every version since it was listed: a new version
+doesn't start the count over.
 
 A new version is a pull request that adds a `[[versions]]` table. Keep the
 earlier ones: each version records the plugin API it needs (its

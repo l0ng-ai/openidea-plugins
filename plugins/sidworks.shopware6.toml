@@ -1,0 +1,17 @@
+repository = "https://github.com/sidworks-dev/openidea-plugin-shopware6"
+suggest = ["vendor/shopware/core/Kernel.php", "vendor/shopware/platform/src/Core/Kernel.php", ".config/shopware/lsp.yaml"]
+
+[[versions]]
+version = "0.2.3"
+package = "https://github.com/sidworks-dev/openidea-plugin-shopware6/releases/download/v0.2.3/sidworks.shopware6-0.2.3.oiplugin"
+sha256 = "0a2060ef5db6a51abe22aa10bbc4dac0ce55b1420023196769a9feb4ee3365d9"
+
+[[versions]]
+version = "0.2.4"
+package = "https://github.com/sidworks-dev/openidea-plugin-shopware6/releases/download/v0.2.4/sidworks.shopware6-0.2.4.oiplugin"
+sha256 = "83400929b24e0123def2faf7d8854127d82d13ed29dc57c23b6db0b0d7953cf8"
+
+[[versions]]
+version = "0.3.0"
+package = "https://github.com/sidworks-dev/openidea-plugin-shopware6/releases/download/v0.3.0/sidworks.shopware6-0.3.0.oiplugin"
+sha256 = "5833b0dfff16850cb9d427df9fd5d9bad4a718982e63853f4713cc3e74fd5574"

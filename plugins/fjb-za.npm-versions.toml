@@ -1,0 +1,7 @@
+repository = "https://github.com/FJB-ZA/openidea-npm-versions"
+suggest = ["package.json"]
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/FJB-ZA/openidea-npm-versions/releases/download/v0.1.0/fjb-za.npm-versions-0.1.0.oiplugin"
+sha256 = "8e0e42103dfd88245caeb55c0f527831ed6a58904e1b6ab59266d31315b089bc"

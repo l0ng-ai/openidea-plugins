@@ -14,3 +14,8 @@ sha256 = "246dfb8ff62c772febaf507c62058fc6cef2856f504bcf59bba89e978251dc05"
 version = "0.1.2"
 package = "https://github.com/efilatus/css-class-completion/releases/download/v0.1.2/efilatus.css-class-completion-0.1.2.oiplugin"
 sha256 = "e96bbe87852c3afcb6840a398b4b09c3d49116b7c850a4111e280bcf47f33247"
+
+[[versions]]
+version = "0.2.1"
+package = "https://github.com/efilatus/css-class-completion/releases/download/v0.2.1/efilatus.css-class-completion-0.2.1.oiplugin"
+sha256 = "fd7cbc986977df3fcc263462d844a94462bf98636a42c30ddc06ebee61730fa3"

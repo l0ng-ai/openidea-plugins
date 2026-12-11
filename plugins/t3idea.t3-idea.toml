@@ -1,0 +1,12 @@
+repository = "https://github.com/gaumondp/t3-idea"
+suggest = ["config/system/settings.php", "typo3conf/system/settings.php"]
+
+[[versions]]
+version = "0.1.1"
+package = "https://github.com/gaumondp/t3-idea/releases/download/v0.1.1/t3idea.t3-idea-0.1.1.oiplugin"
+sha256 = "ed38bc26a9c0575166b38ae08b3714a9aa2ff473893de73015f858c609bdf06b"
+
+[[versions]]
+version = "0.1.2"
+package = "https://github.com/gaumondp/t3-idea/releases/download/v0.1.2/t3idea.t3-idea-0.1.2.oiplugin"
+sha256 = "96812602eaaa962e964746f4376c84801541b4dcdb09ef31a42b438116aff985"

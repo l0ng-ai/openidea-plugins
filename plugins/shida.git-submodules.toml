@@ -1,0 +1,26 @@
+repository = "https://github.com/sdwchuang/openidea-plugin-git-submodules"
+
+[[versions]]
+version = "0.2.4"
+package = "https://github.com/sdwchuang/openidea-plugin-git-submodules/releases/download/v0.2.4/shida.git-submodules-0.2.4.oiplugin"
+sha256 = "2cf55d02df96dd90db5cd9e704abf41313f507e9e8d7e465981d00c6b6fcee6a"
+
+[[versions]]
+version = "0.2.3"
+package = "https://github.com/sdwchuang/openidea-plugin-git-submodules/releases/download/v0.2.3/shida.git-submodules-0.2.3.oiplugin"
+sha256 = "835a686dc307ef7ab3bc4b2beb2c7e6fc3106ce0055cf5f23e14071b59e4e3e7"
+
+[[versions]]
+version = "0.2.2"
+package = "https://github.com/sdwchuang/openidea-plugin-git-submodules/releases/download/v0.2.2/shida.git-submodules-0.2.2.oiplugin"
+sha256 = "4e1e57c15ecf1bdff46c41006b765df62d850092ed1db5f93c58853db1cf93db"
+
+[[versions]]
+version = "0.2.1"
+package = "https://github.com/sdwchuang/openidea-plugin-git-submodules/releases/download/v0.2.1/shida.git-submodules-0.2.1.oiplugin"
+sha256 = "0442c1db4e4a6339d4c64b87b111ad3c67ea9e3bd4aea09120c86c871acec401"
+
+[[versions]]
+version = "0.2.0"
+package = "https://github.com/sdwchuang/openidea-plugin-git-submodules/releases/download/v0.2.0/shida.git-submodules-0.2.0.oiplugin"
+sha256 = "8fd74f06ee8f354e40330c6e34dc188b392f3fd85931fc5c50ddc49457473096"

@@ -1,0 +1,7 @@
+repository = "https://github.com/saaak/openidea-builder-generator"
+suggest = ["pom.xml", "build.gradle", "build.gradle.kts"]
+
+[[versions]]
+version = "0.2.2"
+package = "https://github.com/saaak/openidea-builder-generator/releases/download/v0.2.2/saaak.builder-generator-0.2.2.oiplugin"
+sha256 = "ceeae438e0e252e6e0f6d1a1bd92d974e113fc23db95598c93218b62d4f88d67"

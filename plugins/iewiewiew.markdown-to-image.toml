@@ -1,0 +1,6 @@
+repository = "https://github.com/iewiewiew/extensions"
+
+[[versions]]
+version = "0.0.1"
+package = "https://github.com/iewiewiew/extensions/releases/download/v1.0.1/iewiewiew.markdown-to-image-0.0.1.oiplugin"
+sha256 = "ba3083f82cf3542a57322c4ce5224b6a8aa21fca65b3a93ab10554ca141bf587"

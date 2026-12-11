@@ -190,6 +190,29 @@ class Annotate(unittest.TestCase):
         )
         self.assertEqual(official, {"id": "openidea.csv"})
 
+    def test_downloads_outlive_the_packages(self):
+        reg = self.registry()
+        v1 = {"id": "A1", "name": "alice.arthas-0.1.0.oiplugin", "downloadCount": 240}
+        history = r.record_downloads({}, [v1, {"id": "I", "name": "index.json", "downloadCount": 5}])
+        self.assertEqual(history, {"A1": {"name": "alice.arthas-0.1.0.oiplugin", "downloads": 240}})
+        # Still in the release: counted once, at its live count.
+        v1_later = {**v1, "downloadCount": 250}
+        self.assertEqual(r.downloads_by_plugin([v1_later], reg.plugins.keys(), history), {"alice.arthas": 250})
+        # Dropped for 0.2.0: its recorded count stays.
+        v2 = {"id": "A2", "name": "alice.arthas-0.2.0.oiplugin", "downloadCount": 1}
+        self.assertEqual(r.downloads_by_plugin([v2], reg.plugins.keys(), history), {"alice.arthas": 241})
+        # Replaced by an upload of the same name: the old asset's count stays too.
+        v2_again = {"id": "A3", "name": "alice.arthas-0.2.0.oiplugin", "downloadCount": 2}
+        history = r.record_downloads(history, [v2])
+        self.assertEqual(r.downloads_by_plugin([v2_again], reg.plugins.keys(), history), {"alice.arthas": 243})
+        index = r.annotate({"plugins": [{"id": "alice.arthas"}]}, reg, [v2_again], history)
+        self.assertEqual(index["plugins"][0]["downloads"], 243)
+
+    def test_record_keeps_the_latest_count(self):
+        history = r.record_downloads({}, [{"id": "A1", "name": "alice.arthas-0.1.0.oiplugin", "downloadCount": 3}])
+        history = r.record_downloads(history, [{"id": "A1", "name": "alice.arthas-0.1.0.oiplugin", "downloadCount": 8}])
+        self.assertEqual(history, {"A1": {"name": "alice.arthas-0.1.0.oiplugin", "downloads": 8}})
+
     def test_suggestions_stay_inside_the_project(self):
         for bad in ['["../pom.xml"]', '["/etc/hosts"]', '["*.php"]', '["a//b"]', str([f"f{i}" for i in range(9)])]:
             with self.assertRaises(r.Invalid) as e:

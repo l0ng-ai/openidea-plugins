@@ -1,0 +1,23 @@
+repository = "https://github.com/XY-JX/chinese-php-document-openidea"
+suggest = ["composer.json"]
+
+# sha256 取自 Release 的 SHA256SUMS（CI 签名构建产物，已验签 publisher=xy-jx）。
+[[versions]]
+version = "0.4.1"
+package = "https://github.com/XY-JX/chinese-php-document-openidea/releases/download/v0.4.1/xy-jx.chinese-php-document-0.4.1.oiplugin"
+sha256 = "ac14e12b641da445c5c5f5af7c56b9cb5b087b223c7d88ac1f166192d0543a97"
+
+[[versions]]
+version = "0.4.4"
+package = "https://github.com/XY-JX/chinese-php-document-openidea/releases/download/v0.4.4/xy-jx.chinese-php-document-0.4.4.oiplugin"
+sha256 = "2e018f4e0c6ba7af1fcf6f7f27ca0a3904c29ed6f87d67d241086b61259eddef"
+
+[[versions]]
+version = "0.4.5"
+package = "https://github.com/XY-JX/chinese-php-document-openidea/releases/download/v0.4.5/xy-jx.chinese-php-document-0.4.5.oiplugin"
+sha256 = "f53a74effce2be7930ba9462e169bb2f2bf3c2298bba3e6acec5a2389c829dc5"
+
+[[versions]]
+version = "0.4.6"
+package = "https://github.com/XY-JX/chinese-php-document-openidea/releases/download/v0.4.6/xy-jx.chinese-php-document-0.4.6.oiplugin"
+sha256 = "e9aca50d8358e1502ff67115a3bcfe4a0d0c8e77b2d3c570631fbaf929888bfe"

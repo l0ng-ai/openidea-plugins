@@ -1,0 +1,7 @@
+repository = "https://github.com/bigbasti/openidea-run-config-manager"
+suggest = [".vscode/run.json"]
+
+[[versions]]
+version = "0.1.2"
+package = "https://github.com/bigbasti/openidea-run-config-manager/releases/download/v0.1.2/bigbasti.run-config-manager-0.1.2.oiplugin"
+sha256 = "18cacff9e25dadc91788c26d46f9ccf39ed3a1a52648f54283a9129e4cd667d8"

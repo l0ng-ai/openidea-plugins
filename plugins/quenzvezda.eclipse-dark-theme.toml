@@ -1,0 +1,6 @@
+repository = "https://github.com/quenzvezda/eclipse-dark-theme-openidea"
+
+[[versions]]
+version = "1.0.0"
+package = "https://github.com/quenzvezda/eclipse-dark-theme-openidea/releases/download/v1.0.0/quenzvezda.eclipse-dark-theme-1.0.0.oiplugin"
+sha256 = "1cb7d347ba18e7d59563aa4b8a2dfa2270f1b7134b9d0de7c4c2743d12441ced"

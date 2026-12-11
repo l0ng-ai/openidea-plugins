@@ -1,0 +1,22 @@
+repository = "https://github.com/wolftail/openidea-volt"
+suggest = ["composer.json"]
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/wolftail/openidea-volt/releases/download/v0.1.0/voltlang.volt-0.1.0.oiplugin"
+sha256 = "70df95c5cc9b71cb76d2c7775d0d2ce47ff682b8753d3924baab7be08991c2b6"
+
+[[versions]]
+version = "0.1.1"
+package = "https://github.com/wolftail/openidea-volt/releases/download/v0.1.1/voltlang.volt-0.1.1.oiplugin"
+sha256 = "fba4d4757a269d49c6ee61edbdf657e4eeba421e1a2e71d5c38e385e31eeb2de"
+
+[[versions]]
+version = "0.2.0"
+package = "https://github.com/wolftail/openidea-volt/releases/download/v0.2.0/voltlang.volt-0.2.0.oiplugin"
+sha256 = "0b6721d0824e649e7a884037d4ccd9cdeb6b99b9b21a07152a75f2730772d02d"
+
+[[versions]]
+version = "0.2.1"
+package = "https://github.com/wolftail/openidea-volt/releases/download/v0.2.1/voltlang.volt-0.2.1.oiplugin"
+sha256 = "c5891f5e78b11927da7de68e6b79841f76df4149299f1f4bcb85e8313fa40948"

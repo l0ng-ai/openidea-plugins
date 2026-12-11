@@ -1,0 +1,6 @@
+repository = "https://github.com/acoradd/openidea-plugin"
+
+[[versions]]
+version = "0.1.5"
+package = "https://github.com/acoradd/openidea-plugin/releases/download/jpql-v0.1.5/acoradd.jpql-0.1.5.oiplugin"
+sha256 = "e23a7c0a2f350185e60cfb3681cd02b2fe09f7242568f6e3bb151378d7778c81"

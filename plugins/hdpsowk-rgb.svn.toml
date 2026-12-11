@@ -24,3 +24,18 @@ sha256 = "2f06bc2ed2808173b8c740833b039ada2f09abb4286b5a3751b575198244ca92"
 version = "0.1.11"
 package = "https://github.com/hdpsowk-rgb/openidea-svn/releases/download/v0.1.11/hdpsowk-rgb.svn-0.1.11.oiplugin"
 sha256 = "8fc8e190fbf82962612e267779a00caeb6445c0703fad8b63b04748a53552826"
+
+[[versions]]
+version = "0.1.13"
+package = "https://github.com/hdpsowk-rgb/openidea-svn/releases/download/v0.1.13/hdpsowk-rgb.svn-0.1.13.oiplugin"
+sha256 = "07b02bfc262aaf3f37b2cae584efa39e2403afe31abda1b7e6d97e09c5fecaaa"
+
+[[versions]]
+version = "0.1.14"
+package = "https://github.com/hdpsowk-rgb/openidea-svn/releases/download/v0.1.14/hdpsowk-rgb.svn-0.1.14.oiplugin"
+sha256 = "a0a280ee28689944132d0248ba47553dc0d2773c9d47558969c5036a00d9cea1"
+
+[[versions]]
+version = "0.1.15"
+package = "https://github.com/hdpsowk-rgb/openidea-svn/releases/download/v0.1.15/hdpsowk-rgb.svn-0.1.15.oiplugin"
+sha256 = "9bbf11063e9f2d5b92fb6e7c7a1f63778224ccbe94229777e6da520c62973589"

@@ -19,3 +19,8 @@ sha256 = "07bd760331d13e6209d983eea409ca33e6205ed33520a624bf5c9c02dede4f74"
 version = "0.1.4"
 package = "https://github.com/wildcatDownstairs/openidea-minimap/releases/download/v0.1.4/wildcatdownstairs.minimap-0.1.4.oiplugin"
 sha256 = "d96d23c42c8f8a5d84501608f8d76a50f5f37a64ef5c2985a9dc30c6c6a8dde4"
+
+[[versions]]
+version = "0.1.5"
+package = "https://github.com/wildcatDownstairs/openidea-minimap/releases/download/v0.1.5/wildcatdownstairs.minimap-0.1.5.oiplugin"
+sha256 = "d03795776a1b28b4fcb6674ed2f93d243b9922c738574c997364cae387ecf42b"

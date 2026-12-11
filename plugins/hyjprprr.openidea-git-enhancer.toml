@@ -1,0 +1,17 @@
+# Copy to l0ng-ai/openidea-plugins: plugins/hyjprprr.openidea-git-enhancer.toml
+repository = "https://github.com/hyjprprr/openidea-git-enhancer"
+# Optional: shown as "Suggested for This Project" in OpenIDEA
+suggest = ["pom.xml"]
+
+[[versions]]
+version = "0.1.0"
+# From the release asset URL printed by the release workflow
+package = "https://github.com/hyjprprr/openidea-git-enhancer/releases/download/v0.1.0/hyjprprr.openidea-git-enhancer-0.1.0.oiplugin"
+# From: sha256sum hyjprprr.openidea-git-enhancer-0.1.0.oiplugin
+sha256 = "d5dd0b4c7e9e3dd00bb78236bb846bcc631883e22fc5d3bddda2abe2ca13da91"
+
+[[versions]]
+version = "0.1.1"
+# Fixes inline-blame attribution for unsaved buffer edits; keeps all 0.1.0 checks valid.
+package = "https://github.com/hyjprprr/openidea-git-enhancer/releases/download/v0.1.1/hyjprprr.openidea-git-enhancer-0.1.1.oiplugin"
+sha256 = "ed353d1dfed8fdb3c6b5703dceeee8d5accb9250d08f8389627298f9a7449c2f"

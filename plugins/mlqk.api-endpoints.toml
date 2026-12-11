@@ -1,0 +1,17 @@
+repository = "https://github.com/mlqkit/api-endpoints"
+suggest = ["pom.xml", "build.gradle.kts", "build.gradle"]
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/mlqkit/api-endpoints/releases/download/v0.1.0/mlqk.api-endpoints-0.1.0.oiplugin"
+sha256 = "84fb5b2171a42d52764cf09526d2ad9d7abd47e802bbe7733760050860a0cfa1"
+
+[[versions]]
+version = "0.1.1"
+package = "https://github.com/mlqkit/api-endpoints/releases/download/v0.1.1/mlqk.api-endpoints-0.1.1.oiplugin"
+sha256 = "baaa4a4c4ee01f5955dd4acb8ca7e2bd3764b106086812604fa430d0d901e4a2"
+
+[[versions]]
+version = "0.1.2"
+package = "https://github.com/mlqkit/api-endpoints/releases/download/v0.1.2/mlqk.api-endpoints-0.1.2.oiplugin"
+sha256 = "01975320f09c22ea077e5acc274d1befe2faaeaf155d123d8525332e95e17e63"
