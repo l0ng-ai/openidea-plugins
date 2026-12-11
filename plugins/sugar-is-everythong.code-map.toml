@@ -9,3 +9,8 @@ sha256 = "975852b82ce9f2efb93b28fc2748864963f185f4e94980c56ef740c200905df1"
 version = "0.2.0"
 package = "https://github.com/sugar-is-everythong/openidea-code-map/releases/download/0.2.0/sugar-is-everythong.code-map-0.2.0.oiplugin"
 sha256 = "484f52df255471768e2069628d75d1f287669a621bd78113ade0594ba9443e1b"
+
+[[versions]]
+version = "0.3.0"
+package = "https://github.com/sugar-is-everythong/openidea-code-map/releases/download/0.3.0/sugar-is-everythong.code-map-0.3.0.oiplugin"
+sha256 = "11bc37407318ee52c9ebf43e433f206fc52d933f7f6ad42d83827937a24de11b"
