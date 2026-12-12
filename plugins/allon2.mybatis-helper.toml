@@ -31,3 +31,14 @@ sha256 = "849171eb4d9c3263fb1f2eff5222c36d181c41180512264456f1b7c09cbbb26f"
 version = "0.7.1"
 package = "https://github.com/allon2/mybatis-helper/releases/download/v0.7.1/allon2.mybatis-helper-0.7.1.oiplugin"
 sha256 = "35a33adb57a8b161eb4f3de5aa7da2141b01bfaf83fff312c55d1fe6164c9295"
+
+# 0.7.2 adds typed-call navigation: userMapper.findById(id) in an ordinary
+# class (a service) jumps from the method name straight to the XML statement's
+# id, with a gutter arrow and Go to Definition — no detour through
+# Mapper.java, like MybatisX. Java and Kotlin services; also resolved from the
+# background index (tstmt: keys). Includes the earlier XML-side navigation
+# (types, properties, OGNL, nested select=) and whole multi-file namespaces.
+[[versions]]
+version = "0.7.2"
+package = "https://github.com/allon2/mybatis-helper/releases/download/v0.7.2/allon2.mybatis-helper-0.7.2.oiplugin"
+sha256 = "646e2079fa3e753a17b5d64eb36da96130bdaaf666fb71704f1eb3a1be576111"
