@@ -1,0 +1,7 @@
+repository = "https://github.com/qifengzhang007/junmp-for-ginskeleton"
+suggest = ["routers/api.go", "routers/web.go"]
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/qifengzhang007/junmp-for-ginskeleton/releases/download/v0.1.0/ginskeleton.validator-jump-0.1.0.oiplugin"
+sha256 = "08a68dbe23967ef775a5c27a5ec31483d5fca0584d251f308df52ec3a7ed038f"
