@@ -40,9 +40,9 @@ sha256 = "35a33adb57a8b161eb4f3de5aa7da2141b01bfaf83fff312c55d1fe6164c9295"
 # (types, properties, OGNL, nested select=) and whole multi-file namespaces.
 # The v0.7.2 release asset was replaced after the registry reviews (scanner
 # regressions fixed: a panic on non-ASCII identifiers, wrong cross-method
-# declaration matches, and a dead parameter still shadowing a field in a later
-# method), so the checksum below is the latest re-signed package's.
+# declaration matches, and a dead parameter or local still shadowing a field
+# in a later method), so the checksum below is the latest re-signed package's.
 [[versions]]
 version = "0.7.2"
 package = "https://github.com/allon2/mybatis-helper/releases/download/v0.7.2/allon2.mybatis-helper-0.7.2.oiplugin"
-sha256 = "fc6003189aa77734136f9ba3563c90409842cbd544dcbed78a5cbe7c0051d9f1"
+sha256 = "7709bb09d30859b6095c4afe45e1e4d3da1c7fd727b8265e749ca509c868881e"
