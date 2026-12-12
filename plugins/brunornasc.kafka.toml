@@ -8,4 +8,4 @@ sha256 = "e589becf18fb30aca837f2f9bbd54fffa3c366a08df593eeda4c43993010bb0e"
 [[versions]]
 version = "0.1.1"
 package = "https://github.com/brunornasc/openidea-kafka-plugin/releases/download/v0.1.1/brunornasc.kafka-0.1.1.oiplugin"
-sha256 = "3dac9ebe2e48d81cfe0af115b6588ffb0781523bbf8412251177df813e6f16e6"
+sha256 = "313d87b7aac7718f294dbf78e4ac26ad10592a79d0550baddbecb5311196ab21"
