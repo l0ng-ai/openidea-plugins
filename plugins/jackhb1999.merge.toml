@@ -42,3 +42,12 @@ sha256 = "5ced3c63d756a6634167d7f7eb76a3d02668a61899278bc91c4ce0d99afffd6b"
 version = "0.2.5"
 package = "https://github.com/jackhb1999/merge/releases/download/v0.2.5/jackhb1999.merge-0.2.5.oiplugin"
 sha256 = "551a1bdb8d99e7f1090a4c90073c5706ee7f0c9d2a0d53938e7ac882ed3d1ec8"
+
+# 0.2.6 refreshes the file lists when the side bar is opened and from the
+# `Merge: Open` command. The description and release notes are grouped into
+# matching Chinese and English sections, and the component builds against
+# plugin API 1.22.
+[[versions]]
+version = "0.2.6"
+package = "https://github.com/jackhb1999/merge/releases/download/v0.2.6/jackhb1999.merge-0.2.6.oiplugin"
+sha256 = "8d94d12b817e20fc917cfef8d7d79b78456eb13cdf8f4152b57dc3286c369e43"
