@@ -38,10 +38,11 @@ sha256 = "35a33adb57a8b161eb4f3de5aa7da2141b01bfaf83fff312c55d1fe6164c9295"
 # Mapper.java, like MybatisX. Java and Kotlin services; also resolved from the
 # background index (tstmt: keys). Includes the earlier XML-side navigation
 # (types, properties, OGNL, nested select=) and whole multi-file namespaces.
-# The v0.7.2 release asset was replaced after the registry review (two scanner
-# regressions fixed: a panic on non-ASCII identifiers and a wrong cross-method
-# declaration match), so the checksum below is the re-signed package's.
+# The v0.7.2 release asset was replaced after the registry reviews (scanner
+# regressions fixed: a panic on non-ASCII identifiers, wrong cross-method
+# declaration matches, and a dead parameter still shadowing a field in a later
+# method), so the checksum below is the latest re-signed package's.
 [[versions]]
 version = "0.7.2"
 package = "https://github.com/allon2/mybatis-helper/releases/download/v0.7.2/allon2.mybatis-helper-0.7.2.oiplugin"
-sha256 = "a0fa249420a961f6af00a67e31f16c36064b128ced93c5d2e2e5cc4bae262666"
+sha256 = "fc6003189aa77734136f9ba3563c90409842cbd544dcbed78a5cbe7c0051d9f1"
