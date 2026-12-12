@@ -5,3 +5,8 @@ suggest = [".vscode/run.json"]
 version = "0.1.2"
 package = "https://github.com/bigbasti/openidea-run-config-manager/releases/download/v0.1.2/bigbasti.run-config-manager-0.1.2.oiplugin"
 sha256 = "18cacff9e25dadc91788c26d46f9ccf39ed3a1a52648f54283a9129e4cd667d8"
+
+[[versions]]
+version = "0.1.4"
+package = "https://github.com/bigbasti/openidea-run-config-manager/releases/download/v0.1.4/bigbasti.run-config-manager-0.1.4.oiplugin"
+sha256 = "0d5af85ce3785db30e37aba9f9a39b933059c4f337cc67ba208947488cffacd2"
