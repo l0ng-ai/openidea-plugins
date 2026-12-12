@@ -8,4 +8,4 @@ sha256 = "7c1f0b3619dfa01c4a31a6d95cdbac755960dadf132c69ccce252b1a1206b594"
 [[versions]]
 version = "0.2.0"
 package = "https://github.com/brunornasc/openidea-wildfly-plugin/releases/download/v0.2.0/brunornasc.wildfly-0.2.0.oiplugin"
-sha256 = "e7d1a6e17a6bc6c57246f893da1f68fcb91140ff49e9338179423475b1becba8"
+sha256 = "58106b0c9f1695273c9d349beff7e32fe63f06efa30cb7b4aee6b5952c0152b8"
