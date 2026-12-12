@@ -1,0 +1,7 @@
+repository = "https://github.com/barrywang88/openidea-it-tools-plugin"
+suggest = ["package.json", "pom.xml", "build.gradle.kts"]
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/barrywang88/openidea-it-tools-plugin/releases/download/v0.1.0/io.github.barrywang.ittools-0.1.0.oiplugin"
+sha256 = "77737b7dbcfad56b99184f4db7b72b745b63dbb7a8b13b22fd7e89c395cc5ae0"
