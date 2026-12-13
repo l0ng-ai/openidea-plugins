@@ -2,6 +2,6 @@ repository = "https://github.com/formatocd/OpenIdea_Liferay_Plugin"
 suggest = ["bnd.bnd", "service.xml"]
 
 [[versions]]
-version = "0.1.1"
-package = "https://github.com/formatocd/OpenIdea_Liferay_Plugin/releases/download/v0.1.1/formatocd.liferay-0.1.1.oiplugin"
-sha256 = "dead57926b219fd172ad4662cca1d777eb2b17c8ac13da5eec6b42e264b9bb28"
+version = "0.1.2"
+package = "https://github.com/formatocd/OpenIdea_Liferay_Plugin/releases/download/v0.1.2/formatocd.liferay-0.1.2.oiplugin"
+sha256 = "304d4112aae65ce209ec800bc12dfc77331bcdcd5cadaa6047b6ad26a3b4c506"
