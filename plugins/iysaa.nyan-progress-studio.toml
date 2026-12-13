@@ -1,0 +1,6 @@
+repository = "https://github.com/ysaisme/openidea-nyan-progress-studio"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/ysaisme/openidea-nyan-progress-studio/releases/download/v0.1.0/iysaa.nyan-progress-studio-0.1.0.oiplugin"
+sha256 = "a02192d24c779dbbd791bdcee2c8a182c0b52ef2c6cd7d6f57234ec0bd93ad0d"
