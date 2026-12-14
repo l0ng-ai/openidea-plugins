@@ -9,3 +9,8 @@ sha256 = "eacddff3fa4378888147fc3a30a0a277abfe602010bd1a6326beb4d2c6910867"
 version = "0.2.1"
 package = "https://github.com/treedeepc/openidea-markdown-exporter/releases/download/v0.2.1/treedeep.mdgo-0.2.1.oiplugin"
 sha256 = "17244b190a39bdc1010672de213fff648cbe788ab42310a4a0f747e03ad2823a"
+
+[[versions]]
+version = "0.2.3"
+package = "https://github.com/treedeepc/openidea-markdown-exporter/releases/download/v0.2.3/treedeep.mdgo-0.2.3.oiplugin"
+sha256 = "b6b869515660039ca0be56036c120cb75d6fc84932321676f1fcb439acdb1cce"
