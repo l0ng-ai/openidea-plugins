@@ -4,3 +4,8 @@ repository = "https://github.com/DuraCHYo/openidea-ai-completion"
 version = "0.3.0"
 package = "https://github.com/DuraCHYo/openidea-ai-completion/releases/download/v0.3.0/depishev.ai-completion-0.3.0.oiplugin"
 sha256 = "b4e9ccffc8bd88d13a29216dea554e3f9c2597ff69eaa39f236f111ff86575e1"
+
+[[versions]]
+version = "0.4.0"
+package = "https://github.com/DuraCHYo/openidea-ai-completion/releases/download/v0.4.0/depishev.ai-completion-0.4.0.oiplugin"
+sha256 = "734ef47f85c5f0642ca628704fb7799f9bf6f1483a4ba81a8abad5e21553dc83"
