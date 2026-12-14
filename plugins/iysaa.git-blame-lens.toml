@@ -8,4 +8,4 @@ sha256 = "25b51fd817cd84f6de3b93c11161f09e859f3e94d92db1fe469e42c9ab63cd8a"
 [[versions]]
 version = "0.1.1"
 package = "https://github.com/ysaisme/openidea-git-blame-lens/releases/download/v0.1.1/iysaa.git-blame-lens-0.1.1.oiplugin"
-sha256 = "a0e84dff3a806fb7abbe27471f8387cfa9e411559c6e49c3bae4eb852a05dd6e"
+sha256 = "9cf7436532ecfda5623cec1fb5f2afd14bc4c0a61aa3cee4bfea0131b20326e3"
