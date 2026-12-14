@@ -1,0 +1,6 @@
+repository = "https://github.com/oh-just-another/code-scroll-openidea"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/oh-just-another/code-scroll-openidea/releases/download/v0.1.0/oh-just-another.code-scroll-0.1.0.oiplugin"
+sha256 = "5942d628a9779e5554cc7427f0c0b764d98881cfc6b9121bc141bcaf0fd1c8fd"
