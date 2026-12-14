@@ -1,0 +1,7 @@
+repository = "https://github.com/mrichman/openidea-just"
+suggest = ["justfile", "Justfile", ".justfile"]
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/mrichman/openidea-just/releases/download/v0.1.0/mrichman.just-0.1.0.oiplugin"
+sha256 = "d0dd52b6d2b191e7bec7f6094e69359afe2e88b66b5e31f7b863147c6604f1b3"
