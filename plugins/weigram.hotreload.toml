@@ -4,7 +4,7 @@ suggest = ["pom.xml", "build.gradle", "build.gradle.kts"]
 [[versions]]
 version = "1.7.0"
 package = "https://github.com/weigram/plugin-hotreload/releases/download/v1.7.0/weigram.hotreload-1.7.0.oiplugin"
-sha256 = "46cf9d29a171df710a6f28a9e047cb9421235526b54a0c2da05bc3faf8e646f7"
+sha256 = "f72811e9736cb9085035f221ea2caff7ca8f23958beade312c10f89c4f87fe85"
 
 [[versions]]
 version = "1.4.1"
