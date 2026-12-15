@@ -1,0 +1,6 @@
+repository = "https://github.com/lucky1129068432/openidea-rainbow-brackets"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/lucky1129068432/openidea-rainbow-brackets/releases/download/v0.1.0/lucky.rainbow-brackets-0.1.0.oiplugin"
+sha256 = "03708207969eba0adc92cb77195e7b770a1d7247626f6dfd473c3b3145f5e49d"
