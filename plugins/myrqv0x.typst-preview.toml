@@ -1,0 +1,6 @@
+repository = "https://github.com/MyrQv0x/openidea-typst-preview"
+
+[[versions]]
+version = "0.1.1"
+package = "https://github.com/MyrQv0x/openidea-typst-preview/releases/download/v0.1.1/myrqv0x.typst-preview-0.1.1.oiplugin"
+sha256 = "21aaf8c45cb046c1b280f318d517c287b33d2c63d4424236709ea1412f611d0a"

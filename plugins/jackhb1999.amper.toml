@@ -1,0 +1,9 @@
+repository = "https://github.com/jackhb1999/amper"
+
+# 0.1.5 refreshes views immediately after tree expansion/collapse, dependency
+# selection, and tool-window reveal. It also includes the 0.1.4 activation,
+# toolbar, tree, and dependency-search improvements.
+[[versions]]
+version = "0.1.5"
+package = "https://github.com/jackhb1999/amper/releases/download/v0.1.5/jackhb1999.amper-0.1.5.oiplugin"
+sha256 = "62b233a67152bc2d9d34445806ad1c3c5e5b8b715918b3d63d5fc2d2c9d6cb7c"

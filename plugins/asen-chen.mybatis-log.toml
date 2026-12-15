@@ -1,0 +1,30 @@
+repository = "https://github.com/aSen-chen/openidea-mybatis-log"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/aSen-chen/openidea-mybatis-log/releases/download/v0.1.0/asen-chen.mybatis-log-0.1.0.oiplugin"
+sha256 = "8e0b0591f886e3cfe9b56afa046fcb700a028ff9bd9135364c9eb948ec8786d2"
+
+[[versions]]
+version = "0.1.1"
+package = "https://github.com/aSen-chen/openidea-mybatis-log/releases/download/v0.1.1/asen-chen.mybatis-log-0.1.1.oiplugin"
+sha256 = "746bf0863d0c04fda7d65068533cd69632842b62a4200ddbe619092f10e97fcc"
+
+[[versions]]
+version = "0.1.2"
+package = "https://github.com/aSen-chen/openidea-mybatis-log/releases/download/v0.1.2/asen-chen.mybatis-log-0.1.2.oiplugin"
+sha256 = "05ebcf2cade38c6ce63db8d8da4a2d6db955ae8d759d1f136b1c4af8ca3a0177"
+
+[[versions]]
+version = "0.1.3"
+package = "https://github.com/aSen-chen/openidea-mybatis-log/releases/download/v0.1.3/asen-chen.mybatis-log-0.1.3.oiplugin"
+sha256 = "a4beecc874b951b54ef8237878aaba7c563ab862cedae7fb450a0a30cae4c834"
+
+[[versions]]
+version = "0.1.4"
+package = "https://github.com/aSen-chen/openidea-mybatis-log/releases/download/v0.1.4/asen-chen.mybatis-log-0.1.4.oiplugin"
+sha256 = "08ba1fd0344f0ed7d7a78fc8ca20a7e92f536f3f6b0d3a94df8265f6dfa38e62"
+[[versions]]
+version = "0.1.5"
+package = "https://github.com/aSen-chen/openidea-mybatis-log/releases/download/v0.1.5/asen-chen.mybatis-log-0.1.5.oiplugin"
+sha256 = "f8bd7f2fc00e4039e7f3c911dbe0a8464b6d4639c7e136d0e5833842b2a492af"

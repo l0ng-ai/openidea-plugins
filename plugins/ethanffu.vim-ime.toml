@@ -1,0 +1,6 @@
+repository = "https://github.com/ethanffu/openidea-vim-ime"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/ethanffu/openidea-vim-ime/releases/download/v0.1.0/ethanffu.vim-ime-0.1.0.oiplugin"
+sha256 = "87b59523ef57ae59e945d47e28cf56c574794f4185cbb4721d6da26ae5a4753e"

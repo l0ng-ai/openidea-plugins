@@ -1,0 +1,6 @@
+repository = "https://github.com/handlos23/openidea-package-checker"
+
+[[versions]]
+version = "0.2.0"
+package = "https://github.com/handlos23/openidea-package-checker/releases/download/v0.2.0/handlos23.package-checker-0.2.0.oiplugin"
+sha256 = "681013a80e60124703576af29b5a6a5956a6fb9a4ddd90138389598b4b1ed0ef"

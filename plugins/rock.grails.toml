@@ -1,0 +1,6 @@
+repository = "https://github.com/rock16888/openidea-grails"
+
+[[versions]]
+version = "0.8.1"
+package = "https://github.com/rock16888/openidea-grails/releases/download/v0.8.1/rock.grails-0.8.1.oiplugin"
+sha256 = "3cc74154ce07b64b8419ec013fac4fbb9d9bad129872f4cd182ce4e1e32f1db5"

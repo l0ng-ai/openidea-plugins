@@ -72,10 +72,15 @@ jobs:
             openidea-plugin check "$package"
           done
           openidea-plugin index out --out out/index.json
-          # Download counts come from the index release's packages (none before its first publish).
+          # Download counts come from the index release's packages (none before its first publish),
+          # and from its history of those it no longer has.
           gh release view index --json assets > "$RUNNER_TEMP/assets.json" 2>/dev/null ||
             echo '{"assets": []}' > "$RUNNER_TEMP/assets.json"
-          python3 scripts/registry.py annotate out/index.json --assets "$RUNNER_TEMP/assets.json"
+          if jq -e '.assets[] | select(.name == "downloads-history.json")' "$RUNNER_TEMP/assets.json" >/dev/null; then
+            gh release download index -p downloads-history.json -D "$RUNNER_TEMP" --clobber
+          fi
+          python3 scripts/registry.py annotate out/index.json --assets "$RUNNER_TEMP/assets.json" \
+            --history "$RUNNER_TEMP/downloads-history.json"
 
       - name: Publish
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
@@ -90,12 +95,19 @@ jobs:
           fi
           # The packages the index lists (it keeps the newest version per plugin API requirement).
           keep="$(python3 -c 'import json; [print(p["download"]) for p in json.load(open("out/index.json"))["plugins"]]')"
-          keep="$(printf '%s\nindex.json' "$keep")"
+          keep="$(printf '%s\nindex.json\ndownloads-history.json' "$keep")"
+          # Keep the packages' download counts before any is replaced or dropped.
+          gh release view index --json assets > "$RUNNER_TEMP/assets.json"
+          rm -f "$RUNNER_TEMP/downloads-history.json"
+          if jq -e '.assets[] | select(.name == "downloads-history.json")' "$RUNNER_TEMP/assets.json" >/dev/null; then
+            gh release download index -p downloads-history.json -D "$RUNNER_TEMP"
+          fi
+          python3 scripts/registry.py record "$RUNNER_TEMP/downloads-history.json" --assets "$RUNNER_TEMP/assets.json"
+          gh release upload index "$RUNNER_TEMP/downloads-history.json" --clobber
           # Only new or changed packages: replacing an asset resets its download count.
-          gh release view index --json assets \
-            -q '.assets[] | "\(.name) \(.digest // "" | sub("^sha256:"; ""))"' > "$RUNNER_TEMP/published"
+          jq -r '.assets[] | "\(.name) \(.digest // "" | sub("^sha256:"; ""))"' "$RUNNER_TEMP/assets.json" > "$RUNNER_TEMP/published"
           while read -r file; do
-            [ "$file" = index.json ] && continue
+            case "$file" in index.json | downloads-history.json) continue ;; esac
             sum="$(shasum -a 256 "out/$file" | cut -d' ' -f1)"
             grep -qxF "$file $sum" "$RUNNER_TEMP/published" || (cd out && gh release upload index "$file" --clobber)
           done <<<"$keep"

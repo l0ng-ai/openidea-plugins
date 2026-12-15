@@ -1,0 +1,21 @@
+repository = "https://github.com/barrywang88/openidea-arthas-plugin"
+
+[[versions]]
+version = "0.1.4"
+package = "https://github.com/barrywang88/openidea-arthas-plugin/releases/download/v0.1.4/io.github.barrywang.arthas-0.1.4.oiplugin"
+sha256 = "3cb72db4ff41ddde47506652e49e3f6c620f5b82793ec54d059efc5d08230d13"
+
+[[versions]]
+version = "0.1.5"
+package = "https://github.com/barrywang88/openidea-arthas-plugin/releases/download/v0.1.5/io.github.barrywang.arthas-0.1.5.oiplugin"
+sha256 = "c69ccbe8fa68c1583400489c342938d85e909b9868bb9a99890b32ad8a89b80b"
+
+[[versions]]
+version = "0.1.12"
+package = "https://github.com/barrywang88/openidea-arthas-plugin/releases/download/v0.1.12/io.github.barrywang.arthas-0.1.12.oiplugin"
+sha256 = "9ee3a962f15e39de745c351315d087883bd8971cbf98bbda27e17863114a180a"
+
+[[versions]]
+version = "0.1.13"
+package = "https://github.com/barrywang88/openidea-arthas-plugin/releases/download/v0.1.13/io.github.barrywang.arthas-0.1.13.oiplugin"
+sha256 = "bd75519ff29de3230a894a5b7c939bce0b6a185423841c04d7bd894843203f66"

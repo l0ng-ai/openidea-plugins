@@ -3,7 +3,8 @@
 
     registry.py validate --base REF --author LOGIN   # a pull request's changes
     registry.py fetch OUT [--mirror URL]            # packages + index skeleton
-    registry.py annotate INDEX [--assets JSON]      # listing details into the index
+    registry.py annotate INDEX [--assets JSON] [--history JSON]  # listing details into the index
+    registry.py record HISTORY --assets JSON        # keep download counts of packages
 
 `fetch` downloads every listed package version into OUT (from the mirror, the
 registry's own release, when it has the same bytes; else from the author's
@@ -15,6 +16,12 @@ what the registry knows and the packages don't: each plugin's repository (as
 its homepage when the manifest has none), project files it is suggested for,
 the maintainers' picks (`featured.toml`) and download counts of the index
 release's packages.
+
+A package's download count lives on its release asset, and goes with it when
+the asset is replaced or dropped for a newer version. So before the index
+release changes, `record` copies every package's count into HISTORY (the
+release's downloads-history.json, by asset id), and a plugin's downloads are
+those of its packages in the release plus those of its packages gone from it.
 """
 
 from __future__ import annotations
@@ -424,22 +431,36 @@ def cmd_fetch(args) -> int:
     return 1 if failed else 0
 
 
-def downloads_by_plugin(assets: list[dict], ids) -> dict[str, int]:
-    """Download counts of `<id>-<version>.oiplugin` release assets, per plugin id."""
+def _package_counts(assets: list[dict]) -> dict[str, dict]:
+    """The `.oiplugin` release assets, by asset id: their name and download count.
+    The id is new with each upload, so a replaced package keeps its own entry."""
+    return {
+        a.get("id") or a["name"]: {"name": a["name"], "downloads": int(a.get("downloadCount") or 0)}
+        for a in assets
+        if a.get("name", "").endswith(".oiplugin")
+    }
+
+
+def record_downloads(history: dict, assets: list[dict]) -> dict:
+    """HISTORY with the current download count of every package in the release."""
+    return {**history, **_package_counts(assets)}
+
+
+def downloads_by_plugin(assets: list[dict], ids, history: dict | None = None) -> dict[str, int]:
+    """Download counts per plugin id: of its `<id>-<version>.oiplugin` packages in
+    the release, and of those HISTORY recorded that are no longer there."""
     out: dict[str, int] = {}
-    for asset in assets:
-        name = asset.get("name", "")
-        if not name.endswith(".oiplugin"):
-            continue
+    for package in {**(history or {}), **_package_counts(assets)}.values():
+        name = package["name"]
         # The longest id the name starts with: ids may contain `-`.
         owner = max((i for i in ids if name.startswith(f"{i}-")), key=len, default=None)
         if owner and SEMVER.match(name[len(owner) + 1 : -len(".oiplugin")]):
-            out[owner] = out.get(owner, 0) + int(asset.get("downloadCount") or 0)
+            out[owner] = out.get(owner, 0) + package["downloads"]
     return out
 
 
-def annotate(index: dict, reg: Registry, assets: list[dict]) -> dict:
-    downloads = downloads_by_plugin(assets, reg.plugins.keys())
+def annotate(index: dict, reg: Registry, assets: list[dict], history: dict | None = None) -> dict:
+    downloads = downloads_by_plugin(assets, reg.plugins.keys(), history)
     for entry in index.get("plugins", []):
         plugin = reg.plugins.get(entry.get("id"))
         if plugin is None:
@@ -455,12 +476,27 @@ def annotate(index: dict, reg: Registry, assets: list[dict]) -> dict:
     return index
 
 
+def _assets(path: str | None) -> list[dict]:
+    """`gh release view --json assets` output's assets."""
+    return json.loads(Path(path).read_text()).get("assets", []) if path else []
+
+
+def _history(path: str | None) -> dict:
+    """A downloads history file; none yet is an empty one."""
+    return json.loads(Path(path).read_text()) if path and Path(path).exists() else {}
+
+
 def cmd_annotate(args) -> int:
     reg = load(registry_files())
-    assets = json.loads(Path(args.assets).read_text()).get("assets", []) if args.assets else []
     path = Path(args.index)
-    index = annotate(json.loads(path.read_text()), reg, assets)
+    index = annotate(json.loads(path.read_text()), reg, _assets(args.assets), _history(args.history))
     path.write_text(json.dumps(index, indent=2, ensure_ascii=False) + "\n")
+    return 0
+
+
+def cmd_record(args) -> int:
+    history = record_downloads(_history(args.history), _assets(args.assets))
+    Path(args.history).write_text(json.dumps(history, indent=2, sort_keys=True) + "\n")
     return 0
 
 
@@ -478,7 +514,12 @@ def main() -> int:
     a = sub.add_parser("annotate", help="add repository, suggestions, picks and download counts to an index")
     a.add_argument("index")
     a.add_argument("--assets", help="`gh release view index --json assets` output")
+    a.add_argument("--history", help="download counts `record` kept")
     a.set_defaults(run=cmd_annotate)
+    h = sub.add_parser("record", help="keep the download counts of the index release's packages")
+    h.add_argument("history")
+    h.add_argument("--assets", required=True, help="`gh release view index --json assets` output")
+    h.set_defaults(run=cmd_record)
     args = parser.parse_args()
     try:
         return args.run(args)

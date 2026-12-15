@@ -1,0 +1,16 @@
+repository = "https://github.com/xxkatt/openidea-turbo-console-log"
+
+[[versions]]
+version = "0.1.1"
+package = "https://github.com/xxkatt/openidea-turbo-console-log/releases/download/v0.1.1/xxkatt.turbo-console-log-0.1.1.oiplugin"
+sha256 = "700dbfd2123a4cc88d68871a0a1342b5e53ffb3e9788d20a4fe48968a5e2f785"
+
+[[versions]]
+version = "0.1.2"
+package = "https://github.com/xxkatt/openidea-turbo-console-log/releases/download/v0.1.2/xxkatt.turbo-console-log-0.1.2.oiplugin"
+sha256 = "1de9b33c08d8e7e771c220294d2a38f95026c7518f4022a1e4d2770fde7ee7d3"
+
+[[versions]]
+version = "0.1.3"
+package = "https://github.com/xxkatt/openidea-turbo-console-log/releases/download/v0.1.3/xxkatt.turbo-console-log-0.1.3.oiplugin"
+sha256 = "0ffb05259f20a77fe04d1ffc4e180f242b28aba8122c7f6b038ee076c9fffcf4"

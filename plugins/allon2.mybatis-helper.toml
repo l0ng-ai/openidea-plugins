@@ -31,3 +31,34 @@ sha256 = "849171eb4d9c3263fb1f2eff5222c36d181c41180512264456f1b7c09cbbb26f"
 version = "0.7.1"
 package = "https://github.com/allon2/mybatis-helper/releases/download/v0.7.1/allon2.mybatis-helper-0.7.1.oiplugin"
 sha256 = "35a33adb57a8b161eb4f3de5aa7da2141b01bfaf83fff312c55d1fe6164c9295"
+
+# 0.7.2 adds typed-call navigation: userMapper.findById(id) in an ordinary
+# class (a service) jumps from the method name straight to the XML statement's
+# id, with a gutter arrow and Go to Definition — no detour through
+# Mapper.java, like MybatisX. Java and Kotlin services; also resolved from the
+# background index (tstmt: keys). Includes the earlier XML-side navigation
+# (types, properties, OGNL, nested select=) and whole multi-file namespaces.
+# The v0.7.2 release asset was replaced after the registry reviews (scanner
+# regressions fixed: a panic on non-ASCII identifiers, wrong cross-method
+# declaration matches, and a dead parameter or local still shadowing a field
+# in a later method), so the checksum below is the latest re-signed package's.
+[[versions]]
+version = "0.7.2"
+package = "https://github.com/allon2/mybatis-helper/releases/download/v0.7.2/allon2.mybatis-helper-0.7.2.oiplugin"
+sha256 = "7709bb09d30859b6095c4afe45e1e4d3da1c7fd727b8265e749ca509c868881e"
+
+# 0.7.3 fixes the CPU-budget crash: background indexing over a large service
+# class died with "exceeded its CPU budget (5000000000 fuel per call)" and
+# restarted into the same crash. Five scanners converted each match's offset
+# to a line/column by rescanning the file from the start per call (the SDK's
+# position() is O(n) per call) and the declaration scanners re-swept all
+# collected declarations per }; both now cost one linear pass, with ranges
+# unchanged (asserted against the SDK's answers in new tests).
+# The v0.7.3 release asset was replaced after the registry review: the
+# package now ships the full Apache-2.0 LICENSE and the SDK NOTICE
+# (outside the signed digest, as the official pack places them), so the
+# checksum below is the latest re-signed package's.
+[[versions]]
+version = "0.7.3"
+package = "https://github.com/allon2/mybatis-helper/releases/download/v0.7.3/allon2.mybatis-helper-0.7.3.oiplugin"
+sha256 = "f7a4ed89b9658921d709241456b3f23e82a995a8f621667667df0cffd01316ef"

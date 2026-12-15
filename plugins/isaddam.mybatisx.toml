@@ -1,0 +1,7 @@
+repository = "https://github.com/iSaddam/OpenIdea-MybatisX"
+suggest = ["pom.xml", "build.gradle", "build.gradle.kts"]
+
+[[versions]]
+version = "0.3.0"
+package = "https://github.com/iSaddam/OpenIdea-MybatisX/releases/download/v0.3.0/isaddam.mybatisx-0.3.0.oiplugin"
+sha256 = "3ceea5cc762dac0c233c47315d04fec58f5325c8f6546386288d4d756c0accb6"

@@ -1,0 +1,6 @@
+repository = "https://github.com/wjqburning/openidea-codeup"
+
+[[versions]]
+version = "0.2.0"
+package = "https://github.com/wjqburning/openidea-codeup/releases/download/v0.2.0/wjqburning.codeup-0.2.0.oiplugin"
+sha256 = "3206711a7fffcf58fda3f7eba8ab64542fe7e1c464290a900bac4bc51b3e16a4"

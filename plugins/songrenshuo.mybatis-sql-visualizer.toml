@@ -16,3 +16,10 @@ sha256 = "f529895f3390ab4fe1b7d364fbdec7aada11a1cb0728505ade18076ade2bd000"
 version = "2026.12.8"
 package = "https://github.com/SongRenShuo/openidea-mybatis-sql-visualizer/releases/download/2026.12.8/songrenshuo.mybatis-sql-visualizer-2026.12.8.oiplugin"
 sha256 = "2ac977adcb7cbb4bbeb76997b0f04e0e7da7e5abad130ff906576898f88fe428"
+
+# 2026.12.12：修 PR review 两项 P2——两参数 exists/notExists 保留布尔前缀（默认关闭条件不再被当成无条件 EXISTS）；README 改正 sqlv_explain 数据库执行能力口径（三模式 + database.query 高风险说明）。
+# 资产 sha256 17c3c4a58471c12d87511eabb7b85238f5e2dc387eca183b5e544bdf6ba585db（CI 自报 == GitHub/Gitee 资产 == 两端下载实算）。
+[[versions]]
+version = "2026.12.12"
+package = "https://github.com/SongRenShuo/openidea-mybatis-sql-visualizer/releases/download/2026.12.12/songrenshuo.mybatis-sql-visualizer-2026.12.12.oiplugin"
+sha256 = "17c3c4a58471c12d87511eabb7b85238f5e2dc387eca183b5e544bdf6ba585db"

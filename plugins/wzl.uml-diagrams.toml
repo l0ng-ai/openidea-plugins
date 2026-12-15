@@ -1,0 +1,7 @@
+repository = "https://github.com/wzl521/openidea-uml-diagrams"
+suggest = ["pom.xml", "build.gradle", "build.gradle.kts"]
+
+[[versions]]
+version = "0.1.2"
+package = "https://github.com/wzl521/openidea-uml-diagrams/releases/download/v0.1.2/wzl.uml-diagrams-0.1.2.oiplugin"
+sha256 = "23c4c81941591b0c2065bad354f33495b982f86f2010b9a1062aeb1b1dcd0fbf"
