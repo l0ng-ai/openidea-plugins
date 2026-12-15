@@ -4,3 +4,8 @@ repository = "https://github.com/oh-just-another/code-scroll-openidea"
 version = "0.1.0"
 package = "https://github.com/oh-just-another/code-scroll-openidea/releases/download/v0.1.0/oh-just-another.code-scroll-0.1.0.oiplugin"
 sha256 = "5942d628a9779e5554cc7427f0c0b764d98881cfc6b9121bc141bcaf0fd1c8fd"
+
+[[versions]]
+version = "0.1.1"
+package = "https://github.com/oh-just-another/code-scroll-openidea/releases/download/v0.1.1/oh-just-another.code-scroll-0.1.1.oiplugin"
+sha256 = "a2f34800a074d2c6597fdada5d81a8aaac42c8b9463730689e4edbdfcaea008c"
