@@ -1,0 +1,6 @@
+repository = "https://github.com/iperson1337/openidea-linear-task-path"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/iperson1337/openidea-linear-task-path/releases/download/v0.1.0/iperson1337.linear-task-path-0.1.0.oiplugin"
+sha256 = "01e56a02c5a51afb3cfc8251b5e2774cb53badd614c6e2b479cd6b0befb87671"
