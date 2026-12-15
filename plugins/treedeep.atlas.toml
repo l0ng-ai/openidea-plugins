@@ -1,5 +1,5 @@
 repository = "https://github.com/treedeepc/oidea-code-atlas"
-suggest = ["Cargo.toml", "package.json", "pom.xml", "build.gradle.kts", "build.gradle", "pyproject.toml", "go.mod", "composer.json"]
+suggest = ["src", "README.md", "AGENTS.md", "package.json", "Cargo.toml", "pyproject.toml", "go.mod", "CMakeLists.txt"]
 
 [[versions]]
 version = "0.1.11"
