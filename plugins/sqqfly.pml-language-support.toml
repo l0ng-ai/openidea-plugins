@@ -1,6 +1,6 @@
 repository = "https://github.com/sqqfly/openidea-pml"
 
 [[versions]]
-version = "0.1.0"
-package = "https://github.com/sqqfly/openidea-pml/releases/download/v0.1.0/sqqfly.pml-language-support-0.1.0.oiplugin"
-sha256 = "07957af59c24246b8f05478cda21358a69e1c12072110bb7a4e5eeb05616f837"
+version = "0.1.1"
+package = "https://github.com/sqqfly/openidea-pml/releases/download/v0.1.1/sqqfly.pml-language-support-0.1.1.oiplugin"
+sha256 = "47a4db6875e4cfb2b22f2e37710320cd66898be4cf53d5fcc1be53a5a7f2babd"
