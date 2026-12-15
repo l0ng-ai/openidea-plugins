@@ -2,6 +2,11 @@ repository = "https://github.com/ralfsqual/openidea-sqltoy-navigator"
 suggest = ["pom.xml"]
 
 [[versions]]
+version = "0.1.2"
+package = "https://github.com/ralfsqual/openidea-sqltoy-navigator/releases/download/v0.1.2/ritsu.sqltoy-navigator-0.1.2.oiplugin"
+sha256 = "52ac5c374c2ab6427aead18c8f2fb9129b8fcc56fb16ffa0238d75b863314221"
+
+[[versions]]
 version = "0.1.1"
 package = "https://github.com/ralfsqual/openidea-sqltoy-navigator/releases/download/v0.1.1/ritsu.sqltoy-navigator-0.1.1.oiplugin"
 sha256 = "6c0610a50fa5f74d4cd2a675b17d73eb581113d741c15385716352e30d558d34"
