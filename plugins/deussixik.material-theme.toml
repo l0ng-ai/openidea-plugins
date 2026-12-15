@@ -1,0 +1,6 @@
+repository = "https://github.com/DeusSixik/openidea-material-theme"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/DeusSixik/openidea-material-theme/releases/download/v0.1.0/deussixik.material-theme-0.1.0.oiplugin"
+sha256 = "9aec56a6d9f2f09244aa019ebecfc355831bd8b678077adf6b12ac44da03b48f"
