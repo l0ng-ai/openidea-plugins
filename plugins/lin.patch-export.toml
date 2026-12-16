@@ -1,0 +1,7 @@
+repository = "https://github.com/ste-lin/openidea-patch-export"
+suggest = ["pom.xml"]
+
+[[versions]]
+version = "0.8.0"
+package = "https://github.com/ste-lin/openidea-patch-export/releases/download/v0.8.0/lin.patch-export-0.8.0.oiplugin"
+sha256 = "e99c415ec3bfe56c99c65a75558d0d0dc71624a66b77094f747864c30ab04c33"
