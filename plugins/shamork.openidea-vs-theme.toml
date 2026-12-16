@@ -4,3 +4,8 @@ repository = "https://github.com/shamork/openidea-vs-theme"
 version = "1.0.0"
 package = "https://github.com/shamork/openidea-vs-theme/releases/download/v1.0.0/shamork.openidea-vs-theme-1.0.0.oiplugin"
 sha256 = "5a6e5c09454684fade65bc9e49b384d2127e93bd9362263a497e87cd2df2fb14"
+
+[[versions]]
+version = "1.0.1"
+package = "https://github.com/shamork/openidea-vs-theme/releases/download/v1.0.1/shamork.openidea-vs-theme-1.0.1.oiplugin"
+sha256 = "916380b795f01f92a8b7795fd83fb0bac27462713b78ca43f0394101e89adc02"
