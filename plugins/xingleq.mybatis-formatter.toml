@@ -1,0 +1,6 @@
+repository = "https://github.com/xingleq/openidea-mybatis-formatter"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/xingleq/openidea-mybatis-formatter/releases/download/v0.1.0/xingleq.mybatis-formatter-0.1.0.oiplugin"
+sha256 = "16440405e0dc07c394c948f16a9030dda10022642bbcf31013cf805cdf2f6e6a"
