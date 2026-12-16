@@ -1,0 +1,6 @@
+repository = "https://github.com/qujunxian/Threxo-OpenIdea-Plugin"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/qujunxian/Threxo-OpenIdea-Plugin/releases/download/v0.1.0/qujunxian.threxo-0.1.0.oiplugin"
+sha256 = "4c84a7783b86c1adab93642fa6b2b0a651a799cf6981b55fb132e4f7fa3b2ff0"
