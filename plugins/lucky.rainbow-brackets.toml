@@ -3,4 +3,4 @@ repository = "https://github.com/lucky1129068432/openidea-rainbow-brackets"
 [[versions]]
 version = "0.1.0"
 package = "https://github.com/lucky1129068432/openidea-rainbow-brackets/releases/download/v0.1.0/lucky.rainbow-brackets-0.1.0.oiplugin"
-sha256 = "e8d6caabb825309bac31966938a532817fbeb83a18154b9c086640e8282cbf60"
+sha256 = "ade8bd8171d7d2ff10787dad7ef4f686cf786453a211dc4dbeb3d46709a876f1"
