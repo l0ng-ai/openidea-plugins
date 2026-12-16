@@ -1,6 +1,6 @@
 repository = "https://github.com/shamork/openidea-vs-migrate"
 
 [[versions]]
-version = "0.2.4"
-package = "https://github.com/shamork/openidea-vs-migrate/releases/download/v0.2.4/shamork.vs-migrate-0.2.4.oiplugin"
-sha256 = "216ea1eb1258b95fe50138525967df61cc70e483c44b3d3ca911a10af37db091"
+version = "0.2.6"
+package = "https://github.com/shamork/openidea-vs-migrate/releases/download/v0.2.6/shamork.vs-migrate-0.2.6.oiplugin"
+sha256 = "171f98df7df31a2e40fa8621ae4f2616fafe4d2f2658533cd3159bbf5557b440"
