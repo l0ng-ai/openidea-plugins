@@ -1,0 +1,6 @@
+repository = "https://github.com/Fyj2003/openidea-prompt-enhancer"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/Fyj2003/openidea-prompt-enhancer/releases/download/v0.1.0/fyj2003.prompt-enhancer-0.1.0.oiplugin"
+sha256 = "fe768cfabbca1e6a68ffdf316c27b278eabc45eec8c130eb1e5941f8bfc8f304"
