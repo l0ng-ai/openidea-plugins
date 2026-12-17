@@ -1,11 +1,7 @@
 repository = "https://github.com/feidao158/openidea-novel-fish-plugin"
 
+# 0.1.0 and 0.1.1 are intentionally omitted: their source-delete fallback can lose concurrent updates.
 [[versions]]
-version = "0.1.0"
-package = "https://github.com/feidao158/openidea-novel-fish-plugin/releases/download/v0.1.0/feidao158.novel-fish-0.1.0.oiplugin"
-sha256 = "beb404138d007a0c0adefaa83e4ca02a9e9d38e2a3cd6a9bae0272a4a612a4d7"
-
-[[versions]]
-version = "0.1.1"
-package = "https://github.com/feidao158/openidea-novel-fish-plugin/releases/download/v0.1.1/feidao158.novel-fish-0.1.1.oiplugin"
-sha256 = "598d3cad56f38a6a1a1009fb2a193b12b07cc8ef1dfa91963b51a02203c4ccf8"
+version = "0.1.2"
+package = "https://github.com/feidao158/openidea-novel-fish-plugin/releases/download/v0.1.2/feidao158.novel-fish-0.1.2.oiplugin"
+sha256 = "d58a1bc6c80a269cb480b9be7bfe34bfb5321251764271f8400896d236139e02"

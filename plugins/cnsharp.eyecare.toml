@@ -9,3 +9,8 @@ sha256 = "9a98e5687915404e2901cf633e45f605d525d78d78d56b5b0a5aa3546d0913c2"
 version = "0.2.0"
 package = "https://github.com/cnsharp/eye-care-themes-openidea/releases/download/v0.2.0/cnsharp.eyecare-0.2.0.oiplugin"
 sha256 = "e4c98e0cbf8cd316acf377147834d0901997fa6d1a83ce33b7e581ef5a2c520d"
+
+[[versions]]
+version = "0.3.0"
+package = "https://github.com/cnsharp/eye-care-themes-openidea/releases/download/v0.3.0/cnsharp.eyecare-0.3.0.oiplugin"
+sha256 = "d8597f93a8721306cafea9c3dfe3362d3b2afe38140b5282282e61312879e293"

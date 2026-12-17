@@ -1,0 +1,7 @@
+repository = "https://github.com/MasonDengCoder/openidea-js-console"
+suggest = ["package.json"]
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/MasonDengCoder/openidea-js-console/releases/download/v0.1.0/dengmingshuang.console-log-0.1.0.oiplugin"
+sha256 = "26284445f344e3bdf6875ae8a3c1365b3c36bc751d9d7bcbc68904f3c30fe87b"

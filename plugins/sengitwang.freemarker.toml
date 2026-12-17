@@ -1,0 +1,6 @@
+repository = "https://github.com/sengitwang/openidea-freemarker"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/sengitwang/openidea-freemarker/releases/download/v0.1.0/sengitwang.freemarker-0.1.0.oiplugin"
+sha256 = "2dc0f2f14e0a1205b8cde59a2dc08b3a7a79a165598a25b6a146bbc528a6d6fd"

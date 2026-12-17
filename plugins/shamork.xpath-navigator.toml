@@ -1,0 +1,6 @@
+repository = "https://github.com/shamork/openidea-xpath-navigator"
+
+[[versions]]
+version = "0.2.1"
+package = "https://github.com/shamork/openidea-xpath-navigator/releases/download/v0.2.1/shamork.xpath-navigator-0.2.1.oiplugin"
+sha256 = "f2fdc58d352833c2e362b0213a9a5a2366ef04f36a26a8ff03bd3a2a752fbbae"

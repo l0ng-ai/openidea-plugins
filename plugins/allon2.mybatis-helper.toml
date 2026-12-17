@@ -62,3 +62,23 @@ sha256 = "7709bb09d30859b6095c4afe45e1e4d3da1c7fd727b8265e749ca509c868881e"
 version = "0.7.3"
 package = "https://github.com/allon2/mybatis-helper/releases/download/v0.7.3/allon2.mybatis-helper-0.7.3.oiplugin"
 sha256 = "f7a4ed89b9658921d709241456b3f23e82a995a8f621667667df0cffd01316ef"
+
+# 0.7.4 adds Convert to camelCase and Copy: two editor context-menu entries
+# (MyBatis Helper submenu) turn the selected column or field (double-click
+# picks one) into lowerCamelCase or UpperCamelCase and copy it to the
+# clipboard — PARENT_DEPID / parent_depid / ParentDeptId becomes
+# parentDepid / ParentDepid for pasting into a resultMap, entity or service.
+# Chinese menu titles ship via the package's locales/zh-CN.json. Background
+# indexing stops exhausting the host's navigation association budget:
+# runtime-typed call sites (Map/List/String receivers) no longer publish dead
+# tstmt: anchors, and the per-file member/declaration scans are single-pass —
+# the remaining fuel-crash shape on 6,000+-file projects (issue #4). Overloaded
+# methods no longer jump to each other: method gutter arrows resolve through a
+# new XML-only xstmt: key.
+# The v0.7.4 release asset was replaced when the READMEs and marketplace
+# descriptions picked up the new feature, so the checksum below is the
+# latest re-signed package's.
+[[versions]]
+version = "0.7.4"
+package = "https://github.com/allon2/mybatis-helper/releases/download/v0.7.4/allon2.mybatis-helper-0.7.4.oiplugin"
+sha256 = "ea37e31b7b1b724c31d776e2c2233fa01a496791842b8d245bd912b911454ed5"
