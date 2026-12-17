@@ -70,3 +70,8 @@ sha256 = "3c60e78843ed3d498da232c43869c8cbafdd9883f4df039a0254e3c892535393"
 version = "0.1.45"
 package = "https://github.com/treedeepc/oidea-code-atlas/releases/download/v0.1.45/treedeep.atlas-0.1.45.oiplugin"
 sha256 = "1c6e52492d3ca5886395d369bbe0658f6c6ee688f121c2086b30f83f8ce833af"
+
+[[versions]]
+version = "0.1.46"
+package = "https://github.com/treedeepc/oidea-code-atlas/releases/download/v0.1.46/treedeep.atlas-0.1.46.oiplugin"
+sha256 = "7f07dd03b87d564c86530ba1fd1c1aa8d5cd933d7064f2fc21a7691502d9f8c0"
