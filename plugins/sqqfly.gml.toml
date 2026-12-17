@@ -1,0 +1,6 @@
+repository = "https://github.com/sqqfly/openidea-gml"
+
+[[versions]]
+version = "0.1.4"
+package = "https://github.com/sqqfly/openidea-gml/releases/download/v0.1.4/sqqfly.gml-0.1.4.oiplugin"
+sha256 = "5f0db31b2064f920f9cbb94d293bf5b2c2be85aaa9ea98cc8b31a4b164f49bf5"
