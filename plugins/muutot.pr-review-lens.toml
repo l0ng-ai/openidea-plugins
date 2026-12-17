@@ -29,3 +29,8 @@ sha256 = "0c1082f4aea456b96f596fd5f78e415c16fe947b80188503b03da150cab1148e"
 version = "1.2.0"
 package = "https://github.com/muutot/openidea-pr-review-lens/releases/download/v1.2.0/muutot.pr-review-lens-1.2.0.oiplugin"
 sha256 = "1f3cae468f2e94d6ab28393fa3cd0f64aff4395a5cdd0903292d804227f4f0d4"
+
+[[versions]]
+version = "1.2.2"
+package = "https://github.com/muutot/openidea-pr-review-lens/releases/download/v1.2.2/muutot.pr-review-lens-1.2.2.oiplugin"
+sha256 = "c4cc0e7afc2eedc47c71519b706c30969b8db9fdb075ac301a3cb70cb79b21c1"
