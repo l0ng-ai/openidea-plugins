@@ -9,3 +9,8 @@ sha256 = "ade8bd8171d7d2ff10787dad7ef4f686cf786453a211dc4dbeb3d46709a876f1"
 version = "0.2.0"
 package = "https://github.com/lucky1129068432/openidea-rainbow-brackets/releases/download/v0.2.0/lucky.rainbow-brackets-0.2.0.oiplugin"
 sha256 = "14c407107eadf2dbae7825e44e257ae17143ce7d1bf2ba665efccb392c8797df"
+
+[[versions]]
+version = "0.3.0"
+package = "https://github.com/lucky1129068432/openidea-rainbow-brackets/releases/download/v0.3.0/lucky.rainbow-brackets-0.3.0.oiplugin"
+sha256 = "63be05ab02638f816ce6c95192cd99f9363e3d1c2b394d68b750548392d18d11"
