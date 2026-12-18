@@ -17,3 +17,15 @@ repository = "https://github.com/springeye/kotlin-toolchain"
 version = "0.1.2"
 package = "https://github.com/springeye/kotlin-toolchain/releases/download/v0.1.2/springeye.kotlin-toolchain-0.1.2.oiplugin"
 sha256 = "d535636d1f4a727b36153dd64d5ed631ff393e525c173a65c3dd9e31ff215985"
+
+# 0.1.3 targets plugin API 1.24 (IDE v0.1.61): New Project wizard
+# integration via contributes.projectGenerators (five CLI-accurate template
+# forms, KMP platform multi-select, wrapper scripts in generated projects),
+# wrapper-aware run/test configurations, wrapper detection with a one-click
+# "Add Kotlin wrapper scripts" fix, CLI version compatibility hints, official
+# New File skeletons, and full Kotlin CLI 0.15.0 alignment (schema, builtin
+# catalogue aliases, diagnostics).
+[[versions]]
+version = "0.1.3"
+package = "https://github.com/springeye/kotlin-toolchain/releases/download/v0.1.3/springeye.kotlin-toolchain-0.1.3.oiplugin"
+sha256 = "f92a28c554628d1e06b4971847d851ada710d852738823817b7f0401021c00ef"
