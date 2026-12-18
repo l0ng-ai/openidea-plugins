@@ -1,0 +1,4 @@
+name = "sillage-sun"
+owners = ["sillage-sun"]                 # GitHub accounts that may change these entries
+keys = ["w6bxxCSf90dAGVPC+0CPbD6x9UrkA6YRye/a/twtGLg="]            # add new keys here; older ones stay valid
+revoked-keys = []                  # keys whose packages must no longer install

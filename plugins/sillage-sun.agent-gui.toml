@@ -1,0 +1,11 @@
+repository = "https://github.com/sillage-sun/agent-gui-plugin"
+
+[[versions]]
+version = "0.2.0"
+package = "https://github.com/sillage-sun/agent-gui-plugin/releases/download/v0.2.0/alice.agent-gui-0.2.0.oiplugin"
+sha256 = "fa05a87435cf805e9bbecf28bf4019fa9d0b854657b2777b7e19345a716d6c77"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/sillage-sun/agent-gui-plugin/releases/download/v0.1.0/alice.agent-gui-0.1.0.oiplugin"
+sha256 = "580b37f5f42430ea000d007a55258a61a9dcf55454ff621bd072e644244c303a"
