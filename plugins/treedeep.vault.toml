@@ -1,5 +1,5 @@
 repository = "https://github.com/treedeepc/oidea-document-vault"
-suggest = ["README.md", "readme.md", "README.zh-CN.md", "README.markdown", "AGENTS.md", "CLAUDE.md", "CONTRIBUTING.md", "docs"]
+suggest = [".treedeep-vault", "README.md", "readme.md", "README.zh-CN.md", "AGENTS.md", "CLAUDE.md", "CONTRIBUTING.md", "docs"]
 
 [[versions]]
 version = "0.1.1"
