@@ -1,0 +1,6 @@
+repository = "https://github.com/sengitwang/openidea-color-lens"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/sengitwang/openidea-color-lens/releases/download/v0.1.0/sengitwang.color-lens-0.1.0.oiplugin"
+sha256 = "0554d713478b14d58efa00fed95142f17b8081c521b279f9c2a8577394d5c40f"
