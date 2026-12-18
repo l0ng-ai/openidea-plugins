@@ -1,0 +1,7 @@
+repository = "https://github.com/treedeepc/oidea-learning-workshop"
+suggest = ["course.atlas-course.json"]
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/treedeepc/oidea-learning-workshop/releases/download/v0.1.0/treedeep.study-0.1.0.oiplugin"
+sha256 = "8e1bc01131492977519594b3501863315fbb4e89d1fdcd712912be9f8c3d93a3"
