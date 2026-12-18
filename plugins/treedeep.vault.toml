@@ -40,3 +40,13 @@ sha256 = "de8dfd4907b5da01b53e7263627461d041799bd580fa8fe0910f07d1b15eb6dd"
 version = "0.1.8"
 package = "https://github.com/treedeepc/oidea-document-vault/releases/download/v0.1.8/treedeep.vault-0.1.8.oiplugin"
 sha256 = "d1c8544979bdd5d2144733a8d0de032b31e02d82ce901f371347ebea06805aff"
+
+[[versions]]
+version = "0.1.9"
+package = "https://github.com/treedeepc/oidea-document-vault/releases/download/v0.1.9/treedeep.vault-0.1.9.oiplugin"
+sha256 = "4efbb8fdc777fb07f81749594ebfde372a9b8d803cf7347f6b0ccd3a45c01e28"
+
+[[versions]]
+version = "0.1.10"
+package = "https://github.com/treedeepc/oidea-document-vault/releases/download/v0.1.10/treedeep.vault-0.1.10.oiplugin"
+sha256 = "55017f261b502036c93e1c27023a57affa425bc1117c189c5bc7a0e37eb353d0"
