@@ -4,3 +4,8 @@ repository = "https://github.com/treedeepc/oidea-document-vault"
 version = "0.1.1"
 package = "https://github.com/treedeepc/oidea-document-vault/releases/download/v0.1.1/treedeep.vault-0.1.1.oiplugin"
 sha256 = "b6d3bdb7657e81acdad97626613b6c86f8b4df44c470a8b06cc437847fee3dad"
+
+[[versions]]
+version = "0.1.2"
+package = "https://github.com/treedeepc/oidea-document-vault/releases/download/v0.1.2/treedeep.vault-0.1.2.oiplugin"
+sha256 = "2f160d6d0270b10ed82cc6c53b015bacfa4e6405bfaa3f9ee2ef9392e6d325f9"
