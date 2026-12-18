@@ -1,4 +1,5 @@
 repository = "https://github.com/treedeepc/oidea-document-vault"
+suggest = [".treedeep-vault", ".obsidian", "notes", "journal", "wiki", "docs", "mkdocs.yml", "SUMMARY.md"]
 
 [[versions]]
 version = "0.1.1"
