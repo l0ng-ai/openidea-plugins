@@ -1,0 +1,7 @@
+repository = "https://github.com/HongYan789/openidea-http-client"
+suggest = ["http-client.env.json", "pom.xml", "build.gradle", "build.gradle.kts"]
+
+[[versions]]
+version = "1.0.0"
+package = "https://github.com/HongYan789/openidea-http-client/releases/download/v1.0.0/hongyan.http-client-1.0.0.oiplugin"
+sha256 = "5ac695f17160a8f59fe615956d2829154986167d62ff743d4eb13dce094990ec"
