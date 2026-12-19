@@ -1,0 +1,6 @@
+repository = "https://github.com/jericho-yu/openidea-config-sync"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/jericho-yu/openidea-config-sync/releases/download/v0.1.0/jericho-yu.config-sync-0.1.0.oiplugin"
+sha256 = "1001a07f2544f16196fdc10ce27c994133d7098e717eddb889cce38bc90c7e89"

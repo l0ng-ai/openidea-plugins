@@ -1,0 +1,7 @@
+repository = "https://github.com/fidelee/Maven-Search"
+suggest = ["pom.xml", "build.gradle", "build.gradle.kts"]
+
+[[versions]]
+version = "1.0.9"
+package = "https://github.com/fidelee/Maven-Search/releases/download/v1.0.9/fidelee.maven-search-1.0.9.oiplugin"
+sha256 = "af7b95bc3162731cdec1d815ec0b7875487919180fb414e22b61785fc21c6ead"

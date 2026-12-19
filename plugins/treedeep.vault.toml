@@ -1,6 +1,52 @@
 repository = "https://github.com/treedeepc/oidea-document-vault"
+suggest = [".treedeep-vault", "README.md", "readme.md", "README.zh-CN.md", "AGENTS.md", "CLAUDE.md", "CONTRIBUTING.md", "docs"]
 
 [[versions]]
 version = "0.1.1"
 package = "https://github.com/treedeepc/oidea-document-vault/releases/download/v0.1.1/treedeep.vault-0.1.1.oiplugin"
 sha256 = "b6d3bdb7657e81acdad97626613b6c86f8b4df44c470a8b06cc437847fee3dad"
+
+[[versions]]
+version = "0.1.2"
+package = "https://github.com/treedeepc/oidea-document-vault/releases/download/v0.1.2/treedeep.vault-0.1.2.oiplugin"
+sha256 = "2f160d6d0270b10ed82cc6c53b015bacfa4e6405bfaa3f9ee2ef9392e6d325f9"
+
+[[versions]]
+version = "0.1.3"
+package = "https://github.com/treedeepc/oidea-document-vault/releases/download/v0.1.3/treedeep.vault-0.1.3.oiplugin"
+sha256 = "7fdab3ef67c813b0a273292190b4806663deef6e29aa04af9a56be673eef94d8"
+
+[[versions]]
+version = "0.1.4"
+package = "https://github.com/treedeepc/oidea-document-vault/releases/download/v0.1.4/treedeep.vault-0.1.4.oiplugin"
+sha256 = "adcb2f07e5c86ce1ae96f2aaa575c3bc2f4e415a37b1968b457ab038e4b51d6f"
+
+[[versions]]
+version = "0.1.5"
+package = "https://github.com/treedeepc/oidea-document-vault/releases/download/v0.1.5/treedeep.vault-0.1.5.oiplugin"
+sha256 = "5d25950d089428101089b2a03f8ea8525ebe1a4d5c3cc523f69f43a66ad5b272"
+
+[[versions]]
+version = "0.1.6"
+package = "https://github.com/treedeepc/oidea-document-vault/releases/download/v0.1.6/treedeep.vault-0.1.6.oiplugin"
+sha256 = "014d9f2fb5a4da9bc2b972e795e955f5a3a4b295a6ad449dd3fca58de5fa905a"
+
+[[versions]]
+version = "0.1.7"
+package = "https://github.com/treedeepc/oidea-document-vault/releases/download/v0.1.7/treedeep.vault-0.1.7.oiplugin"
+sha256 = "de8dfd4907b5da01b53e7263627461d041799bd580fa8fe0910f07d1b15eb6dd"
+
+[[versions]]
+version = "0.1.8"
+package = "https://github.com/treedeepc/oidea-document-vault/releases/download/v0.1.8/treedeep.vault-0.1.8.oiplugin"
+sha256 = "d1c8544979bdd5d2144733a8d0de032b31e02d82ce901f371347ebea06805aff"
+
+[[versions]]
+version = "0.1.9"
+package = "https://github.com/treedeepc/oidea-document-vault/releases/download/v0.1.9/treedeep.vault-0.1.9.oiplugin"
+sha256 = "4efbb8fdc777fb07f81749594ebfde372a9b8d803cf7347f6b0ccd3a45c01e28"
+
+[[versions]]
+version = "0.1.10"
+package = "https://github.com/treedeepc/oidea-document-vault/releases/download/v0.1.10/treedeep.vault-0.1.10.oiplugin"
+sha256 = "55017f261b502036c93e1c27023a57affa425bc1117c189c5bc7a0e37eb353d0"

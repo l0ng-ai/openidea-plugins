@@ -1,0 +1,11 @@
+repository = "https://github.com/Jonni-java/OiGitToolBox"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/Jonni-java/OiGitToolBox/releases/download/v0.1.0/suncall.oi.gittoolbox-0.1.0.oiplugin"
+sha256 = "9b4a46a0e7e9a67e700d92657221cece8f926ece9a62e103d41e7836302ba3f2"
+
+[[versions]]
+version = "0.1.1"
+package = "https://github.com/Jonni-java/OiGitToolBox/releases/download/v0.1.1/suncall.oi.gittoolbox-0.1.1.oiplugin"
+sha256 = "1d338e5fccacd62bd6378b07060e887514a4327463795fdff9cc598c2bb92832"

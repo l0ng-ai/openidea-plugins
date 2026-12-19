@@ -9,3 +9,8 @@ sha256 = "ac6f3aef2afc2690c2810c3f3cf441c82715cd3459d64f34409a1f256c6f7bc3"
 version = "0.1.6"
 package = "https://github.com/acoradd/openidea-plugin/releases/download/mapstruct-v0.1.6/acoradd.mapstruct-0.1.6.oiplugin"
 sha256 = "ec3699a176b8b04986855cd7f8e24db9175b32500e6adc533f98842baf814560"
+
+[[versions]]
+version = "0.1.7"
+package = "https://github.com/acoradd/openidea-plugin/releases/download/mapstruct-v0.1.7/acoradd.mapstruct-0.1.7.oiplugin"
+sha256 = "1abcb0e3972f3726f647913adbf8047025ddae8d3aaa9b6e3df2d1c088bcb4f6"

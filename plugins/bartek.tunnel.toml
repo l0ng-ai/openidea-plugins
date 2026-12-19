@@ -1,0 +1,6 @@
+repository = "https://github.com/bartekczyz/openidea-plugins"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/bartekczyz/openidea-plugins/releases/download/tunnel-v0.1.0/bartek.tunnel-0.1.0.oiplugin"
+sha256 = "29811afe6360b603d438b151a83d5c10b7199c94f54c30934234d885c52e20f2"

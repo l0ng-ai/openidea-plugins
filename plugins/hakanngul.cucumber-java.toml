@@ -1,0 +1,7 @@
+repository = "https://github.com/hakanngul/openidea-cucumber-java"
+suggest = ["pom.xml", "build.gradle", "build.gradle.kts"]
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/hakanngul/openidea-cucumber-java/releases/download/v0.1.0/hakanngul.cucumber-java-0.1.0.oiplugin"
+sha256 = "ca0d3b9daa62cafc94200117220e1432851707f626f4b3da0fb9ed6d2164a5e3"
