@@ -1,5 +1,5 @@
 repository = "https://github.com/treedeepc/oidea-learning-workshop"
-suggest = ["course.oicourse"]
+suggest = ["course.oicourse", "lessons", "teaching", "exercises", "tutorials", "examples", "docs", "README.md"]
 
 [[versions]]
 version = "0.1.0"
