@@ -1,0 +1,7 @@
+repository = "https://gitee.com/xrr314/open-idea-xml-ognl"
+suggest = ["pom.xml", "build.gradle", "build.gradle.kts", "settings.gradle", "settings.gradle.kts"]
+
+[[versions]]
+version = "0.1.0"
+package = "https://gitee.com/xrr314/open-idea-xml-ognl/releases/download/v0.1.0/xrr.xml-ognl-0.1.0.oiplugin"
+sha256 = "59d7b9e3a5de1dd41f721d62194d95810d69f0faeb80d9a7b13449ea647bcf69"
