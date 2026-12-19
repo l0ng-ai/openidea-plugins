@@ -1,0 +1,7 @@
+repository = "https://github.com/siriusfreak/better-gitlab"
+suggest = [".gitlab-ci.yml"]
+
+[[versions]]
+version = "1.0.0"
+package = "https://github.com/siriusfreak/better-gitlab/releases/download/v1.0.0/gleisdreieck.better-gitlab-1.0.0.oiplugin"
+sha256 = "d8e84083efd16d4d4bebfa492b2de2f1af3a74b5e34366b72b6d503e31887994"
