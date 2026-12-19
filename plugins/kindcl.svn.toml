@@ -1,0 +1,6 @@
+repository = "https://github.com/kindcl/openidea-svn"
+
+[[versions]]
+version = "1.0.1"
+package = "https://github.com/kindcl/openidea-svn/releases/download/v1.0.1/kindcl.svn-1.0.1.oiplugin"
+sha256 = "b420cbb98eece6594a9abdf6cf7fdf41daae122c8125ccc1b0304367634de38a"
