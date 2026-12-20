@@ -4,3 +4,8 @@ repository = "https://github.com/jericho-yu/openidea-config-sync"
 version = "0.1.0"
 package = "https://github.com/jericho-yu/openidea-config-sync/releases/download/v0.1.0/jericho-yu.config-sync-0.1.0.oiplugin"
 sha256 = "1001a07f2544f16196fdc10ce27c994133d7098e717eddb889cce38bc90c7e89"
+
+[[versions]]
+version = "0.1.1"
+package = "https://github.com/jericho-yu/openidea-config-sync/releases/download/v0.1.1/jericho-yu.config-sync-0.1.1.oiplugin"
+sha256 = "83b48d10743723beab182c1eca36a0239ac43512b289cabc0f988a451e6aa929"

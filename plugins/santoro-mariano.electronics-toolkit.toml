@@ -1,0 +1,6 @@
+repository = "https://github.com/santoro-mariano/openidea-plugins"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/santoro-mariano/openidea-plugins/releases/download/electronics-toolkit-v0.1.0/santoro-mariano.electronics-toolkit-0.1.0.oiplugin"
+sha256 = "d3d0585a14739d8f0c50194799f52a5e60eb678f9aaa1f67517d579aa8cf035a"

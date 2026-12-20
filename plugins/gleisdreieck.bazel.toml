@@ -40,3 +40,13 @@ sha256 = "9da911ba0eb22454b037af28a35d8c4957479aa961c9aa2e5549c3c3c7994ffe"
 version = "0.2.0"
 package = "https://github.com/siriusfreak/gleisdreieck/releases/download/v0.2.0/gleisdreieck.bazel-0.2.0.oiplugin"
 sha256 = "2772d3c592592cc8c0fdddfd5c856c148445a23dfea602d144cc9f53861e365a"
+
+[[versions]]
+version = "0.2.1"
+package = "https://github.com/siriusfreak/gleisdreieck/releases/download/v0.2.1/gleisdreieck.bazel-0.2.1.oiplugin"
+sha256 = "48a3f32eacf9239ca12cf8650b83de9c40b8685404ae66362e189b7fc36b1a58"
+
+[[versions]]
+version = "0.2.2"
+package = "https://github.com/siriusfreak/gleisdreieck/releases/download/v0.2.2/gleisdreieck.bazel-0.2.2.oiplugin"
+sha256 = "be202b5b4bcfd75a20d6eded2c5542df67a53c5087898aed0fdd948b9a0b2fe8"

@@ -2,6 +2,6 @@ repository = "https://github.com/chenhai8/open-apifox-sync"
 suggest = ["pom.xml", "build.gradle", "build.gradle.kts"]
 
 [[versions]]
-version = "1.0.0"
-package = "https://github.com/chenhai8/open-apifox-sync/releases/download/v1.0.0/chenhai8.open-apifox-sync-1.0.0.oiplugin"
-sha256 = "65781da75d20113425768d6546282a873a05495f8b232518f151ff2eb24bf173"
+version = "1.0.1"
+package = "https://github.com/chenhai8/open-apifox-sync/releases/download/v1.0.1/chenhai8.open-apifox-sync-1.0.1.oiplugin"
+sha256 = "154cfe43e563ca42a3ebf50c663afa8669ff3864d40025faa570f0f16abe76bc"

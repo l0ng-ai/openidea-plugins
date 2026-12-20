@@ -5,3 +5,8 @@ suggest = ["go.mod", "go.work"]
 version = "0.1.0"
 package = "https://github.com/NoroSaroyan/openidea-go-profiler/releases/download/v0.1.0/norosaroyan.go-profiler-0.1.0.oiplugin"
 sha256 = "59cae7331b0f2360ab432b2f895ef000e9bb033840d9084aca87d31b15c49784"
+
+[[versions]]
+version = "0.9.1"
+package = "https://github.com/NoroSaroyan/openidea-go-profiler/releases/download/v0.9.1/norosaroyan.go-profiler-0.9.1.oiplugin"
+sha256 = "a8df552f01695237cd34b4cef3a64d7210767d4a30382d412bcd05506a37677b"

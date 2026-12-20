@@ -82,3 +82,19 @@ sha256 = "f7a4ed89b9658921d709241456b3f23e82a995a8f621667667df0cffd01316ef"
 version = "0.7.4"
 package = "https://github.com/allon2/mybatis-helper/releases/download/v0.7.4/allon2.mybatis-helper-0.7.4.oiplugin"
 sha256 = "ea37e31b7b1b724c31d776e2c2233fa01a496791842b8d245bd912b911454ed5"
+
+# 0.7.41 fixes a background-indexing crash (issue #6, reported with a full
+# root-cause analysis): a Java text block ("""...""") holding full-width
+# punctuation (。, 「, …) killed the plugin with "exceeded its CPU budget"
+# — the scanners read the block's body as code (""" parsed as two empty
+# strings plus a plain quote) and class_members_of's identifier arm entered
+# on the first byte (0xE3 reads as ã, an identifier char) while its
+# per-character run scan found nothing, stepping nowhere until the 5-billion
+# fuel budget died. Text blocks are now lexed as one literal through every
+# Java scanner and the identifier arm enters only on a whole identifier
+# character; non-ASCII field names still resolve, annotation SQL and
+# statement calls written in text blocks still navigate.
+[[versions]]
+version = "0.7.41"
+package = "https://github.com/allon2/mybatis-helper/releases/download/v0.7.41/allon2.mybatis-helper-0.7.41.oiplugin"
+sha256 = "7505a94b945d522e159ff27d1a550233409a1a5fd4b72233f643072050b85ee8"
