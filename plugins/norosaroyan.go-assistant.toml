@@ -1,0 +1,7 @@
+repository = "https://github.com/NoroSaroyan/openidea-go-assistant"
+suggest = ["go.mod", "go.work"]
+
+[[versions]]
+version = "0.3.0"
+package = "https://github.com/NoroSaroyan/openidea-go-assistant/releases/download/v0.3.0/norosaroyan.go-assistant-0.3.0.oiplugin"
+sha256 = "1566a5f0cff5956f60b22060bf8be62b20c73f8d993cafb536392601bda5da16"
