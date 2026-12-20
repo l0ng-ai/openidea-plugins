@@ -1,0 +1,6 @@
+repository = "https://github.com/santoro-mariano/openidea-plugins"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/santoro-mariano/openidea-plugins/releases/download/pio-assembly-v0.1.0/santoro-mariano.pio-0.1.0.oiplugin"
+sha256 = "39874591de0166134b1a60909579ad2f675aad2fb8838abfc26a5d149709cecf"
