@@ -5,3 +5,8 @@ suggest = ["go.mod", "go.work"]
 version = "0.3.0"
 package = "https://github.com/NoroSaroyan/openidea-go-assistant/releases/download/v0.3.0/norosaroyan.go-assistant-0.3.0.oiplugin"
 sha256 = "1566a5f0cff5956f60b22060bf8be62b20c73f8d993cafb536392601bda5da16"
+
+[[versions]]
+version = "0.4.0"
+package = "https://github.com/NoroSaroyan/openidea-go-assistant/releases/download/v0.4.0/norosaroyan.go-assistant-0.4.0.oiplugin"
+sha256 = "b3965b435a5f02dcf88855fb8ac287642566c3bfc1c7b1d4f8f72cec4bb166c5"
