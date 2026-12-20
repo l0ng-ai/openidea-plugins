@@ -1,0 +1,6 @@
+repository = "https://github.com/santoro-mariano/openidea-plugins"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/santoro-mariano/openidea-plugins/releases/download/rust-crate-manager-v0.1.0/santoro-mariano.rust-crate-manager-0.1.0.oiplugin"
+sha256 = "ae4552aee75e0292d7962823386cd7447f4dc996a9849bcff31db65e4b071870"
