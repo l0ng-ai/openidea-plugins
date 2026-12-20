@@ -1,0 +1,6 @@
+repository = "https://github.com/pojokcodeid/openidea-cfml"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/pojokcodeid/openidea-cfml/releases/download/v0.1.0/cfmleditor.cfml-0.1.0.oiplugin"
+sha256 = "8acba883901581d02b5edc7ddca9d80850963946157503061c5b47fe68134fe3"
