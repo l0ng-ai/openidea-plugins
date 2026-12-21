@@ -1,6 +1,11 @@
 repository = "https://github.com/xiaohuiduan/apimocktle-openidea"
 
 [[versions]]
+version = "1.1.0"
+package = "https://github.com/xiaohuiduan/apimocktle-openidea/releases/download/v1.1.0/apimocktle.openidea-1.1.0.oiplugin"
+sha256 = "4fbed9e4ad4f7b5dcdff23e46317f10fbbf64f9cc7869944b9c6425c2832057c"
+
+[[versions]]
 version = "1.0.0"
 package = "https://github.com/xiaohuiduan/apimocktle-openidea/releases/download/v1.0.0/apimocktle.openidea-1.0.0.oiplugin"
 sha256 = "d61518ff6b757bc086f1e89ba44ac7049d165f5aba7430afe485d8a1d28e0ada"
