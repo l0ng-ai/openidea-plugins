@@ -1,0 +1,6 @@
+repository = "https://github.com/yuno1689/wb-fast-deploy"
+
+[[versions]]
+version = "0.3.0"
+package = "https://github.com/yuno1689/wb-fast-deploy/releases/download/v0.3.0-raymond/raymond.fast-deploy-0.3.0.oiplugin"
+sha256 = "c47071a0ede361ab1ac7590d6b4c66131b1760ab14ec49ccdc0854a25b4d936c"
