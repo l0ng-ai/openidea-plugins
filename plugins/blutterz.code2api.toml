@@ -5,3 +5,8 @@ suggest = ["pom.xml", "build.gradle", "build.gradle.kts"]
 version = "0.4.0"
 package = "https://github.com/blutterz/code2api/releases/download/v0.4.0/blutterz.code2api-0.4.0.oiplugin"
 sha256 = "95a351aa770a91bd2c3444c9b1725a8dbdd1024b176a4d7c94c8d2f3b0ad9db7"
+
+[[versions]]
+version = "0.4.1"
+package = "https://github.com/blutterz/code2api/releases/download/v0.4.1/blutterz.code2api-0.4.1.oiplugin"
+sha256 = "31ae45783534aee8eced90cc390e1e29a579fd8901595de39693f6493389221c"
