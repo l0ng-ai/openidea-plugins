@@ -1,0 +1,7 @@
+repository = "https://github.com/chenglitao521/yaix-openidea"
+suggest = ["yapi.xml", "src/main/resources/yapi.xml"]
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/chenglitao521/yaix-openidea/releases/download/v0.1.0/streamax.yaix-0.1.0.oiplugin"
+sha256 = "d829bc19f3b10c1374baa19e86b5c0dc3b5f6f3d3f6a4301c780a27dbc4e4ed2"
