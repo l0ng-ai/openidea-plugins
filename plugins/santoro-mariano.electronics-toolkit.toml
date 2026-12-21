@@ -9,3 +9,13 @@ sha256 = "d3d0585a14739d8f0c50194799f52a5e60eb678f9aaa1f67517d579aa8cf035a"
 version = "0.1.1"
 package = "https://github.com/santoro-mariano/openidea-plugins/releases/download/electronics-toolkit-v0.1.1/santoro-mariano.electronics-toolkit-0.1.1.oiplugin"
 sha256 = "fc0cd999939dceb9a00675211c10075ff443e755d231a5a9f4e9f6689a0472e5"
+
+[[versions]]
+version = "0.1.2"
+package = "https://github.com/santoro-mariano/openidea-plugins/releases/download/electronics-toolkit-v0.1.2/santoro-mariano.electronics-toolkit-0.1.2.oiplugin"
+sha256 = "d2fbc61d7fe5436054aff7f8f72f2e8a65e7cdfd8baa984aa386bc19fce90a26"
+
+[[versions]]
+version = "0.1.3"
+package = "https://github.com/santoro-mariano/openidea-plugins/releases/download/electronics-toolkit-v0.1.3/santoro-mariano.electronics-toolkit-0.1.3.oiplugin"
+sha256 = "fb8afbda76eb068a9c8d08c9ca10bef66c5a9e86c72d0a0327ac49f5f272325e"
