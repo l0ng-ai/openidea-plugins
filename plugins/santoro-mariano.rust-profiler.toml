@@ -1,0 +1,7 @@
+repository = "https://github.com/santoro-mariano/openidea-plugins"
+suggest = ["Cargo.toml"]
+
+[[versions]]
+version = "0.1.1"
+package = "https://github.com/santoro-mariano/openidea-plugins/releases/download/rust-profiler-v0.1.1/santoro-mariano.rust-profiler-0.1.1.oiplugin"
+sha256 = "47ec0c6daedf92fb7b8544c53b18f6c8c3b01c29aa3bf07d46557c15474ce9eb"
