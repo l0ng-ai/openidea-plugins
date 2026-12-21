@@ -1,0 +1,6 @@
+repository = "https://github.com/lusy37/git-lantern"
+
+[[versions]]
+version = "0.1.3"
+package = "https://github.com/lusy37/git-lantern/releases/download/v0.1.3/gitlantern.tools-0.1.3.oiplugin"
+sha256 = "4f37e24b7b46cb5885bf91abf0ec1e8a78d7a3f8eecc1c5cbaa88fc20ae906b5"
