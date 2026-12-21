@@ -1,0 +1,6 @@
+repository = "https://github.com/sengitwang/openidea-java-nav"
+
+[[versions]]
+version = "0.3.0"
+package = "https://github.com/sengitwang/openidea-java-nav/releases/download/v0.3.0/sengitwang.code-bridge-0.3.0.oiplugin"
+sha256 = "ca07be702444965aacf8d0e935eab59edd84b5a056e8b63b347d500581f56e7d"
