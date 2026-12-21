@@ -1,0 +1,6 @@
+repository = "https://github.com/tyh97/openidea-gerrit-push"
+
+[[versions]]
+version = "0.2.9"
+package = "https://github.com/tyh97/openidea-gerrit-push/releases/download/v0.2.9/tyh97.gerrit-push-0.2.9.oiplugin"
+sha256 = "5d63eb61331d97f34ce1391781b4873a8fd2bb4540a56d59735b4c03a655f7a7"
