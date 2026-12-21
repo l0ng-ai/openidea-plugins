@@ -1,4 +1,5 @@
 repository = "https://github.com/santoro-mariano/openidea-plugins"
+suggest = ["Cargo.toml"]
 
 [[versions]]
 version = "0.1.0"
