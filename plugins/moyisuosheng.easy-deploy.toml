@@ -2,16 +2,6 @@ repository = "https://github.com/moyisuosheng/easy-deploy-openidea"
 suggest = ["pom.xml", "build.gradle", "build.gradle.kts"]
 
 [[versions]]
-version = "1.4.0"
-package = "https://github.com/moyisuosheng/easy-deploy-openidea/releases/download/v1.4.0/moyisuosheng.easy-deploy-1.4.0.oiplugin"
-sha256 = "109f6bd834c8458ff6050dd752efa98e15a80ec3374b4c4ce18a8b17316b6a0b"
-
-[[versions]]
-version = "1.5.0"
-package = "https://github.com/moyisuosheng/easy-deploy-openidea/releases/download/v1.5.0/moyisuosheng.easy-deploy-1.5.0.oiplugin"
-sha256 = "0321c824e8d3645aee3fae42c9f12645e162314e8f01333baa51b5a2f3d7ebfd"
-
-[[versions]]
-version = "1.5.1"
-package = "https://github.com/moyisuosheng/easy-deploy-openidea/releases/download/v1.5.1/moyisuosheng.easy-deploy-1.5.1.oiplugin"
-sha256 = "47cf7277cd44c9ff93778685479986b0f7803f684f7efb2936584155724cc674"
+version = "1.5.2"
+package = "https://github.com/moyisuosheng/easy-deploy-openidea/releases/download/v1.5.2/moyisuosheng.easy-deploy-1.5.2.oiplugin"
+sha256 = "4e1e65e5c5641bedbf326a8249097b47cca63e40f4afa0ef0255e978e4c502d0"
