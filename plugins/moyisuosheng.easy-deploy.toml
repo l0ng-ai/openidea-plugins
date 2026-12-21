@@ -5,3 +5,8 @@ suggest = ["pom.xml", "build.gradle", "build.gradle.kts"]
 version = "1.5.2"
 package = "https://github.com/moyisuosheng/easy-deploy-openidea/releases/download/v1.5.2/moyisuosheng.easy-deploy-1.5.2.oiplugin"
 sha256 = "4e1e65e5c5641bedbf326a8249097b47cca63e40f4afa0ef0255e978e4c502d0"
+
+[[versions]]
+version = "1.5.3"
+package = "https://github.com/moyisuosheng/easy-deploy-openidea/releases/download/v1.5.3/moyisuosheng.easy-deploy-1.5.3.oiplugin"
+sha256 = "f350aded58581b312fd880a345751d62bc8149b78bbe082ef613f062edc61364"
