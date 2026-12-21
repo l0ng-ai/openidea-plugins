@@ -1,0 +1,7 @@
+repository = "https://github.com/moyisuosheng/easy-deploy-openidea"
+suggest = ["pom.xml", "build.gradle", "build.gradle.kts"]
+
+[[versions]]
+version = "1.4.0"
+package = "https://github.com/moyisuosheng/easy-deploy-openidea/releases/download/v1.4.0/moyisuosheng.easy-deploy-1.4.0.oiplugin"
+sha256 = "109f6bd834c8458ff6050dd752efa98e15a80ec3374b4c4ce18a8b17316b6a0b"
