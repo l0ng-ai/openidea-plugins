@@ -14,3 +14,8 @@ sha256 = "41a64a4f7ef1b9313e62c18f63cf8ddfc44951d8ac386ef4fc327ce5fedab321"
 version = "0.1.2"
 package = "https://github.com/santoro-mariano/openidea-plugins/releases/download/rust-crate-manager-v0.1.2/santoro-mariano.rust-crate-manager-0.1.2.oiplugin"
 sha256 = "a1a7f657fba5f329bebb89afbda63896c31c45ca8182b67e64beb29738eea4b4"
+
+[[versions]]
+version = "0.1.3"
+package = "https://github.com/santoro-mariano/openidea-plugins/releases/download/rust-crate-manager-v0.1.3/santoro-mariano.rust-crate-manager-0.1.3.oiplugin"
+sha256 = "81ab349cfcb7bf62b950368fa6645df7df44d6bc08867803dc7443d69fc37f2c"
