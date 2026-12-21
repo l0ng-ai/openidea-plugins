@@ -1,0 +1,6 @@
+repository = "https://github.com/MrBoombastic/OpenIDEA-Gopher"
+
+[[versions]]
+version = "1.0.0"
+package = "https://github.com/MrBoombastic/OpenIDEA-Gopher/releases/download/v1.0.0/mrboombastic.gopher-progress-bar-1.0.0.oiplugin"
+sha256 = "66b0e126b1738e3491687ec67105632bd314e3c8b3e792d2d3f28c69526c6d46"
