@@ -1,0 +1,6 @@
+repository = "https://github.com/sengitwang/openidea-java-nav"
+
+[[versions]]
+version = "0.2.0"
+package = "https://github.com/sengitwang/openidea-java-nav/releases/download/v0.2.0/sengitwang.feign-nav-0.2.0.oiplugin"
+sha256 = "a9419d09e3d5551d449a102c0f04af007691f78bd04fed82500a3449f26b1a46"
