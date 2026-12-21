@@ -1,0 +1,6 @@
+repository = "https://github.com/sengitwang/openidea-class-lens"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/sengitwang/openidea-class-lens/releases/download/v0.1.0/sengitwang.class-lens-0.1.0.oiplugin"
+sha256 = "e7244e3e8863529bf1ca7c8eef808ddcd6d9bb35541d0521ce56870a7d91a3a6"
