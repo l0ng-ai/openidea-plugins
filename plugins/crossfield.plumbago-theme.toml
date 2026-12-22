@@ -1,0 +1,6 @@
+repository = "https://github.com/dextromethorphanum/openidea-plumbago-theme"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/dextromethorphanum/openidea-plumbago-theme/releases/download/v0.1.0/crossfield.plumbago-theme-0.1.0.oiplugin"
+sha256 = "a5cd25c519d10c1280bd29038dd4e716605fad761e5c4eb5b4680292deea1821"
