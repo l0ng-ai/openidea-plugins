@@ -1,0 +1,6 @@
+repository = "https://github.com/ningxuyang/openidea-logic-plugin"
+
+[[versions]]
+version = "0.1.1"
+package = "https://github.com/ningxuyang/openidea-logic-plugin/releases/download/v0.1.1/ningxuyang.logic-0.1.1.oiplugin"
+sha256 = "cd4b693f7e2e182dfae6e9474221d7995181b3c112f361f860c8543183467f7a"
