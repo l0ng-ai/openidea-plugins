@@ -1,0 +1,6 @@
+repository = "https://github.com/ZengLiangl/google-java-format-openidea"
+
+[[versions]]
+version = "2.1.0"
+package = "https://github.com/ZengLiangl/google-java-format-openidea/releases/download/v2.1.0/aliang.google-java-format-2.1.0.oiplugin"
+sha256 = "f60d76eb775aa8304cbbcad15f2c87561e094fab8a4f8a3e3a5e26905605be7b"
