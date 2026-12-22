@@ -1,0 +1,6 @@
+repository = "https://github.com/bigbeasser/openidea-switch-more"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/bigbeasser/openidea-switch-more/releases/download/v0.1.0/badou.switch-more-0.1.0.oiplugin"
+sha256 = "05cefab84d60ab0a589f69eb62aad60bca2b86313de6863e0e72da892e2fe7e7"
