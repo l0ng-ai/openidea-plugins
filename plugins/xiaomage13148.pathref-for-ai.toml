@@ -1,0 +1,6 @@
+repository = "https://github.com/xiaomage13148/PathRef-for-AI-OpenIDEA"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/xiaomage13148/PathRef-for-AI-OpenIDEA/releases/download/v0.1.0/xiaomage13148.pathref-for-ai-0.1.0.oiplugin"
+sha256 = "396e64e7bf1b4b1a09b57f0dabbe28e25f83b15b274f884c203c2b6133d702d0"
