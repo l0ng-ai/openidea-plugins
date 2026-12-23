@@ -4,3 +4,8 @@ repository = "https://github.com/MyrQv0x/openidea-blackwire"
 version = "0.1.0"
 package = "https://github.com/MyrQv0x/openidea-blackwire/releases/download/v0.1.0/myrqv0x.blackwire-0.1.0.oiplugin"
 sha256 = "7235480a5b9f219cd769802b1f756abb929a6be0e14e06fbc05f2ed8073eb049"
+
+[[versions]]
+version = "0.2.0"
+package = "https://github.com/MyrQv0x/openidea-blackwire/releases/download/v0.2.0/myrqv0x.blackwire-0.2.0.oiplugin"
+sha256 = "b70aa1b83585cd823d053636f9cff48c1386aa938a6d28987a744adb6732bf21"
