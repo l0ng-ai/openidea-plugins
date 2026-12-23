@@ -15,3 +15,8 @@ sha256 = "5dda14567cc025b3d62f41c6c093e8eabb08ba9b43e37437cb4ee21c761ca055"
 version = "0.3.1"
 package = "https://github.com/sillage-sun/agent-gui-plugin/releases/download/v0.3.1/sillage-sun.agent-gui-0.3.1.oiplugin"
 sha256 = "ec9c3c1e39d3048d7cc058396b4c21473822ccc249e8c583482ae6bc451ab1f9"
+
+[[versions]]
+version = "0.3.2"
+package = "https://github.com/sillage-sun/agent-gui-plugin/releases/download/v0.3.2/sillage-sun.agent-gui-0.3.2.oiplugin"
+sha256 = "19c3d66e46188c6bd6dc8cc27e1ca210217f60e250c36c45a92fe3832b803fca"
