@@ -24,6 +24,10 @@ there and link the plugin in your repository that uses it.
   OpenIDEA release), verifies its signature against the publisher's keys, and
   publishes `index.json` with copies of the packages in the
   [`index` release](../../releases/tag/index).
+- The index records `publishedAt` (first listing of the plugin) and `updatedAt`
+  (first listing of the offered version) in Unix seconds. The dates come from
+  the first-parent history of the registry branch, so `annotate` needs a full
+  checkout. Editing listing metadata or republishing the index preserves them.
 - A scheduled run checks every plugin daily against the latest release.
 
 ## Publishing a plugin

@@ -1,7 +1,9 @@
 import base64
 import io
+import tempfile
 import unittest
 import urllib.error
+from pathlib import Path
 from unittest import mock
 
 import registry as r
@@ -166,6 +168,40 @@ class Annotate(unittest.TestCase):
         base = {"publishers/alice.toml": publisher(), "plugins/alice.arthas.toml": plugin()}
         base["plugins/alice.arthas-x.toml"] = 'suggest = ["pom.xml", "config/routes.rb"]\n' + plugin()
         return r.load({**base, **files})
+
+    def test_shallow_history_cannot_supply_listing_dates(self):
+        with mock.patch.object(r, "git", return_value="true\n"):
+            with self.assertRaisesRegex(r.Invalid, "full checkout"):
+                r.listing_dates()
+
+    def test_dates_follow_versions_on_the_registry_branch(self):
+        with tempfile.TemporaryDirectory() as directory, mock.patch.object(r, "ROOT", Path(directory)):
+            def git(*args):
+                return r.git("-c", "commit.gpgSign=false", "-c", "user.name=Registry", "-c", "user.email=test@example.org", *args)
+
+            def commit(contents):
+                path.write_text(contents)
+                git("add", "plugins")
+                git("commit", "-m", "Update registry")
+                return int(git("log", "-1", "--format=%ct"))
+
+            git("init", "-b", "main")
+            path = r.ROOT / "plugins/alice.arthas.toml"
+            path.parent.mkdir()
+            with mock.patch.dict("os.environ", {"GIT_COMMITTER_DATE": "@1700000000 +0000"}):
+                first = commit(plugin("0.1.0"))
+            git("checkout", "-b", "update")
+            with mock.patch.dict("os.environ", {"GIT_COMMITTER_DATE": "@1700005000 +0000"}):
+                commit(plugin("0.2.0", "0.1.0"))
+            git("checkout", "main")
+            with mock.patch.dict("os.environ", {"GIT_COMMITTER_DATE": "@1700010000 +0000"}):
+                git("merge", "--no-ff", "-m", "List new version", "update")
+            second = 1700010000
+            commit('suggest = ["pom.xml"]\n' + plugin("0.2.0"))
+            index = {"plugins": [{"id": "alice.arthas", "version": v} for v in ("0.1.0", "0.2.0")]}
+            old, new = r.annotate(index, self.registry(), [], dates=r.listing_dates())["plugins"]
+            self.assertEqual((old["publishedAt"], old["updatedAt"]), (first, first))
+            self.assertEqual((new["publishedAt"], new["updatedAt"]), (first, second))
 
     def test_listing_details_join_the_index(self):
         reg = self.registry(**{"featured.toml": 'plugins = ["alice.arthas-x"]\n'})

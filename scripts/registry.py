@@ -15,8 +15,8 @@ checking each package's signature against those publishers, and keeps of each
 plugin the newest version per plugin API requirement. `annotate` then adds
 what the registry knows and the packages don't: each plugin's repository (as
 its homepage when the manifest has none), project files it is suggested for,
-the maintainers' picks (`featured.toml`) and download counts of the index
-release's packages.
+listing dates, the maintainers' picks (`featured.toml`) and download counts
+of the index release's packages.
 
 A package's download count lives on its release asset, and goes with it when
 the asset is replaced or dropped for a newer version. So before the index
@@ -33,6 +33,7 @@ from __future__ import annotations
 import argparse
 import base64
 import hashlib
+import io
 import json
 import os
 import re
@@ -463,7 +464,52 @@ def downloads_by_plugin(assets: list[dict], ids, history: dict | None = None) ->
     return out
 
 
-def annotate(index: dict, reg: Registry, assets: list[dict], history: dict | None = None) -> dict:
+@dataclass
+class ListingDates:
+    published: int
+    versions: dict[str, int] = field(default_factory=dict)
+
+
+def listing_dates() -> dict[str, ListingDates]:
+    """First registry commit for each version. A merge lists it when it reaches main."""
+    if git("rev-parse", "--is-shallow-repository").strip() == "true":
+        raise Invalid("listing dates require a full checkout (fetch-depth: 0)")
+    log = git(
+        "log", "--first-parent", "--reverse", "--raw", "--no-abbrev", "--no-renames",
+        "--format=%ct", "--", "plugins/*.toml",
+    )
+    changes = []
+    for line in log.splitlines():
+        if line.isdigit():
+            timestamp = int(line)
+        elif line.startswith(":"):
+            fields, path = line.split("\t", 1)
+            _, _, _, blob, status = fields.split()
+            if status != "D":
+                changes.append((Path(path).stem, timestamp, blob))
+
+    # Read the historical TOML in one batch. A metadata edit, reorder or removal
+    # must not make an existing version appear new.
+    blobs = subprocess.run(
+        ["git", "cat-file", "--batch"], cwd=ROOT, check=True, stdout=subprocess.PIPE,
+        input="".join(f"{blob}\n" for _, _, blob in changes).encode(),
+    )
+    stream = io.BytesIO(blobs.stdout)
+    dates: dict[str, ListingDates] = {}
+    for plugin, timestamp, _ in changes:
+        _, _, size = stream.readline().split()
+        listing = tomllib.loads(stream.read(int(size)).decode())
+        stream.read(1)  # cat-file terminates each object with a newline
+        versions = dates.setdefault(plugin, ListingDates(timestamp)).versions
+        for version in listing["versions"]:
+            versions.setdefault(version["version"], timestamp)
+    return dates
+
+
+def annotate(
+    index: dict, reg: Registry, assets: list[dict], history: dict | None = None,
+    *, dates: dict[str, ListingDates] | None = None,
+) -> dict:
     downloads = downloads_by_plugin(assets, reg.plugins.keys(), history)
     for entry in index.get("plugins", []):
         plugin = reg.plugins.get(entry.get("id"))
@@ -475,6 +521,11 @@ def annotate(index: dict, reg: Registry, assets: list[dict], history: dict | Non
             entry["suggest"] = plugin.suggest
         if plugin.id in reg.featured:
             entry["featured"] = True
+        if dates and plugin.id in dates:
+            listing = dates[plugin.id]
+            entry["publishedAt"] = listing.published
+            if entry.get("version") in listing.versions:
+                entry["updatedAt"] = listing.versions[entry["version"]]
         if plugin.id in downloads:
             entry["downloads"] = downloads[plugin.id]
     return index
@@ -493,7 +544,9 @@ def _history(path: str | None) -> dict:
 def cmd_annotate(args) -> int:
     reg = load(registry_files())
     path = Path(args.index)
-    index = annotate(json.loads(path.read_text()), reg, _assets(args.assets), _history(args.history))
+    index = annotate(
+        json.loads(path.read_text()), reg, _assets(args.assets), _history(args.history), dates=listing_dates()
+    )
     path.write_text(json.dumps(index, indent=2, ensure_ascii=False) + "\n")
     return 0
 
@@ -528,7 +581,7 @@ def main() -> int:
     f.add_argument("out")
     f.add_argument("--mirror")
     f.set_defaults(run=cmd_fetch)
-    a = sub.add_parser("annotate", help="add repository, suggestions, picks and download counts to an index")
+    a = sub.add_parser("annotate", help="add listing details, dates and download counts to an index")
     a.add_argument("index")
     a.add_argument("--assets", help="`gh release view index --json assets` output")
     a.add_argument("--history", help="download counts `record` kept")
