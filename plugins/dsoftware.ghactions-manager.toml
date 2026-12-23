@@ -4,3 +4,8 @@ repository = "https://github.com/dsoftwareinc/openidea-ghactions-mgr"
 version = "0.1.0"
 package = "https://github.com/dsoftwareinc/openidea-ghactions-mgr/releases/download/v0.1.0/dsoftware.ghactions-manager-0.1.0.oiplugin"
 sha256 = "9b6c64c102b97a16702a637fd8011e060edead5b5280c673b0dadfcfcd16032f"
+
+[[versions]]
+version = "0.2.0"
+package = "https://github.com/dsoftwareinc/openidea-ghactions-mgr/releases/download/v0.2.0/dsoftware.ghactions-manager-0.2.0.oiplugin"
+sha256 = "11c06c028ac69cd5f2f56e068860a14f94d7a62dc16a6f734eea0c2e791f5931"
