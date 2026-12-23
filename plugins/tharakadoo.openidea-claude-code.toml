@@ -1,0 +1,6 @@
+repository = "https://github.com/tharakadoo/openidea-claude-code"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/tharakadoo/openidea-claude-code/releases/download/v0.1.0/tharakadoo.openidea-claude-code-0.1.0.oiplugin"
+sha256 = "cc1fc173a29439b845e706876bb36ccb6244647986683b0911ced7af01850f61"
