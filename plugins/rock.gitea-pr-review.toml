@@ -1,0 +1,6 @@
+repository = "https://github.com/rock16888/openidea-gitea-pr-review"
+
+[[versions]]
+version = "0.1.1"
+package = "https://github.com/rock16888/openidea-gitea-pr-review/releases/download/v0.1.1/rock.gitea-pr-review-0.1.1.oiplugin"
+sha256 = "17cf36a2dc95967e2931fdd0c6fd59caaa50d672df829e6ba21453a316eb3f80"
