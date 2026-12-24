@@ -51,6 +51,6 @@ package = "https://github.com/dengliu/openidea-kubernetes/releases/download/v0.4
 sha256 = "8a8e8e001e3a7729beb01c592bf8db1ad23466d3fe50a35539488b9ad7eb0c01"
 
 [[versions]]
-version = "0.4.3"
-package = "https://github.com/dengliu/openidea-kubernetes/releases/download/v0.4.3/dengliu.kubernetes-0.4.3.oiplugin"
-sha256 = "944d6c8569e17b52ffa9e204a9ea80c3d2afd82305c56de85c1a17a8b6b853b1"
+version = "0.4.4"
+package = "https://github.com/dengliu/openidea-kubernetes/releases/download/v0.4.4/dengliu.kubernetes-0.4.4.oiplugin"
+sha256 = "34c2c611cf7f47faa878a0fb2d5bd43e6d6c54154d34e0feb43026fa57d306f8"
