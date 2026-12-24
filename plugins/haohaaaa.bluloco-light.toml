@@ -1,0 +1,6 @@
+repository = "https://github.com/haohaaaa/openidea-bluloco-light"
+
+[[versions]]
+version = "3.10.0"
+package = "https://github.com/haohaaaa/openidea-bluloco-light/releases/download/v3.10.0/haohaaaa.bluloco-light-3.10.0.oiplugin"
+sha256 = "d695d6be3dcc75c8cefefa09359fef1014ba72fed81307890cb0e06a44ddfd7c"

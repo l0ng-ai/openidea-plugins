@@ -9,3 +9,13 @@ sha256 = "d1180b59c8e4e2d0e662fd4d697823e8d0986ed7f7061fffb3c21675c207527f"
 version = "0.2.0"
 package = "https://github.com/arnaud-ritti/openidea-plugins/releases/download/spring-osgi-v0.2.0/aritti.spring-osgi-0.2.0.oiplugin"
 sha256 = "e3a960f5ac028cc2ea126695338e37713768fdd1814ac56b6b481f717a2206cb"
+
+[[versions]]
+version = "0.3.0"
+package = "https://github.com/arnaud-ritti/openidea-plugins/releases/download/spring-osgi-v0.3.0/aritti.spring-osgi-0.3.0.oiplugin"
+sha256 = "ead329bd67d4dfe80dca90c6e6178e5d90e3fe22a1095dd1cf30e89839cc3bc9"
+
+[[versions]]
+version = "0.4.0"
+package = "https://github.com/arnaud-ritti/openidea-plugins/releases/download/spring-osgi-v0.4.0/aritti.spring-osgi-0.4.0.oiplugin"
+sha256 = "7d7dc95a15073b5d9a087f02a731eedf68678db565a5e497cff304085d210359"

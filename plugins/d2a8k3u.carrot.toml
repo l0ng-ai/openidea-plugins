@@ -1,0 +1,11 @@
+repository = "https://github.com/d2a8k3u/carrot-theme"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/d2a8k3u/carrot-theme/releases/download/v0.1.0/d2a8k3u.carrot-0.1.0.oiplugin"
+sha256 = "04218644797f0085b4e742745a0d213af375f846a981d01c50fc563ac0146ddb"
+
+[[versions]]
+version = "0.2.1"
+package = "https://github.com/d2a8k3u/carrot-theme/releases/download/v0.2.1/d2a8k3u.carrot-0.2.1.oiplugin"
+sha256 = "a8a2487ff1e73a2fa44aca1f27e0e9a8a54f6e20f2adce196d4131b804cc4a90"

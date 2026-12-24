@@ -67,6 +67,10 @@ there and link the plugin in your repository that uses it.
    sha256 = "<sha-256 of the package file>"
    ```
 
+Optionally, declare up to five `[[screenshots]]` in the plugin's `plugin.toml`
+(plugin API 1.26): OpenIDEA shows them on the plugin's page. They are taken from
+your package; there is nothing to add here.
+
 Optionally, list the project files that make your plugin worth suggesting:
 OpenIDEA offers it under "Suggested for This Project" when the open project
 has one of them (up to 8 project-relative paths, no globs).
@@ -78,7 +82,8 @@ suggest = ["pom.xml", "build.gradle.kts"]
 
 The marketplace shows the repository as the plugin's homepage when its
 manifest names none, and how often its packages were downloaded from the
-index release.
+index release, counting every version since it was listed: a new version
+doesn't start the count over.
 
 A new version is a pull request that adds a `[[versions]]` table. Keep the
 earlier ones: each version records the plugin API it needs (its
@@ -92,8 +97,8 @@ working).
 ## Rules
 
 **Listing.** New publishers and new plugins are reviewed by a maintainer:
-the source, the capabilities it asks for and why, and that it doesn't
-duplicate an existing plugin (improve that one instead). Version updates by an
+the source and the capabilities it asks for and why. Plugins may overlap with
+existing ones. Version updates by an
 owner need passing checks and a maintainer's merge; owners are checked
 against the publisher file as it was before the pull request.
 

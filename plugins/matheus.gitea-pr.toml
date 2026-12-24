@@ -1,0 +1,6 @@
+repository = "https://github.com/mpassos11/openidea-gitea-pr"
+
+[[versions]]
+version = "0.2.1"
+package = "https://github.com/mpassos11/openidea-gitea-pr/releases/download/v0.2.1/matheus.gitea-pr-0.2.1.oiplugin"
+sha256 = "4528642cfbaedd0b1f6e6658fb99704090a706c490be699e398e83fdd8afb3a0"

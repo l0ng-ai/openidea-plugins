@@ -1,0 +1,7 @@
+repository = "https://github.com/NukeBoy/openidea-composer"
+suggest = ["composer.json", "composer.lock"]
+
+[[versions]]
+version = "0.1.2"
+package = "https://github.com/NukeBoy/openidea-composer/releases/download/v0.1.2/vladislav.composer-helper-0.1.2.oiplugin"
+sha256 = "881287ac537f74ac39365ea5f95193093920f4b0321beb1c2980a5463933bb3f"

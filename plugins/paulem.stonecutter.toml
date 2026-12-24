@@ -1,0 +1,7 @@
+repository = "https://github.com/Paulem79/openidea-stonecutter"
+suggest = ["stonecutter.gradle.kts", "stonecutter.gradle"]
+
+[[versions]]
+version = "1.0.0"
+package = "https://github.com/Paulem79/openidea-stonecutter/releases/download/v1.0.0/paulem.stonecutter-1.0.0.oiplugin"
+sha256 = "5563a9eb1710fe5b07a30d749945ec821b46a613eb0824512380f583df0fab3f"

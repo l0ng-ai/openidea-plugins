@@ -1,0 +1,7 @@
+repository = "https://github.com/allon2/openidea-bpmn-viewer"
+suggest = ["pom.xml"]
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/allon2/openidea-bpmn-viewer/releases/download/v0.1.0/allon2.bpmn-viewer-0.1.0.oiplugin"
+sha256 = "8bb5e19b1e96fe58c26a6db9238fd5272cc02328f83b0d2d3158c5125f1f7431"

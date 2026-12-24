@@ -1,0 +1,7 @@
+repository = "https://github.com/dextromethorphanum/openidea-tinker-console"
+suggest = ["artisan"]
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/dextromethorphanum/openidea-tinker-console/releases/download/v0.1.0/crossfield.tinker-console-0.1.0.oiplugin"
+sha256 = "09c05803e6779e02a1499c298fcb551efd946f0f9c9a523e3dacfbd2a3d5c656"

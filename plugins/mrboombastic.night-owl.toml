@@ -14,3 +14,8 @@ sha256 = "ec3f7d887bdadba8ac29fcf1aa6c38f441b70047b361abd4eb79066f8f684482"
 version = "1.0.2"
 package = "https://github.com/MrBoombastic/OpenIDEA-NightOwl/releases/download/v1.0.2/mrboombastic.night-owl-1.0.2.oiplugin"
 sha256 = "82eee4b5513cc415fd773d90d9c8be390be530046626654b7452c3d427b42633"
+
+[[versions]]
+version = "1.1.0"
+package = "https://github.com/MrBoombastic/OpenIDEA-NightOwl/releases/download/v1.1.0/mrboombastic.night-owl-1.1.0.oiplugin"
+sha256 = "572169f2427afd618d4957f3aac70a2595e71e6f761c44f2cffbbdc8612e7f1e"

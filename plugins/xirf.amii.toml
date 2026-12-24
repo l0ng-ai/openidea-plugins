@@ -1,0 +1,6 @@
+repository = "https://github.com/xirf/openIDEA-AMII"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/xirf/openIDEA-AMII/releases/download/v0.1.0/xirf.amii-0.1.0.oiplugin"
+sha256 = "62b19b37c4f7c444cc92c3ea7ca972adae89f288f2cdd946444c00d8a7c89f85"

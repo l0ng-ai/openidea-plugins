@@ -1,0 +1,37 @@
+repository = "https://github.com/qiany-sui/openidea-yapi"
+suggest = ["pom.xml"]
+
+[[versions]]
+version = "0.2.0"
+package = "https://github.com/qiany-sui/openidea-yapi/releases/download/v0.2.0/nc.yapi-0.2.0.oiplugin"
+sha256 = "b86aafb338015e9623398c982ad1ef6fc4c7ac3ef65f2be749b7e5f60fa893c7"
+
+[[versions]]
+version = "0.2.1"
+package = "https://github.com/qiany-sui/openidea-yapi/releases/download/v0.2.1/nc.yapi-0.2.1.oiplugin"
+sha256 = "446c6ffb74e437d3ed5357291a40e86877e071b738b1dbaa64799c348957b993"
+
+[[versions]]
+version = "0.2.2"
+package = "https://github.com/qiany-sui/openidea-yapi/releases/download/v0.2.2/nc.yapi-0.2.2.oiplugin"
+sha256 = "9a96918cc5427bf261d6894126121eafcb311f6bd826e447b8103ca7587f89cb"
+
+[[versions]]
+version = "0.2.3"
+package = "https://github.com/qiany-sui/openidea-yapi/releases/download/v0.2.3/nc.yapi-0.2.3.oiplugin"
+sha256 = "639ce64d27c6782af56923c9b76068b753c825b6dc64b0d8236b57fb83916c49"
+
+[[versions]]
+version = "0.2.4"
+package = "https://github.com/qiany-sui/openidea-yapi/releases/download/v0.2.4/nc.yapi-0.2.4.oiplugin"
+sha256 = "aadca308bd16b340506af937dda4e6bb370b7fb3a96caeade06d2d10c2d6b4d7"
+
+[[versions]]
+version = "0.2.5"
+package = "https://github.com/qiany-sui/openidea-yapi/releases/download/v0.2.5/nc.yapi-0.2.5.oiplugin"
+sha256 = "7d1fcfe16bae9b63e4c0b43db4b0ed59fb89c8eb5b5c3ed817f1b2c75080f6e2"
+
+[[versions]]
+version = "0.2.6"
+package = "https://github.com/qiany-sui/openidea-yapi/releases/download/v0.2.6/nc.yapi-0.2.6.oiplugin"
+sha256 = "3a6fd7d8e33855228e488ccd230f9e69ae9a77632156e2931211d8e254ccc306"

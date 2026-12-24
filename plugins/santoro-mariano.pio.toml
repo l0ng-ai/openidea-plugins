@@ -1,0 +1,16 @@
+repository = "https://github.com/santoro-mariano/openidea-plugins"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/santoro-mariano/openidea-plugins/releases/download/pio-assembly-v0.1.0/santoro-mariano.pio-0.1.0.oiplugin"
+sha256 = "39874591de0166134b1a60909579ad2f675aad2fb8838abfc26a5d149709cecf"
+
+[[versions]]
+version = "0.1.1"
+package = "https://github.com/santoro-mariano/openidea-plugins/releases/download/pio-assembly-v0.1.1/santoro-mariano.pio-0.1.1.oiplugin"
+sha256 = "bf736b8f07dd6585bce3b52de0b400d6d58974ac6f88df8a47c2fe8407b64cbf"
+
+[[versions]]
+version = "0.1.2"
+package = "https://github.com/santoro-mariano/openidea-plugins/releases/download/pio-assembly-v0.1.2/santoro-mariano.pio-0.1.2.oiplugin"
+sha256 = "19596805579b68555f6359ed4179114a7d7df3313edf4e2ee81ea14e52e4f549"

@@ -1,0 +1,12 @@
+repository = "https://github.com/planet0414/openidea-mybatis-log-restorer"
+suggest = ["pom.xml", "build.gradle", "build.gradle.kts"]
+
+[[versions]]
+version = "0.1.3"
+package = "https://github.com/planet0414/openidea-mybatis-log-restorer/releases/download/v0.1.3/planet0414.mybatis-log-restorer-0.1.3.oiplugin"
+sha256 = "b1d978dd4cb17ae49ed515ae69db6207828627b126eb12b4ec599719fdcb193b"
+
+[[versions]]
+version = "0.1.2"
+package = "https://github.com/planet0414/openidea-mybatis-log-restorer/releases/download/v0.1.2/planet0414.mybatis-log-restorer-0.1.2.oiplugin"
+sha256 = "493c6ef5edc63fe84d4c758c2bb1dd7397bbba5d328be28ca01f6e66683aaf36"

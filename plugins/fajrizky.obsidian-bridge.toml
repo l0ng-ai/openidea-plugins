@@ -1,0 +1,7 @@
+repository = "https://github.com/Fajrizky/openidea-obsidian-bridge"
+suggest = [".obsidian"]
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/Fajrizky/openidea-obsidian-bridge/releases/download/v0.1.0/fajrizky.obsidian-bridge-0.1.0.oiplugin"
+sha256 = "e72c241908eb0bd753fa87dac1a61c6db8bcba425d9c2fb05440d99a68a8dc22"

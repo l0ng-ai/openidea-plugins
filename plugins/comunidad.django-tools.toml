@@ -1,0 +1,7 @@
+repository = "https://github.com/rodrigobertin/Django-Plugin-OpenIdea"
+suggest = ["manage.py"]
+
+[[versions]]
+version = "0.9.0"
+package = "https://github.com/rodrigobertin/Django-Plugin-OpenIdea/releases/download/v0.9.0/comunidad.django-tools-0.9.0.oiplugin"
+sha256 = "5b8760e236a5c6fed7135a688f8c57d5d114ad73c14e4dadb0047a10810b808e"

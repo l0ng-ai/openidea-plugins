@@ -1,0 +1,36 @@
+repository = "https://github.com/resetmylife/openidea-vibing-reading"
+
+[[versions]]
+version = "0.7.0"
+package = "https://github.com/resetmylife/openidea-vibing-reading/releases/download/v0.7.0/coder.vibing-reading-0.7.0.oiplugin"
+sha256 = "14265ed08bcedf6f96632db8753c5277770cc6139c328a5355f2815b0acda2ce"
+
+[[versions]]
+version = "0.7.1"
+package = "https://github.com/resetmylife/openidea-vibing-reading/releases/download/v0.7.1/coder.vibing-reading-0.7.1.oiplugin"
+sha256 = "e61397413acd5ae8a0a97b1bd4abb49a6535d58e89f541aff6ed38e648bb8c0a"
+
+[[versions]]
+version = "0.7.2"
+package = "https://github.com/resetmylife/openidea-vibing-reading/releases/download/v0.7.2/coder.vibing-reading-0.7.2.oiplugin"
+sha256 = "ee5ab0b9dd55da8326d80089ac817c582cf816eb3a3e925d8d6c3772b3c2cbef"
+
+[[versions]]
+version = "0.7.3"
+package = "https://github.com/resetmylife/openidea-vibing-reading/releases/download/v0.7.3/coder.vibing-reading-0.7.3.oiplugin"
+sha256 = "06b2ecdafa9e7a2e2edaba93b85dbeb2ce280bfcde6a1051fa6729f3a3231b90"
+
+[[versions]]
+version = "0.7.4"
+package = "https://github.com/resetmylife/openidea-vibing-reading/releases/download/v0.7.4/coder.vibing-reading-0.7.4.oiplugin"
+sha256 = "d1674afe084aca4daeb001bc3d5def35a04d331cf86be97c344ba15d6fbc3180"
+
+[[versions]]
+version = "0.7.5"
+package = "https://github.com/resetmylife/openidea-vibing-reading/releases/download/v0.7.5/coder.vibing-reading-0.7.5.oiplugin"
+sha256 = "d13aeb848ed70edbc23810a65f533f0be281a6f603d79e1850ed923fb5f81a70"
+
+[[versions]]
+version = "0.7.6"
+package = "https://github.com/resetmylife/openidea-vibing-reading/releases/download/v0.7.6/coder.vibing-reading-0.7.6.oiplugin"
+sha256 = "e7afb930761f8f7bc59d92c3f523d1919de410443aad5daac32fdac1a446231e"

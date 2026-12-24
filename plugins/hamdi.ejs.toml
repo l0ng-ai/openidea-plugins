@@ -1,0 +1,7 @@
+repository = "https://github.com/hamdiituu/openidea-ejs"
+
+[[versions]]
+# MIT grant covering the v0.3.1 source and package: https://github.com/hamdiituu/openidea-ejs/blob/145418a31d0360d4b964a074146844687ca8d913/README.md#license
+version = "0.3.1"
+package = "https://github.com/hamdiituu/openidea-ejs/releases/download/v0.3.1/hamdi.ejs-0.3.1.oiplugin"
+sha256 = "2d6c2b71634b06fdfde711a3725302fc4d265829d13f6ad5669a988d560580fc"

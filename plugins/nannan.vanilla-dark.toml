@@ -1,0 +1,6 @@
+repository = "https://github.com/only1nn/Nannan-vanilla-dark"
+
+[[versions]]
+version = "1.0.0"
+package = "https://github.com/only1nn/Nannan-vanilla-dark/releases/download/v1.0.0/nannan.vanilla-dark-1.0.0.oiplugin"
+sha256 = "fb891cf315de2263168a80e3c79cfa73fe879237421a9fde558e4cc8789d2436"

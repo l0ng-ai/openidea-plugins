@@ -1,0 +1,6 @@
+repository = "https://github.com/handy-git/SpringbootUrlFullPath"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/handy-git/SpringbootUrlFullPath/releases/download/openidea-v0.1.0/handy.springbooturlfullpath-0.1.0.oiplugin"
+sha256 = "907012d03f68f3a1785fd6a65d78660cfb7528b3ae3f28c2aafd6c0ede20aa67"

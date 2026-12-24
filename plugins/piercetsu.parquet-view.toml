@@ -1,0 +1,11 @@
+repository = "https://github.com/PierceTsu/openidea-parquet-view"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/PierceTsu/openidea-parquet-view/releases/download/v0.1.0/piercetsu.parquet-view-0.1.0.oiplugin"
+sha256 = "a36d99401fc8b7b3f770e14946eb8c642fcf8843b7497a5aeb73a3b6bdc6bcd6"
+
+[[versions]]
+version = "0.1.1"
+package = "https://github.com/PierceTsu/openidea-parquet-view/releases/download/v0.1.1/piercetsu.parquet-view-0.1.1.oiplugin"
+sha256 = "a297051233bb7e1c0bc588923f82872d1711065e7064585c31bffafff759e4d2"

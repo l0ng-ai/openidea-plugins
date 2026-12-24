@@ -1,0 +1,6 @@
+repository = "https://github.com/quyanchun/openidea-workspace-tree"
+
+[[versions]]
+version = "1.0.0"
+package = "https://github.com/quyanchun/openidea-workspace-tree/releases/download/v1.0.0/projecttree.workspace-tree-1.0.0.oiplugin"
+sha256 = "ac96c7b8cb4531122a317db1d0db45a76f4ef2bac2b7c51aeefd377306c19940"

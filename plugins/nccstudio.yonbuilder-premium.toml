@@ -1,0 +1,7 @@
+repository = "https://github.com/shadowslei/yonbip_openidea_plugin"
+suggest = [".classpath"]
+
+[[versions]]
+version = "0.8.1"
+package = "https://github.com/shadowslei/yonbip_openidea_plugin/releases/download/0.8.1/nccstudio.yonbuilder-premium-0.8.1.oiplugin"
+sha256 = "1574fac8f3b8c2497a612b5daadf025e033d541e5b7f4bcb5da5abcdaa872118"

@@ -1,0 +1,12 @@
+repository = "https://github.com/mlqkit/pojo-json"
+suggest = ["pom.xml", "build.gradle.kts", "build.gradle"]
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/mlqkit/pojo-json/releases/download/v0.1.0/mlqk.pojo-json-0.1.0.oiplugin"
+sha256 = "0b788c6d5f8a5edfb552faa90489ca3354ae5ccc24377c7760b6d356a5df3421"
+
+[[versions]]
+version = "0.1.1"
+package = "https://github.com/mlqkit/pojo-json/releases/download/v0.1.1/mlqk.pojo-json-0.1.1.oiplugin"
+sha256 = "ce849019bd9ced10626d06f6aba734aecb06a5810c9d65125d69029977d7b22e"

@@ -1,0 +1,4 @@
+name = "gleisdreieck"
+owners = ["siriusfreak"]                                    # GitHub accounts that may change these entries
+keys = ["vXmAwmBdqdoAaLzSHA/8fWKbCnTwo98x2if12BN3KKE="]
+revoked-keys = []

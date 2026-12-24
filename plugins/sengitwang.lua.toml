@@ -1,0 +1,6 @@
+repository = "https://github.com/sengitwang/openidea-lua"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/sengitwang/openidea-lua/releases/download/v0.1.0/sengitwang.lua-0.1.0.oiplugin"
+sha256 = "67b68577c9d16c6048fa2b7b2f5c213b5d94c6694b1870a6aff01cb6b44a0504"

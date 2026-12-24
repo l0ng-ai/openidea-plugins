@@ -1,0 +1,7 @@
+repository = "https://github.com/Leo-Lion-h/openidea-redis-viewer"
+suggest = ["pom.xml", "build.gradle", "build.gradle.kts", "package.json", "go.mod", "requirements.txt", "docker-compose.yml"]
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/Leo-Lion-h/openidea-redis-viewer/releases/download/v0.1.0/hanliqun.redis-viewer-0.1.0.oiplugin"
+sha256 = "d22f99148e1462392b763d2cacdc2419a0bc641f7b7d9c1f92f4cf15a3f9b207"

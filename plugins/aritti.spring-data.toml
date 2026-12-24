@@ -9,3 +9,18 @@ sha256 = "1af31fea33ff15bd19f0cd974edfaed0395bee525d23259d4af1ac15eb65d26a"
 version = "0.2.0"
 package = "https://github.com/arnaud-ritti/openidea-plugins/releases/download/spring-data-v0.2.0/aritti.spring-data-0.2.0.oiplugin"
 sha256 = "04e4946d55a4012452e2118ad10819e3e60d6f604dd2f36aab8f7e3448855829"
+
+[[versions]]
+version = "0.3.0"
+package = "https://github.com/arnaud-ritti/openidea-plugins/releases/download/spring-data-v0.3.0/aritti.spring-data-0.3.0.oiplugin"
+sha256 = "f3feda8b0bf9bf67c6c96cd16a816c36da7ee0b353a721786a3b8b2c56f924ff"
+
+[[versions]]
+version = "0.3.1"
+package = "https://github.com/arnaud-ritti/openidea-plugins/releases/download/spring-data-v0.3.1/aritti.spring-data-0.3.1.oiplugin"
+sha256 = "2120b6310039035a789520182a38db17b1c3d35357cc5d753e1b5d712078ed26"
+
+[[versions]]
+version = "0.3.2"
+package = "https://github.com/arnaud-ritti/openidea-plugins/releases/download/spring-data-v0.3.2/aritti.spring-data-0.3.2.oiplugin"
+sha256 = "6fe0228285003042183630e77e08fd8228ad8386e612cae5da7abcd9b4b0b772"

@@ -9,3 +9,18 @@ sha256 = "94cf6175deb1b510aaf8bc236127735923adea49314c38615279c9aab27106cd"
 version = "0.2.0"
 package = "https://github.com/arnaud-ritti/openidea-plugins/releases/download/spring-beans-v0.2.0/aritti.spring-beans-0.2.0.oiplugin"
 sha256 = "5aef664e2f136e72aa282f8a3dbbed5cb28973bf68190d077f4bda02c2ad3c2a"
+
+[[versions]]
+version = "0.3.0"
+package = "https://github.com/arnaud-ritti/openidea-plugins/releases/download/spring-beans-v0.3.0/aritti.spring-beans-0.3.0.oiplugin"
+sha256 = "48dfabb22534fbccd2cda26dad585ce1c9ca4d68e69fd0650ed92c914c20bd17"
+
+[[versions]]
+version = "0.4.0"
+package = "https://github.com/arnaud-ritti/openidea-plugins/releases/download/spring-beans-v0.4.0/aritti.spring-beans-0.4.0.oiplugin"
+sha256 = "86407ad187a1c88f5fbef0004843e052ae712f3b3349c47136beeb3068640fe9"
+
+[[versions]]
+version = "0.5.0"
+package = "https://github.com/arnaud-ritti/openidea-plugins/releases/download/spring-beans-v0.5.0/aritti.spring-beans-0.5.0.oiplugin"
+sha256 = "1e355407f70b9f501672caed986f15f95b5faec4e6214ae607622098976d3896"

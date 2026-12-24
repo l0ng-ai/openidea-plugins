@@ -1,0 +1,7 @@
+repository = "https://github.com/pojokcodeid/openidea-react-snippets"
+suggest = ["package.json"]
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/pojokcodeid/openidea-react-snippets/releases/download/v0.1.0/pojokcodeid.react-snippets-0.1.0.oiplugin"
+sha256 = "5a8b9ad4a47e6b71eb6da0f1e8b02a45948663030321e33d8d6a8dbe38cab7ee"

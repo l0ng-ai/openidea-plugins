@@ -19,6 +19,7 @@ concurrency:
 env:
   OPENIDEA: l0ng-ai/openidea
   MIRROR: https://github.com/${{ github.repository }}/releases/download/index
+  SCREENSHOTS: https://github.com/${{ github.repository }}/releases/download/screenshots
 
 jobs:
   registry:
@@ -65,17 +66,29 @@ jobs:
           set -euo pipefail
           shopt -s nullglob
           python3 scripts/registry.py fetch out --mirror "$MIRROR"
+          python3 scripts/registry.py catalog out/catalog.json
           packages=(out/*.oiplugin)
           # No packages: the skeleton (publishers, revocations) is the index.
           [ ${#packages[@]} -gt 0 ] || exit 0
           for package in "${packages[@]}"; do
             openidea-plugin check "$package"
           done
-          openidea-plugin index out --out out/index.json
-          # Download counts come from the index release's packages (none before its first publish).
+          # The plugins' screenshots go to a release of their own, one file per version, named after
+          # its content. Releases of the tool before plugin API 1.26 don't write them.
+          options=()
+          if openidea-plugin --help 2>&1 | grep -q -- --screenshots-base; then
+            options=(--screenshots screenshots --screenshots-base "$SCREENSHOTS")
+          fi
+          openidea-plugin index out --out out/index.json ${options[@]+"${options[@]}"}
+          # Download counts come from the index release's packages (none before its first publish),
+          # and from its history of those it no longer has.
           gh release view index --json assets > "$RUNNER_TEMP/assets.json" 2>/dev/null ||
             echo '{"assets": []}' > "$RUNNER_TEMP/assets.json"
-          python3 scripts/registry.py annotate out/index.json --assets "$RUNNER_TEMP/assets.json"
+          if jq -e '.assets[] | select(.name == "downloads-history.json")' "$RUNNER_TEMP/assets.json" >/dev/null; then
+            gh release download index -p downloads-history.json -D "$RUNNER_TEMP" --clobber
+          fi
+          python3 scripts/registry.py annotate out/index.json --assets "$RUNNER_TEMP/assets.json" \
+            --history "$RUNNER_TEMP/downloads-history.json"
 
       - name: Publish
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
@@ -90,20 +103,40 @@ jobs:
           fi
           # The packages the index lists (it keeps the newest version per plugin API requirement).
           keep="$(python3 -c 'import json; [print(p["download"]) for p in json.load(open("out/index.json"))["plugins"]]')"
-          keep="$(printf '%s\nindex.json' "$keep")"
+          keep="$(printf '%s\nindex.json\ncatalog.json\ndownloads-history.json' "$keep")"
+          # Keep the packages' download counts before any is replaced or dropped.
+          gh release view index --json assets > "$RUNNER_TEMP/assets.json"
+          rm -f "$RUNNER_TEMP/downloads-history.json"
+          if jq -e '.assets[] | select(.name == "downloads-history.json")' "$RUNNER_TEMP/assets.json" >/dev/null; then
+            gh release download index -p downloads-history.json -D "$RUNNER_TEMP"
+          fi
+          python3 scripts/registry.py record "$RUNNER_TEMP/downloads-history.json" --assets "$RUNNER_TEMP/assets.json"
+          gh release upload index "$RUNNER_TEMP/downloads-history.json" --clobber
           # Only new or changed packages: replacing an asset resets its download count.
-          gh release view index --json assets \
-            -q '.assets[] | "\(.name) \(.digest // "" | sub("^sha256:"; ""))"' > "$RUNNER_TEMP/published"
+          jq -r '.assets[] | "\(.name) \(.digest // "" | sub("^sha256:"; ""))"' "$RUNNER_TEMP/assets.json" > "$RUNNER_TEMP/published"
           while read -r file; do
-            [ "$file" = index.json ] && continue
+            case "$file" in index.json | catalog.json | downloads-history.json) continue ;; esac
             sum="$(shasum -a 256 "out/$file" | cut -d' ' -f1)"
             grep -qxF "$file $sum" "$RUNNER_TEMP/published" || (cd out && gh release upload index "$file" --clobber)
           done <<<"$keep"
-          (cd out && gh release upload index index.json --clobber)
+          # Screenshots are there before the index names them.
+          shots="$(python3 -c 'import json; [print(p["screenshots"]["download"].rsplit("/", 1)[1]) for p in json.load(open("out/index.json"))["plugins"] if p.get("screenshots")]')"
+          if [ -n "$shots" ] && ! gh release view screenshots >/dev/null 2>&1; then
+            gh release create screenshots --title "Plugin screenshots" --latest=false \
+              --notes "The screenshots OpenIDEA shows on a plugin's page, taken from its package. Generated; do not edit."
+          fi
+          published="$(gh release view screenshots --json assets -q '.assets[].name' 2>/dev/null || true)"
+          while read -r file; do
+            [ -z "$file" ] || grep -qxF "$file" <<<"$published" || gh release upload screenshots "screenshots/$file"
+          done <<<"$shots"
+          (cd out && gh release upload index index.json catalog.json --clobber)
           # Drop packages no longer listed.
           gh release view index --json assets -q '.assets[].name' | while read -r asset; do
             grep -qxF "$asset" <<<"$keep" || gh release delete-asset index "$asset" --yes
           done
+          while read -r asset; do
+            [ -z "$asset" ] || grep -qxF "$asset" <<<"$shots" || gh release delete-asset screenshots "$asset" --yes
+          done <<<"$published"
           if [ -n "$DISPATCH_TOKEN" ]; then
             GH_TOKEN="$DISPATCH_TOKEN" gh api "repos/$OPENIDEA/dispatches" -f event_type=community-plugins
           fi

@@ -1,0 +1,12 @@
+repository = "https://github.com/AceyKubbo/openidea-version-update"
+suggest = ["package.json", "Cargo.toml", "pyproject.toml", "pubspec.yaml", "tauri.conf.json", "manifest.json"]
+
+[[versions]]
+version = "0.7.0"
+package = "https://github.com/AceyKubbo/openidea-version-update/releases/download/v0.7.0/kubbo.version-bump-0.7.0.oiplugin"
+sha256 = "737903921f3339e3fe2e36e0e9dfb9684698763c67788bd6657c4c936f0acc0d"
+
+[[versions]]
+version = "0.6.0"
+package = "https://github.com/AceyKubbo/openidea-version-update/releases/download/v0.6.0/kubbo.version-bump-0.6.0.oiplugin"
+sha256 = "cfc5b05f099a28fffab1fb741caca42a177943263c80945562a27230b78979c6"

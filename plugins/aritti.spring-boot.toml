@@ -9,3 +9,18 @@ sha256 = "0935dcd50eb3c808a25d41f21e4c835c154a9e0daeb422e5e2471ba4061ec23c"
 version = "0.2.0"
 package = "https://github.com/arnaud-ritti/openidea-plugins/releases/download/spring-boot-v0.2.0/aritti.spring-boot-0.2.0.oiplugin"
 sha256 = "eef1b134fb1b226cced7b094710a1ca0e7b0dd3438e6813e5abca2f328639905"
+
+[[versions]]
+version = "0.3.0"
+package = "https://github.com/arnaud-ritti/openidea-plugins/releases/download/spring-boot-v0.3.0/aritti.spring-boot-0.3.0.oiplugin"
+sha256 = "41ad5f9c946fdc34149539735698ed1d27573bc11794da589583a16310ef3c17"
+
+[[versions]]
+version = "0.4.0"
+package = "https://github.com/arnaud-ritti/openidea-plugins/releases/download/spring-boot-v0.4.0/aritti.spring-boot-0.4.0.oiplugin"
+sha256 = "b321e38c96f67fdae8ddfe6ec8adad0d24886916978579d2be4cf64cf72800d1"
+
+[[versions]]
+version = "0.5.0"
+package = "https://github.com/arnaud-ritti/openidea-plugins/releases/download/spring-boot-v0.5.0/aritti.spring-boot-0.5.0.oiplugin"
+sha256 = "98a5071e3d26dbfd66499fa1dbf871ffce7ebca9e0ad71335cca84b0036222cf"

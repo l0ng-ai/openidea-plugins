@@ -1,0 +1,12 @@
+repository = "https://github.com/asaayuti/openidea-android-view"
+suggest = ["build.gradle.kts", "settings.gradle.kts", "build.gradle", "settings.gradle"]
+
+[[versions]]
+version = "0.1.9"
+package = "https://github.com/asaayuti/openidea-android-view/releases/download/v0.1.9/sayuti.android-view-0.1.9.oiplugin"
+sha256 = "a8d4eaa3141a00dea917a4404b376bd0a4e7ef15b97ba39f2402add14a684233"
+
+[[versions]]
+version = "0.3.0"
+package = "https://github.com/asaayuti/openidea-android-view/releases/download/v0.3.0/sayuti.android-view-0.3.0.oiplugin"
+sha256 = "c7abdc1e54df4f7f3b108ff6886cb295324a147cc68922ad50a4c095f1561d5c"

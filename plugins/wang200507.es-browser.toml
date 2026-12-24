@@ -1,0 +1,11 @@
+repository = "https://github.com/wang200507/openidea-es-browser"
+
+[[versions]]
+version = "0.2.5"
+package = "https://github.com/wang200507/openidea-es-browser/releases/download/v0.2.5/wang200507.es-browser-0.2.5.oiplugin"
+sha256 = "a9d6e6bf73aa12f14014c76a49ba2575f7403ec0a8cb90722eabb4d1475364ed"
+
+[[versions]]
+version = "0.2.6"
+package = "https://github.com/wang200507/openidea-es-browser/releases/download/v0.2.6/wang200507.es-browser-0.2.6.oiplugin"
+sha256 = "0c24609e8b2b044f21480f703770d643c73fbbdad586785773b0ddfcfa872715"

@@ -1,0 +1,115 @@
+repository = "https://github.com/allon2/mybatis-helper"
+suggest = ["pom.xml"]
+
+# Re-run after replacing the v0.6.0 release asset (previous run downloaded the old package).
+[[versions]]
+version = "0.6.0"
+package = "https://github.com/allon2/mybatis-helper/releases/download/v0.6.0/allon2.mybatis-helper-0.6.0.oiplugin"
+sha256 = "c53dd32e4dce042985955f88990f686741fb7fe6c6cd4b8af55122bbf370e7c9"
+
+# 0.6.0.1 was replaced by 0.6.1: the registry and the manifest require a
+# three-part semver, so the four-part 0.6.0.1 failed CI and could not install.
+[[versions]]
+version = "0.6.1"
+package = "https://github.com/allon2/mybatis-helper/releases/download/v0.6.1/allon2.mybatis-helper-0.6.1.oiplugin"
+sha256 = "572da771026ff7296fe09791ffb6c4385cf0c7632aeac2b7bfbb03f2814c356f"
+
+# 0.7.0 adds the Search Everywhere provider: type `namespace.id` into the
+# search box to jump to the statement's position in the mapper XML. The v0.7.0
+# release asset was replaced after the registry review: a bare-id query now
+# walks the project's real mapper XMLs instead of the navigation index, so it
+# answers on first use and covers mappers never visited.
+[[versions]]
+version = "0.7.0"
+package = "https://github.com/allon2/mybatis-helper/releases/download/v0.7.0/allon2.mybatis-helper-0.7.0.oiplugin"
+sha256 = "849171eb4d9c3263fb1f2eff5222c36d181c41180512264456f1b7c09cbbb26f"
+
+# 0.7.1 adds Kotlin mapper interfaces: gutter arrows and Go to Definition work
+# when the interface is written in Kotlin, in the editor and from the
+# background index (.kt joins the document indexers).
+[[versions]]
+version = "0.7.1"
+package = "https://github.com/allon2/mybatis-helper/releases/download/v0.7.1/allon2.mybatis-helper-0.7.1.oiplugin"
+sha256 = "35a33adb57a8b161eb4f3de5aa7da2141b01bfaf83fff312c55d1fe6164c9295"
+
+# 0.7.2 adds typed-call navigation: userMapper.findById(id) in an ordinary
+# class (a service) jumps from the method name straight to the XML statement's
+# id, with a gutter arrow and Go to Definition — no detour through
+# Mapper.java, like MybatisX. Java and Kotlin services; also resolved from the
+# background index (tstmt: keys). Includes the earlier XML-side navigation
+# (types, properties, OGNL, nested select=) and whole multi-file namespaces.
+# The v0.7.2 release asset was replaced after the registry reviews (scanner
+# regressions fixed: a panic on non-ASCII identifiers, wrong cross-method
+# declaration matches, and a dead parameter or local still shadowing a field
+# in a later method), so the checksum below is the latest re-signed package's.
+[[versions]]
+version = "0.7.2"
+package = "https://github.com/allon2/mybatis-helper/releases/download/v0.7.2/allon2.mybatis-helper-0.7.2.oiplugin"
+sha256 = "7709bb09d30859b6095c4afe45e1e4d3da1c7fd727b8265e749ca509c868881e"
+
+# 0.7.3 fixes the CPU-budget crash: background indexing over a large service
+# class died with "exceeded its CPU budget (5000000000 fuel per call)" and
+# restarted into the same crash. Five scanners converted each match's offset
+# to a line/column by rescanning the file from the start per call (the SDK's
+# position() is O(n) per call) and the declaration scanners re-swept all
+# collected declarations per }; both now cost one linear pass, with ranges
+# unchanged (asserted against the SDK's answers in new tests).
+# The v0.7.3 release asset was replaced after the registry review: the
+# package now ships the full Apache-2.0 LICENSE and the SDK NOTICE
+# (outside the signed digest, as the official pack places them), so the
+# checksum below is the latest re-signed package's.
+[[versions]]
+version = "0.7.3"
+package = "https://github.com/allon2/mybatis-helper/releases/download/v0.7.3/allon2.mybatis-helper-0.7.3.oiplugin"
+sha256 = "f7a4ed89b9658921d709241456b3f23e82a995a8f621667667df0cffd01316ef"
+
+# 0.7.4 adds Convert to camelCase and Copy: two editor context-menu entries
+# (MyBatis Helper submenu) turn the selected column or field (double-click
+# picks one) into lowerCamelCase or UpperCamelCase and copy it to the
+# clipboard — PARENT_DEPID / parent_depid / ParentDeptId becomes
+# parentDepid / ParentDepid for pasting into a resultMap, entity or service.
+# Chinese menu titles ship via the package's locales/zh-CN.json. Background
+# indexing stops exhausting the host's navigation association budget:
+# runtime-typed call sites (Map/List/String receivers) no longer publish dead
+# tstmt: anchors, and the per-file member/declaration scans are single-pass —
+# the remaining fuel-crash shape on 6,000+-file projects (issue #4). Overloaded
+# methods no longer jump to each other: method gutter arrows resolve through a
+# new XML-only xstmt: key.
+# The v0.7.4 release asset was replaced when the READMEs and marketplace
+# descriptions picked up the new feature, so the checksum below is the
+# latest re-signed package's.
+[[versions]]
+version = "0.7.4"
+package = "https://github.com/allon2/mybatis-helper/releases/download/v0.7.4/allon2.mybatis-helper-0.7.4.oiplugin"
+sha256 = "ea37e31b7b1b724c31d776e2c2233fa01a496791842b8d245bd912b911454ed5"
+
+# 0.7.41 fixes a background-indexing crash (issue #6, reported with a full
+# root-cause analysis): a Java text block ("""...""") holding full-width
+# punctuation (。, 「, …) killed the plugin with "exceeded its CPU budget"
+# — the scanners read the block's body as code (""" parsed as two empty
+# strings plus a plain quote) and class_members_of's identifier arm entered
+# on the first byte (0xE3 reads as ã, an identifier char) while its
+# per-character run scan found nothing, stepping nowhere until the 5-billion
+# fuel budget died. Text blocks are now lexed as one literal through every
+# Java scanner and the identifier arm enters only on a whole identifier
+# character; non-ASCII field names still resolve, annotation SQL and
+# statement calls written in text blocks still navigate.
+[[versions]]
+version = "0.7.41"
+package = "https://github.com/allon2/mybatis-helper/releases/download/v0.7.41/allon2.mybatis-helper-0.7.41.oiplugin"
+sha256 = "7505a94b945d522e159ff27d1a550233409a1a5fd4b72233f643072050b85ee8"
+
+# 0.7.42 adds Wrap in CDATA: right-click a selected SQL fragment in any
+# editor and pick MyBatis Helper → Wrap in CDATA — the selection is wrapped
+# in <![CDATA[…]]> in place, one undoable edit (mapper XML holds SQL with
+# <, <=, && that XML would otherwise read as markup). Re-running on wrapped
+# text does not nest the markers; a selection containing ]]> (unrepresentable
+# inside CDATA) is refused; a cursor is told to select text first. The plugin
+# now requires the editor.write capability.
+# The release asset was replaced when the bilingual READMEs picked up the
+# new feature (READMEs sit outside the signed digest), so the checksum below
+# is the latest package's.
+[[versions]]
+version = "0.7.42"
+package = "https://github.com/allon2/mybatis-helper/releases/download/v0.7.42/allon2.mybatis-helper-0.7.42.oiplugin"
+sha256 = "4459a1c02854d1ec2a6bd0039059f0564cc030455bddbd6c14a1fac90bd2f6e6"

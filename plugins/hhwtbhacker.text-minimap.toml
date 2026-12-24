@@ -1,0 +1,6 @@
+repository = "https://github.com/Hhwtbhacker/openidea-text-minimap"
+
+[[versions]]
+version = "1.1.0"
+package = "https://github.com/Hhwtbhacker/openidea-text-minimap/releases/download/v1.1.0/hhwtbhacker.text-minimap-1.1.0.oiplugin"
+sha256 = "1c69915721be657e3a52d1b3dcaf985a1b39eda2cbce1f52b313d9f3aecf6661"

@@ -1,0 +1,6 @@
+repository = "https://github.com/pihentagy/openidea-asciidoc"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/pihentagy/openidea-asciidoc/releases/download/v0.1.0/pihentagy.asciidoc-0.1.0.oiplugin"
+sha256 = "aeb07e4eb818067f6474a6e26299edb4df03e139dbf97251337ecc614b573478"

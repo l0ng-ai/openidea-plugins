@@ -10,3 +10,13 @@ sha256 = "3d5a1a01a8a839d8e1e9b495e82d80d315e468e296f5202440064929e0cb9c56"
 version = "0.1.1"
 package = "https://github.com/jiusi666/openidea-statistic/releases/download/v0.1.1/jiusi.statistic-0.1.1.oiplugin"
 sha256 = "db5ded1708ca3a87e99a682140bf32ea8bc8e168a819957e33b1bd5d713d826b"
+
+[[versions]]
+version = "0.2.1"
+package = "https://github.com/jiusi666/openidea-statistic/releases/download/v0.2.1/jiusi.statistic-0.2.1.oiplugin"
+sha256 = "b79fe50bef0f70bcb1df887d37ba1bbd2862c2a0ea3d139c96d2c800b5969b79"
+
+[[versions]]
+version = "0.4.0"
+package = "https://github.com/haoyu688/openidea-statistic/releases/download/v0.4.0/jiusi.statistic-0.4.0.oiplugin"
+sha256 = "57af33097fcbbdfaa8480c0a23112f5479035820376a4bf41f969128aece23c2"

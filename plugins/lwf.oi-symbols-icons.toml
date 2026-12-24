@@ -1,0 +1,6 @@
+repository = "https://github.com/lwfjyjy/oi-symbols-icons"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/lwfjyjy/oi-symbols-icons/releases/download/v0.1.0/lwf.oi-symbols-icons-0.1.0.oiplugin"
+sha256 = "60525f140c17f360a61cecc64df47257d69187ebbdb950ff833b4f3e9e88404d"

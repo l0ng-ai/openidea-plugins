@@ -1,0 +1,64 @@
+repository = "https://github.com/RuyimgByCN/openidea-spring"
+suggest = [
+  "src/main/resources/application.yml",
+  "src/main/resources/application.yaml",
+  "src/main/resources/application.properties",
+  "pom.xml",
+  "build.gradle",
+  "build.gradle.kts",
+]
+
+[[versions]]
+version = "0.1.1"
+package = "https://github.com/RuyimgByCN/openidea-spring/releases/download/v0.1.1/ruyimg.spring-0.1.1.oiplugin"
+sha256 = "3abab7f49c446807161ff3b2569fb1935ac3a52b9c7ff8dcc53b2e928d8d37ac"
+
+[[versions]]
+version = "0.1.2"
+package = "https://github.com/RuyimgByCN/openidea-spring/releases/download/v0.1.2/ruyimg.spring-0.1.2.oiplugin"
+sha256 = "9ae59d94c332f7280488f54acf178e6322c569d623736e39c9546cdaf5922ec7"
+
+[[versions]]
+version = "0.1.3"
+package = "https://github.com/RuyimgByCN/openidea-spring/releases/download/v0.1.3/ruyimg.spring-0.1.3.oiplugin"
+sha256 = "d3b53a6b170791d81e24e7343de637e1df385d704e7b1023700104b3f0de88e6"
+
+[[versions]]
+version = "0.1.4"
+package = "https://github.com/RuyimgByCN/openidea-spring/releases/download/v0.1.4/ruyimg.spring-0.1.4.oiplugin"
+sha256 = "9cd57f4e7c470b7fcf1285c568aafb8ec0cca111659e0549b74fa640ef0006fd"
+
+[[versions]]
+version = "0.1.5"
+package = "https://github.com/RuyimgByCN/openidea-spring/releases/download/v0.1.5/ruyimg.spring-0.1.5.oiplugin"
+sha256 = "3aabde290ca762a333a59e2f8ac6c8e09312ad9bc332c31866825c7eca7fee31"
+
+[[versions]]
+version = "0.2.3"
+package = "https://github.com/RuyimgByCN/openidea-spring/releases/download/v0.2.3/ruyimg.spring-0.2.3.oiplugin"
+sha256 = "ad0599a7c9d8b73bb4894a8f0badca4d285093a29c856a764e34fcc0ee0f318e"
+
+[[versions]]
+version = "0.3.0"
+package = "https://github.com/RuyimgByCN/openidea-spring/releases/download/v0.3.0/ruyimg.spring-0.3.0.oiplugin"
+sha256 = "3174c0973daf8209e7daa81aae13f3cb209af45cb94d6f791a241e135f234604"
+
+[[versions]]
+version = "0.4.0"
+package = "https://github.com/RuyimgByCN/openidea-spring/releases/download/v0.4.0/ruyimg.spring-0.4.0.oiplugin"
+sha256 = "9c9787f96d0fefa826f2d7523ef80cc23e08533e4a31eb3bdfd4020b27dead12"
+
+[[versions]]
+version = "0.4.1"
+package = "https://github.com/RuyimgByCN/openidea-spring/releases/download/v0.4.1/ruyimg.spring-0.4.1.oiplugin"
+sha256 = "88670e0227f150cabf45a5e535e2b6fe07d220af81d2a9f46b21511e09b81db1"
+
+[[versions]]
+version = "0.4.2"
+package = "https://github.com/RuyimgByCN/openidea-spring/releases/download/v0.4.2/ruyimg.spring-0.4.2.oiplugin"
+sha256 = "a8e0c87aa71308035ebdcf292698c0ad878f904e3a45b2fd3d660a9cc813c312"
+
+[[versions]]
+version = "0.4.3"
+package = "https://github.com/RuyimgByCN/openidea-spring/releases/download/v0.4.3/ruyimg.spring-0.4.3.oiplugin"
+sha256 = "3c6c881cf90b3e314f7b6b95774c1ae7b59331046f7f97775aa9d95f01c7a27a"

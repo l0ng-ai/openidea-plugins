@@ -1,0 +1,17 @@
+repository = "https://github.com/HongYan789/openidea-http-client"
+suggest = ["http-client.env.json", "pom.xml", "build.gradle", "build.gradle.kts"]
+
+[[versions]]
+version = "1.1.0"
+package = "https://github.com/HongYan789/openidea-http-client/releases/download/v1.1.0/hongyan.http-client-1.1.0.oiplugin"
+sha256 = "f31f9124422ed8cf861b7585ee128539697fa58d73973b6f9d0d59bb568df809"
+
+[[versions]]
+version = "1.2.0"
+package = "https://github.com/HongYan789/openidea-http-client/releases/download/v1.2.0/hongyan.http-client-1.2.0.oiplugin"
+sha256 = "094d95652c9a8f3ae156ee14ea71194c004960b382451d69b96d1c2e7f5aa993"
+
+[[versions]]
+version = "1.2.1"
+package = "https://github.com/HongYan789/openidea-http-client/releases/download/v1.2.1/hongyan.http-client-1.2.1.oiplugin"
+sha256 = "774785bf4591e652f980607c0de537dc1ed04ceb2b137ac820ce5eb86aeb1fa2"

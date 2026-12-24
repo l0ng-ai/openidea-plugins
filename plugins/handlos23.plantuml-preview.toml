@@ -1,0 +1,16 @@
+repository = "https://github.com/handlos23/openidea-plantuml-preview"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/handlos23/openidea-plantuml-preview/releases/download/v0.1.0/handlos23.plantuml-preview-0.1.0.oiplugin"
+sha256 = "3f1d312e01ae6ee84e318f2132766346ccd5a783a6a05a400ecf25de596bd99f"
+
+[[versions]]
+version = "0.1.1"
+package = "https://github.com/handlos23/openidea-plantuml-preview/releases/download/v0.1.1/handlos23.plantuml-preview-0.1.1.oiplugin"
+sha256 = "c7b6b9014310a97bfa38c0b2c19f1c520d209bab51e76310bda6c5c86141e17d"
+
+[[versions]]
+version = "0.2.0"
+package = "https://github.com/handlos23/openidea-plantuml-preview/releases/download/v0.2.0/handlos23.plantuml-preview-0.2.0.oiplugin"
+sha256 = "4e298758b970c00415ec36e180a2ea0bce1aedc6d0b6abbf8b599b9cc34b5c88"

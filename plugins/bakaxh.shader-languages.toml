@@ -1,0 +1,16 @@
+repository = "https://github.com/bakaxh/shader-languages-openidea"
+
+[[versions]]
+version = "1.0.0"
+package = "https://github.com/bakaxh/shader-languages-openidea/releases/download/v1.0.0/bakaxh.shader-languages-1.0.0.oiplugin"
+sha256 = "3c2165d32b66a1af129aebec95d9ac733ecb58c15f19675c9a0d441d551b3f5d"
+
+[[versions]]
+version = "1.1.0"
+package = "https://github.com/bakaxh/shader-languages-openidea/releases/download/v1.1.0/bakaxh.shader-languages-1.1.0.oiplugin"
+sha256 = "e87628bfa8aa7a1d03c4cedfed3e61472896c96c825d6b96b23bd40b7072acb9"
+
+[[versions]]
+version = "1.2.1"
+package = "https://github.com/bakaxh/shader-languages-openidea/releases/download/v1.2.1/bakaxh.shader-languages-1.2.1.oiplugin"
+sha256 = "273198ba87605a97a88a96df6a77970d1a7c90d3eb29f62b6b75725e39685b46"

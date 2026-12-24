@@ -1,0 +1,11 @@
+repository = "https://github.com/hkilimci/openidea-plugins"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/hkilimci/openidea-plugins/releases/download/v0.1.0/azrapps.ef-core-migrations-0.1.0.oiplugin"
+sha256 = "a4344e49446e5a3cf9e698f7337c99854c13d62385a0c4fc5c80a60a60f2a1af"
+
+[[versions]]
+version = "0.1.1"
+package = "https://github.com/hkilimci/openidea-plugins/releases/download/v0.1.1/azrapps.ef-core-migrations-0.1.1.oiplugin"
+sha256 = "4a1e39a1e75f6f5e6e8780ca62f2ba0b8f534ef8a609bed44263b922060b7a34"

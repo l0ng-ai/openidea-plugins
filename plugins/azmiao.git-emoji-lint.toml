@@ -1,0 +1,6 @@
+repository = "https://github.com/azmiao/GitEmojiForOpenIDEA"
+
+[[versions]]
+version = "1.0.0"
+package = "https://github.com/azmiao/GitEmojiForOpenIDEA/releases/download/v1.0.0/azmiao.git-emoji-lint-1.0.0.oiplugin"
+sha256 = "010585f17114f87950e13a2a62b121ff7c52e7a6793c15f9789b8d58828a2172"

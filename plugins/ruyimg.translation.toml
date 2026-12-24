@@ -1,0 +1,56 @@
+repository = "https://github.com/RuyimgByCN/openidea-translation"
+
+[[versions]]
+version = "0.1.1"
+package = "https://github.com/RuyimgByCN/openidea-translation/releases/download/v0.1.1/ruyimg.translation-0.1.1.oiplugin"
+sha256 = "fc9b2625e536f10b08bc45483468b376eb403dc84ef0b62010e17a023a39cc38"
+
+[[versions]]
+version = "0.1.2"
+package = "https://github.com/RuyimgByCN/openidea-translation/releases/download/v0.1.2/ruyimg.translation-0.1.2.oiplugin"
+sha256 = "be3d4dee7f59b9e5f2274051425a0bb83ea64a68733e0c7513504dfdb88293e9"
+
+[[versions]]
+version = "0.2.1"
+package = "https://github.com/RuyimgByCN/openidea-translation/releases/download/v0.2.1/ruyimg.translation-0.2.1.oiplugin"
+sha256 = "a7f5d6a77a3c77c11d024ad57be3ac80ba1c5f38d383a4a9dd3eb1373b063d89"
+
+[[versions]]
+version = "0.2.2"
+package = "https://github.com/RuyimgByCN/openidea-translation/releases/download/v0.2.2/ruyimg.translation-0.2.2.oiplugin"
+sha256 = "a2ea1df1214f0576cc5f1af28b6cfe207504650074160618bb77259c6830f919"
+
+[[versions]]
+version = "0.2.3"
+package = "https://github.com/RuyimgByCN/openidea-translation/releases/download/v0.2.3/ruyimg.translation-0.2.3.oiplugin"
+sha256 = "c0a0d3da2142236c44d2936f56722ca7c537086e9c2e4c81b5ffb6c10688ed32"
+
+[[versions]]
+version = "0.2.4"
+package = "https://github.com/RuyimgByCN/openidea-translation/releases/download/v0.2.4/ruyimg.translation-0.2.4.oiplugin"
+sha256 = "8e54ea73629eeb05f7c53ff60728ca0f82586d8d58142c4921b86e33de5baaf1"
+
+[[versions]]
+version = "0.3.0"
+package = "https://github.com/RuyimgByCN/openidea-translation/releases/download/v0.3.0/ruyimg.translation-0.3.0.oiplugin"
+sha256 = "a64281cb5a6b6a716e3c1b51a75d410142a4be75441d8416171485fa753d17d6"
+
+[[versions]]
+version = "0.3.2"
+package = "https://github.com/RuyimgByCN/openidea-translation/releases/download/v0.3.2/ruyimg.translation-0.3.2.oiplugin"
+sha256 = "2e308007ef9ef3552ff20a9eb3e060cfd7572373ec7d2d74a19ee8d76e926c60"
+
+[[versions]]
+version = "0.4.0"
+package = "https://github.com/RuyimgByCN/openidea-translation/releases/download/v0.4.0/ruyimg.translation-0.4.0.oiplugin"
+sha256 = "010e288eaf6eac3e04ff80b971005db1013dddbef762c9d7f4ebfb396c86435e"
+
+[[versions]]
+version = "0.4.1"
+package = "https://github.com/RuyimgByCN/openidea-translation/releases/download/v0.4.1/ruyimg.translation-0.4.1.oiplugin"
+sha256 = "b22a849159c915bb426a2dab9734fce4e08fd81388e33faee209256b44d290b8"
+
+[[versions]]
+version = "0.4.2"
+package = "https://github.com/RuyimgByCN/openidea-translation/releases/download/v0.4.2/ruyimg.translation-0.4.2.oiplugin"
+sha256 = "09c30ded783bfcf228a5f397a8fb5059319e8cfae712d01e03e01eaaa56e2603"

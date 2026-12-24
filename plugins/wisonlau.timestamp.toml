@@ -1,0 +1,6 @@
+repository = "https://github.com/wisonlau/UnixTimestampConverter"
+
+[[versions]]
+version = "0.1.3"
+package = "https://github.com/wisonlau/UnixTimestampConverter/releases/download/v0.1.3/wisonlau.timestamp-0.1.3.oiplugin"
+sha256 = "eebc6abbea47f74986c9ab8e16fd718a88e0f5241b79d8a1e45def96d6af7c14"

@@ -1,0 +1,32 @@
+repository = "https://github.com/santoro-mariano/openidea-plugins"
+suggest = ["Cargo.toml"]
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/santoro-mariano/openidea-plugins/releases/download/rust-crate-manager-v0.1.0/santoro-mariano.rust-crate-manager-0.1.0.oiplugin"
+sha256 = "ae4552aee75e0292d7962823386cd7447f4dc996a9849bcff31db65e4b071870"
+
+[[versions]]
+version = "0.1.1"
+package = "https://github.com/santoro-mariano/openidea-plugins/releases/download/rust-crate-manager-v0.1.1/santoro-mariano.rust-crate-manager-0.1.1.oiplugin"
+sha256 = "41a64a4f7ef1b9313e62c18f63cf8ddfc44951d8ac386ef4fc327ce5fedab321"
+
+[[versions]]
+version = "0.1.2"
+package = "https://github.com/santoro-mariano/openidea-plugins/releases/download/rust-crate-manager-v0.1.2/santoro-mariano.rust-crate-manager-0.1.2.oiplugin"
+sha256 = "a1a7f657fba5f329bebb89afbda63896c31c45ca8182b67e64beb29738eea4b4"
+
+[[versions]]
+version = "0.1.3"
+package = "https://github.com/santoro-mariano/openidea-plugins/releases/download/rust-crate-manager-v0.1.3/santoro-mariano.rust-crate-manager-0.1.3.oiplugin"
+sha256 = "81ab349cfcb7bf62b950368fa6645df7df44d6bc08867803dc7443d69fc37f2c"
+
+[[versions]]
+version = "0.1.4"
+package = "https://github.com/santoro-mariano/openidea-plugins/releases/download/rust-crate-manager-v0.1.4/santoro-mariano.rust-crate-manager-0.1.4.oiplugin"
+sha256 = "7bde912293420bbcb9a2267d03264c3cf86d0584137e8d7b30005b6e13b826c5"
+
+[[versions]]
+version = "0.1.5"
+package = "https://github.com/santoro-mariano/openidea-plugins/releases/download/rust-crate-manager-v0.1.5/santoro-mariano.rust-crate-manager-0.1.5.oiplugin"
+sha256 = "64cf94b0119d72210516c483ce36fa048bbf9afb99ff975610d0bf7e0cd36107"

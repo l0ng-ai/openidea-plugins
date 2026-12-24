@@ -1,0 +1,6 @@
+repository = "https://github.com/faysou/openidea-parquet-plugin"
+
+[[versions]]
+version = "0.1.2"
+package = "https://github.com/faysou/openidea-parquet-plugin/releases/download/v0.1.2/faysou.parquet-viewer-0.1.2.oiplugin"
+sha256 = "c8f190d487e33317d59fab8b43387ced909bd635103e57d3f4c1afadb47ff9b8"

@@ -1,0 +1,6 @@
+repository = "https://github.com/Chow-Code/openidea-proto-usages"
+
+[[versions]]
+version = "0.2.1"
+package = "https://github.com/Chow-Code/openidea-proto-usages/releases/download/v0.2.1/zhoulindong.proto-usages-0.2.1.oiplugin"
+sha256 = "a4174a4696c23dc3e4533909a48c9e8ec2162c7b85e5cd18a2b8561b9f449900"

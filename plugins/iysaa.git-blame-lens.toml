@@ -1,0 +1,11 @@
+repository = "https://github.com/ysaisme/openidea-git-blame-lens"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/ysaisme/openidea-git-blame-lens/releases/download/v0.1.0/iysaa.git-blame-lens-0.1.0.oiplugin"
+sha256 = "25b51fd817cd84f6de3b93c11161f09e859f3e94d92db1fe469e42c9ab63cd8a"
+
+[[versions]]
+version = "0.1.1"
+package = "https://github.com/ysaisme/openidea-git-blame-lens/releases/download/v0.1.1/iysaa.git-blame-lens-0.1.1.oiplugin"
+sha256 = "9cf7436532ecfda5623cec1fb5f2afd14bc4c0a61aa3cee4bfea0131b20326e3"

@@ -1,0 +1,6 @@
+repository = "https://github.com/iperson1337/openidea-file-viewer"
+
+[[versions]]
+version = "0.2.0"
+package = "https://github.com/iperson1337/openidea-file-viewer/releases/download/v0.2.0/iperson1337.file-viewer-0.2.0.oiplugin"
+sha256 = "02563fe4fe4dfd643a7111ba4647eedd2dd889f97cd5451c2983de62326c5a30"

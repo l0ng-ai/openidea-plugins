@@ -1,0 +1,6 @@
+repository = "https://github.com/Ariza-ye/openidea-finaltheme"
+
+[[versions]]
+version = "1.0.0"
+package = "https://github.com/Ariza-ye/openidea-finaltheme/releases/download/v1.0.0/ariza.final-theme-1.0.0.oiplugin"
+sha256 = "6aee004f3f2ff7a48deca159473718d8ee243636364b137e92c6281648a9287b"

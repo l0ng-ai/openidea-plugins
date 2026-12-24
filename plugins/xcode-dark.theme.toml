@@ -1,0 +1,11 @@
+repository = "https://github.com/aLIEz1/openidea-xcode-dark-theme"
+
+[[versions]]
+version = "1.0.0"
+package = "https://github.com/aLIEz1/openidea-xcode-dark-theme/releases/download/v1.0.0/xcode-dark.theme-1.0.0.oiplugin"
+sha256 = "87f8fe254ee4f7e2cb5063715ecc54a9874f429acb5024208f8062993643db67"
+
+[[versions]]
+version = "1.0.1"
+package = "https://github.com/aLIEz1/openidea-xcode-dark-theme/releases/download/v1.0.1/xcode-dark.theme-1.0.1.oiplugin"
+sha256 = "933a4ffeb5bc86ba25840681321b6cc89e802eb7b11a13940cab359d371c6f23"

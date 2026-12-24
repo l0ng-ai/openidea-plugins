@@ -1,0 +1,6 @@
+repository = "https://github.com/wildcatDownstairs/openidea-compose-preview"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/wildcatDownstairs/openidea-compose-preview/releases/download/v0.1.0/wildcatdownstairs.compose-preview-0.1.0.oiplugin"
+sha256 = "7bce09bd3f55e4fd4de82ee17bfdbab7b80ef75c471af91cfd4ca821fdde408a"

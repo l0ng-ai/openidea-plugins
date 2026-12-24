@@ -1,0 +1,6 @@
+repository = "https://github.com/hakanngul/openidea-cargo-package"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/hakanngul/openidea-cargo-package/releases/download/v0.1.0/hakanngul.cargo-package-0.1.0.oiplugin"
+sha256 = "248e04e5f2cda3c09163b7596b993fe8cc12712c0512d3b16b2ea5b06ec8f492"

@@ -1,0 +1,17 @@
+repository = "https://github.com/x1aolone/openidea-anydoor"
+suggest = ["pom.xml", "build.gradle", "build.gradle.kts"]
+
+[[versions]]
+version = "0.3.0"
+package = "https://github.com/x1aolone/openidea-anydoor/releases/download/v0.3.0/x1aolone.anydoor-0.3.0.oiplugin"
+sha256 = "cffdd3b0d519342c33820bbc636289f329b86546a212a47991d939e3c4fc19a6"
+
+[[versions]]
+version = "0.3.1"
+package = "https://github.com/x1aolone/openidea-anydoor/releases/download/0.3.1/x1aolone.anydoor-0.3.1.oiplugin"
+sha256 = "2c41407e9057eef44c566e740f169e2fe0243ba840a561229d22f64e359c4a58"
+
+[[versions]]
+version = "0.3.2"
+package = "https://github.com/x1aolone/openidea-anydoor/releases/download/v0.3.2/x1aolone.anydoor-0.3.2.oiplugin"
+sha256 = "b4246389484450418c5b14df96b24bafa1d27ae078b39b1477d408317cb7082d"

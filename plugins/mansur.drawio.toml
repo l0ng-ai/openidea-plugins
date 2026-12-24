@@ -1,0 +1,6 @@
+repository = "https://github.com/mansur-akhmadi/openidea-drawio"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/mansur-akhmadi/openidea-drawio/releases/download/v0.1.0/mansur.drawio-0.1.0.oiplugin"
+sha256 = "3f18fd21576cad15e5f47a173ed8a7993d07a88bf1dafc2b71a8a86c83928f89"

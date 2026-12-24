@@ -1,0 +1,6 @@
+repository = "https://github.com/wildcatDownstairs/openidea-copyright"
+
+[[versions]]
+version = "0.1.1"
+package = "https://github.com/wildcatDownstairs/openidea-copyright/releases/download/v0.1.1/wildcatdownstairs.copyright-0.1.1.oiplugin"
+sha256 = "2569ce9dbe68472df3e2edd68f60fb2fd09251a51643cb6651ad634533fa3178"

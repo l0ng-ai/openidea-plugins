@@ -1,0 +1,11 @@
+repository = "https://github.com/Liu-m-q/openidea-github-bridge"
+
+[[versions]]
+version = "1.0.0"
+package = "https://github.com/Liu-m-q/openidea-github-bridge/releases/download/v1.0.0/dreamstrange.github-bridge-1.0.0.oiplugin"
+sha256 = "0f170485eafa87832e0bbba7e64be2b74abf5c7585c0bbedc39b522bff650458"
+
+[[versions]]
+version = "1.0.1"
+package = "https://github.com/Liu-m-q/openidea-github-bridge/releases/download/v1.0.1/dreamstrange.github-bridge-1.0.1.oiplugin"
+sha256 = "71a5e47599a0e4a613b94dc6883f2ef75dd4a369f12de4c19223f59cfd7d192a"

@@ -1,0 +1,11 @@
+repository = "https://github.com/ai-one-tech/aione-termgrid"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/ai-one-tech/aione-termgrid/releases/download/openidea-v0.1.0/aione.termgrid-0.1.0.oiplugin"
+sha256 = "475d34c4be3dacf36a46f90582103d64f1e95020def0261828ded1b41a14d21d"
+
+[[versions]]
+version = "0.1.14"
+package = "https://github.com/ai-one-tech/aione-termgrid/releases/download/v0.1.14/aione.termgrid-0.1.14.oiplugin"
+sha256 = "57b4b75864ed34e0b92b4ef84d3843145977d894c898962dd50c8421d0c0637b"

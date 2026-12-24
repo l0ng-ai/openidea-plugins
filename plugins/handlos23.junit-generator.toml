@@ -1,0 +1,6 @@
+repository = "https://github.com/handlos23/openidea-junit-generator"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/handlos23/openidea-junit-generator/releases/download/v0.1.0/handlos23.junit-generator-0.1.0.oiplugin"
+sha256 = "de436e2f4b042e04edb18f1f87420391a1c6a091a4de34829487cd3f6d33985c"

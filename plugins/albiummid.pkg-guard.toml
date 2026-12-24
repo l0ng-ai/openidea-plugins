@@ -1,0 +1,7 @@
+repository = "https://github.com/albiummid/pkg-guard"
+suggest = ["package.json"]
+
+[[versions]]
+version = "0.3.0"
+package = "https://github.com/albiummid/pkg-guard/releases/download/v0.3.0/albiummid.pkg-guard-0.3.0.oiplugin"
+sha256 = "dc04cd7f68fe1c9f996b2b13bb890671502c92f8456857ddb2efb36ff19d7ad5"

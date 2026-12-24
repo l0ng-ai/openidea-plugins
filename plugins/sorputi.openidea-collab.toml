@@ -1,6 +1,21 @@
 repository = "https://github.com/SorPuti/openidea-collab"
 
 [[versions]]
+version = "0.4.10"
+package = "https://github.com/SorPuti/openidea-collab/releases/download/v0.4.10/sorputi.openidea-collab-0.4.10.oiplugin"
+sha256 = "beca38423e2ad0aebbf09ee557c15868b6143c92916b8e5b4c4deb0398e6e244"
+
+[[versions]]
+version = "0.4.7"
+package = "https://github.com/SorPuti/openidea-collab/releases/download/v0.4.7/sorputi.openidea-collab-0.4.7.oiplugin"
+sha256 = "1f9e5268c02926390d81fc4af6acd008897082b46fbdcaab2c7b345bd36ccfec"
+
+[[versions]]
+version = "0.4.6"
+package = "https://github.com/SorPuti/openidea-collab/releases/download/v0.4.6/sorputi.openidea-collab-0.4.6.oiplugin"
+sha256 = "253871d0d288edd32b88b7aab20b287cfee95b467690a6b490d24fd45410e3bc"
+
+[[versions]]
 version = "0.4.4"
 package = "https://github.com/SorPuti/openidea-collab/releases/download/v0.4.4/sorputi.openidea-collab-0.4.4.oiplugin"
 sha256 = "cd11da35ee36223a029c04dff04b1b5555ce3849b8595d95aeaee268afd50fac"

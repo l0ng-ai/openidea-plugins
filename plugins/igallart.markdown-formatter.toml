@@ -1,0 +1,6 @@
+repository = "https://github.com/igallart/openidea-markdown-formatter"
+
+[[versions]]
+version = "0.1.1"
+package = "https://github.com/igallart/openidea-markdown-formatter/releases/download/v0.1.1/igallart.markdown-formatter-0.1.1.oiplugin"
+sha256 = "7e3dc9c48272a8512087fb680a4794f3cbccfb0223675b9a88f36c43b9309fd1"

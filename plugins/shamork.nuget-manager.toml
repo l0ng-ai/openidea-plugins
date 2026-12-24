@@ -1,0 +1,6 @@
+repository = "https://github.com/shamork/openidea-nuget-manager"
+
+[[versions]]
+version = "0.1.10"
+package = "https://github.com/shamork/openidea-nuget-manager/releases/download/v0.1.10/shamork.nuget-manager-0.1.10.oiplugin"
+sha256 = "41c65ea01d5677c1cfac2c5b217ee82582b007fcff464e0577aa0136063016e4"

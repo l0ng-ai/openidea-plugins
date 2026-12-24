@@ -9,3 +9,18 @@ sha256 = "01502fd5f8ee65b7538656379d5d34d05fbc9835c3ff93b604fed86add4db704"
 version = "0.2.0"
 package = "https://github.com/arnaud-ritti/openidea-plugins/releases/download/ignore-v0.2.0/aritti.ignore-0.2.0.oiplugin"
 sha256 = "98f02ab64f0d9a9db300a82f88acacbb752bbd459586a37b22d3fb554e80b49b"
+
+[[versions]]
+version = "0.3.0"
+package = "https://github.com/arnaud-ritti/openidea-plugins/releases/download/ignore-v0.3.0/aritti.ignore-0.3.0.oiplugin"
+sha256 = "59e2e5cd468e3acfc147bdbe4a6e7bad6647ab7154956732bcbbacd5a31b3425"
+
+[[versions]]
+version = "0.4.0"
+package = "https://github.com/arnaud-ritti/openidea-plugins/releases/download/ignore-v0.4.0/aritti.ignore-0.4.0.oiplugin"
+sha256 = "f1048a0afb10872d8301505bd3335a85c6fd212068238efd2804a2391645f0e9"
+
+[[versions]]
+version = "0.5.0"
+package = "https://github.com/arnaud-ritti/openidea-plugins/releases/download/ignore-v0.5.0/aritti.ignore-0.5.0.oiplugin"
+sha256 = "99df155d5ca95a09ae7237e0ae67bc6bf075dd1fefba1d0074d54afcbee19b9c"

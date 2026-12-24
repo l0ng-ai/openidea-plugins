@@ -1,0 +1,22 @@
+repository = "https://github.com/qigao/slates-openidea"
+suggest = ["slate.json", "apps/slate.json"]
+
+[[versions]]
+version = "0.1.8"
+package = "https://github.com/qigao/slates-openidea/releases/download/v0.1.8/qigao.slate-0.1.8.oiplugin"
+sha256 = "2b98733b470541c084cd82dc39942a3e06b1b12198a3972c5188db5d8284664d"
+
+[[versions]]
+version = "0.1.9"
+package = "https://github.com/qigao/slates-openidea/releases/download/v0.1.9/qigao.slate-0.1.9.oiplugin"
+sha256 = "2b7aeef4bedb018158915f095a7a751ac7d6a05a330352578a16936d6354d1c9"
+
+[[versions]]
+version = "0.1.10"
+package = "https://github.com/qigao/slates-openidea/releases/download/v0.1.10/qigao.slate-0.1.10-signed.oiplugin"
+sha256 = "8ca614714597b3464e0e5234db75b562495a723bfe8043effca0d2780dc97376"
+
+[[versions]]
+version = "0.1.11"
+package = "https://github.com/qigao/slates-openidea/releases/download/v0.1.11/qigao.slate-0.1.11-signed.oiplugin"
+sha256 = "be2e21d0874bdf45bf9571e9f4349ca4bb520590c032f6b204e13378c4f37944"

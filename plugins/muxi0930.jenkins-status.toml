@@ -1,0 +1,11 @@
+repository = "https://github.com/muxi0930/jenkins-status-for-openidea"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/muxi0930/jenkins-status-for-openidea/releases/download/v0.1.0/muxi0930.jenkins-status-0.1.0.oiplugin"
+sha256 = "3e63776a9d78bc2c13321a2a00101cc567516d03b69c9bcf17c08cae08261035"
+
+[[versions]]
+version = "0.1.1"
+package = "https://github.com/muxi0930/jenkins-status-for-openidea/releases/download/v0.1.1/muxi0930.jenkins-status-0.1.1.oiplugin"
+sha256 = "3c22d20eec60cd96fba034a692e823fcb2381500e0285c5cd4d9f6c3de9048aa"

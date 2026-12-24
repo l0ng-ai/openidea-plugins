@@ -1,0 +1,11 @@
+repository = "https://github.com/FForFachriza/openidea-github-theme"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/FForFachriza/openidea-github-theme/releases/download/v0.1.0/fforfachriza.github-theme-0.1.0.oiplugin"
+sha256 = "76f8e56f0af86338c2e67cac5105f1b98b152ce54b75dcc9871bac88faadd644"
+
+[[versions]]
+version = "0.2.0"
+package = "https://github.com/FForFachriza/openidea-github-theme/releases/download/v0.2.0/fforfachriza.github-theme-0.2.0.oiplugin"
+sha256 = "c3c4ff98ffe797a1a9d7eddf353dac2c8db94133ccb2aaf84c5f0ceb42575a0f"

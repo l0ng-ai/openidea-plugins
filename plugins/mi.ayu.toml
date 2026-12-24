@@ -1,0 +1,12 @@
+repository = "https://github.com/reStarting/openidea-ayu"
+suggest = ["pom.xml", "build.gradle.kts", "package.json"]
+
+[[versions]]
+version = "0.2.2"
+package = "https://github.com/reStarting/openidea-ayu/releases/download/v0.2.2/mi.ayu-0.2.2.oiplugin"
+sha256 = "5578a37eec7c9b04366bc0fb0073af90ccebb0a906002267bf33e8620fa1124e"
+
+[[versions]]
+version = "0.2.3"
+package = "https://github.com/reStarting/openidea-ayu/releases/download/v0.2.3/mi.ayu-0.2.3.oiplugin"
+sha256 = "03f2b86d638725f303817b0975e269735b7944143f22bfd378de363c7bf09a49"

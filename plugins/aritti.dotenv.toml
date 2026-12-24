@@ -9,3 +9,18 @@ sha256 = "64a3baf99a8745824901e993b39344c418ba541834f8a8dd7772058547c049f6"
 version = "0.2.0"
 package = "https://github.com/arnaud-ritti/openidea-plugins/releases/download/dotenv-v0.2.0/aritti.dotenv-0.2.0.oiplugin"
 sha256 = "10c897751de8023810e4a949ef66ac1fce29296faac60f91bfbac1a6f003e3d7"
+
+[[versions]]
+version = "0.3.0"
+package = "https://github.com/arnaud-ritti/openidea-plugins/releases/download/dotenv-v0.3.0/aritti.dotenv-0.3.0.oiplugin"
+sha256 = "b6ffcd1c5e5b802672fd27aabcb18b5d69e82234a086737a53cdde8c4087daf8"
+
+[[versions]]
+version = "0.4.0"
+package = "https://github.com/arnaud-ritti/openidea-plugins/releases/download/dotenv-v0.4.0/aritti.dotenv-0.4.0.oiplugin"
+sha256 = "02927879c7affcad274fbc7a3df88ff0a6ae1f104b417c22d25bce2d002daef2"
+
+[[versions]]
+version = "0.4.1"
+package = "https://github.com/arnaud-ritti/openidea-plugins/releases/download/dotenv-v0.4.1/aritti.dotenv-0.4.1.oiplugin"
+sha256 = "6d91ad9a9f6f6790220cead55ef3e25e8f5110e414b1759398a4019a477e16a3"

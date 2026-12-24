@@ -9,3 +9,18 @@ sha256 = "b902562c9eab20c9bf690c017346b78a8b5c90aa455a3cf2f576e4c6b82abb22"
 version = "0.2.0"
 package = "https://github.com/arnaud-ritti/openidea-plugins/releases/download/spring-security-v0.2.0/aritti.spring-security-0.2.0.oiplugin"
 sha256 = "508daf990d9d783319bffc28b673894f4f82ada7e22dfa608ae19f54199435a8"
+
+[[versions]]
+version = "0.3.0"
+package = "https://github.com/arnaud-ritti/openidea-plugins/releases/download/spring-security-v0.3.0/aritti.spring-security-0.3.0.oiplugin"
+sha256 = "7b47152216de28fca5eaa0d069de484f0bb98dc8e5a7e559c00c69b7a3849046"
+
+[[versions]]
+version = "0.3.1"
+package = "https://github.com/arnaud-ritti/openidea-plugins/releases/download/spring-security-v0.3.1/aritti.spring-security-0.3.1.oiplugin"
+sha256 = "0c59440dde21fe73122eaf6f8879dea93f3369a4f63c0aa7c9ad2c930eff00e0"
+
+[[versions]]
+version = "0.3.2"
+package = "https://github.com/arnaud-ritti/openidea-plugins/releases/download/spring-security-v0.3.2/aritti.spring-security-0.3.2.oiplugin"
+sha256 = "0446fd4c5f6fe725807fa3003c022983a256967c12c56d5d344bfef3519efa77"

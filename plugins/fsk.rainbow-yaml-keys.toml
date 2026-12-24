@@ -1,0 +1,6 @@
+repository = "https://github.com/fsk/openidea-rainbow-yaml-keys"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/fsk/openidea-rainbow-yaml-keys/releases/download/v0.1.0/fsk.rainbow-yaml-keys-0.1.0.oiplugin"
+sha256 = "b0f1834dfd9155c811f3de483e82c1f7019a27132c2e83fa1649bd0435292d61"

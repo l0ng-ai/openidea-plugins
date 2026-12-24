@@ -1,0 +1,11 @@
+repository = "https://github.com/chenzhixiang116-collab/AA-GUI"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/chenzhixiang116-collab/AA-GUI/releases/download/v0.1.0/chenzhixiang116-collab.aa-gui-0.1.0.oiplugin"
+sha256 = "cec1631638ff7641ce2b78e0b772be100b5ff87154e0edb3deae2b53242f54c8"
+
+[[versions]]
+version = "0.2.0"
+package = "https://github.com/chenzhixiang116-collab/AA-GUI/releases/download/v0.2.0/chenzhixiang116-collab.aa-gui-0.2.0.oiplugin"
+sha256 = "aa4a9dce26381625f028c005095c7507ff6a1bfad032d22a13d38c437d48509e"

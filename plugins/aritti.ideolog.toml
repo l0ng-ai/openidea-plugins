@@ -9,3 +9,18 @@ sha256 = "739c4fb4637f6a5c03add7a9e7c7dff23dad656e17afdece4d0a4530b9280164"
 version = "0.2.0"
 package = "https://github.com/arnaud-ritti/openidea-plugins/releases/download/ideolog-v0.2.0/aritti.ideolog-0.2.0.oiplugin"
 sha256 = "c74d74a5049768cb089d003c79b4de4fa81f724be899fc28f359e5a98a9d103b"
+
+[[versions]]
+version = "0.3.0"
+package = "https://github.com/arnaud-ritti/openidea-plugins/releases/download/ideolog-v0.3.0/aritti.ideolog-0.3.0.oiplugin"
+sha256 = "d668f6a28bf1067999cdd324e9189fcfd3d278a5b87fd6e61df2fa5a40c1a409"
+
+[[versions]]
+version = "0.4.0"
+package = "https://github.com/arnaud-ritti/openidea-plugins/releases/download/ideolog-v0.4.0/aritti.ideolog-0.4.0.oiplugin"
+sha256 = "e0645d9dd21089fcefd80adb83aed3891373988e5054070037d05ccbc0933287"
+
+[[versions]]
+version = "0.5.0"
+package = "https://github.com/arnaud-ritti/openidea-plugins/releases/download/ideolog-v0.5.0/aritti.ideolog-0.5.0.oiplugin"
+sha256 = "42b3df2067cb7223f4f80304976cde2b858771a70d39edfe28568393608e554c"

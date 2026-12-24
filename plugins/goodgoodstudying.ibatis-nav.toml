@@ -1,0 +1,12 @@
+repository = "https://github.com/goodgoodstudying/openidea-ibatis-nav"
+suggest = ["pom.xml"]
+
+[[versions]]
+version = "0.2.4"
+package = "https://github.com/goodgoodstudying/openidea-ibatis-nav/releases/download/v0.2.4/goodgoodstudying.ibatis-nav-0.2.4.oiplugin"
+sha256 = "1b068abb7bf0f6e4cda217a85fdde8f9139f34fb394906a8c3e8befcc0a1bf40"
+
+[[versions]]
+version = "0.3.1"
+package = "https://github.com/goodgoodstudying/openidea-ibatis-nav/releases/download/v0.3.1/goodgoodstudying.ibatis-nav-0.3.1.oiplugin"
+sha256 = "385dcd6418416d593e549a3cec575d7fc90684cdee265a196e42e10dcd0b864b"

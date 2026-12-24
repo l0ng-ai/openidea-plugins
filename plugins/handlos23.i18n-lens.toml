@@ -1,0 +1,12 @@
+repository = "https://github.com/handlos23/openidea-i18n-lens"
+suggest = ["package.json"]
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/handlos23/openidea-i18n-lens/releases/download/v0.1.0/handlos23.i18n-lens-0.1.0.oiplugin"
+sha256 = "a7c9e46c68572552a073c16daf12549e6fdd5315dcab7824f95e55e6eb0bb096"
+
+[[versions]]
+version = "0.2.1"
+package = "https://github.com/handlos23/openidea-i18n-lens/releases/download/v0.2.1/handlos23.i18n-lens-0.2.1.oiplugin"
+sha256 = "58b3197ef37f1be8afd34e41a0f5d8c86bd1678d75147a8d11079c9207423c18"

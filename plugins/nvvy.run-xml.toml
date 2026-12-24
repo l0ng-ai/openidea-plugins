@@ -1,0 +1,7 @@
+repository = "https://github.com/NvvyDev/openidea-run-xml"
+suggest = [".idea/workspace.xml", "gradlew"]
+
+[[versions]]
+version = "0.2.0"
+package = "https://github.com/NvvyDev/openidea-run-xml/releases/download/v0.2.0/nvvy.run-xml-0.2.0.oiplugin"
+sha256 = "fa4128100d83809dd5de85f49fb4ebbda7f9f315a0143d638bba48f3acf8929f"

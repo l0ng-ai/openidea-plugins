@@ -1,0 +1,52 @@
+repository = "https://github.com/siriusfreak/gleisdreieck"
+suggest = ["MODULE.bazel", "WORKSPACE", "WORKSPACE.bazel", "WORKSPACE.bzlmod", ".bazelversion", ".bazelproject"]
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/siriusfreak/gleisdreieck/releases/download/v0.1.0/gleisdreieck.bazel-0.1.0.oiplugin"
+sha256 = "2550666dc49d010973e6273b355b3c353d82846df295d0bcc0690b6c60922bd6"
+
+[[versions]]
+version = "0.1.1"
+package = "https://github.com/siriusfreak/gleisdreieck/releases/download/v0.1.1/gleisdreieck.bazel-0.1.1.oiplugin"
+sha256 = "5dc2968d2eedc37ac79b0407a48c6169d69fdae53219edf47b289e513b19f63e"
+
+[[versions]]
+version = "0.1.2"
+package = "https://github.com/siriusfreak/gleisdreieck/releases/download/v0.1.2/gleisdreieck.bazel-0.1.2.oiplugin"
+sha256 = "17bbf8e7a8393cd2f3813801ab573e0c418d743c8126647b210c70ba8a0eb084"
+
+[[versions]]
+version = "0.1.3"
+package = "https://github.com/siriusfreak/gleisdreieck/releases/download/v0.1.3/gleisdreieck.bazel-0.1.3.oiplugin"
+sha256 = "e164aa51eee41bf11fa4a2499d4714231f5ca1436ca25e7a8fab0f551e4324bc"
+
+[[versions]]
+version = "0.1.4"
+package = "https://github.com/siriusfreak/gleisdreieck/releases/download/v0.1.4/gleisdreieck.bazel-0.1.4.oiplugin"
+sha256 = "a77d4e5af3af5430639373a17646b19f4be983000a943bb030e491250fbfcd53"
+
+[[versions]]
+version = "0.1.5"
+package = "https://github.com/siriusfreak/gleisdreieck/releases/download/v0.1.5/gleisdreieck.bazel-0.1.5.oiplugin"
+sha256 = "a8e16ea055d1292fbb9c1fbd9e76593b68f5ae77d8923acb604002ecf076e91c"
+
+[[versions]]
+version = "0.1.6"
+package = "https://github.com/siriusfreak/gleisdreieck/releases/download/v0.1.6/gleisdreieck.bazel-0.1.6.oiplugin"
+sha256 = "9da911ba0eb22454b037af28a35d8c4957479aa961c9aa2e5549c3c3c7994ffe"
+
+[[versions]]
+version = "0.2.0"
+package = "https://github.com/siriusfreak/gleisdreieck/releases/download/v0.2.0/gleisdreieck.bazel-0.2.0.oiplugin"
+sha256 = "2772d3c592592cc8c0fdddfd5c856c148445a23dfea602d144cc9f53861e365a"
+
+[[versions]]
+version = "0.2.1"
+package = "https://github.com/siriusfreak/gleisdreieck/releases/download/v0.2.1/gleisdreieck.bazel-0.2.1.oiplugin"
+sha256 = "48a3f32eacf9239ca12cf8650b83de9c40b8685404ae66362e189b7fc36b1a58"
+
+[[versions]]
+version = "0.2.2"
+package = "https://github.com/siriusfreak/gleisdreieck/releases/download/v0.2.2/gleisdreieck.bazel-0.2.2.oiplugin"
+sha256 = "be202b5b4bcfd75a20d6eded2c5542df67a53c5087898aed0fdd948b9a0b2fe8"

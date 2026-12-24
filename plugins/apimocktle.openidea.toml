@@ -1,0 +1,86 @@
+repository = "https://github.com/xiaohuiduan/apimocktle-openidea"
+
+[[versions]]
+version = "1.1.0"
+package = "https://github.com/xiaohuiduan/apimocktle-openidea/releases/download/v1.1.0/apimocktle.openidea-1.1.0.oiplugin"
+sha256 = "4fbed9e4ad4f7b5dcdff23e46317f10fbbf64f9cc7869944b9c6425c2832057c"
+
+[[versions]]
+version = "1.0.0"
+package = "https://github.com/xiaohuiduan/apimocktle-openidea/releases/download/v1.0.0/apimocktle.openidea-1.0.0.oiplugin"
+sha256 = "d61518ff6b757bc086f1e89ba44ac7049d165f5aba7430afe485d8a1d28e0ada"
+
+[[versions]]
+version = "0.3.16"
+package = "https://github.com/xiaohuiduan/apimocktle-openidea/releases/download/v0.3.16/apimocktle.openidea-0.3.16.oiplugin"
+sha256 = "aba9b85c8f42dffc7d85e2c13fcbafff672c44d0581cd941ec3705e8dbd6f633"
+
+[[versions]]
+version = "0.3.8"
+package = "https://github.com/xiaohuiduan/apimocktle-openidea/releases/download/v0.3.8/apimocktle.openidea-0.3.8.oiplugin"
+sha256 = "0ba715adbff664eb6b0112ce9eae5f97d1ea950c2ca3382b199f46c295a3c6df"
+
+[[versions]]
+version = "0.3.7"
+package = "https://github.com/xiaohuiduan/apimocktle-openidea/releases/download/v0.3.7/apimocktle.openidea-0.3.7.oiplugin"
+sha256 = "f785c281552dc23fa790346358141aa93b52cd36e89a2f4b33feef049caeb8b1"
+
+[[versions]]
+version = "0.3.6"
+package = "https://github.com/xiaohuiduan/apimocktle-openidea/releases/download/v0.3.6/apimocktle.openidea-0.3.6.oiplugin"
+sha256 = "6e4bde36773b51d2968c87642f9396de2776d4721b28fe75b249e75063c8ce5f"
+
+[[versions]]
+version = "0.3.5"
+package = "https://github.com/xiaohuiduan/apimocktle-openidea/releases/download/v0.3.5/apimocktle.openidea-0.3.5.oiplugin"
+sha256 = "f7efd447cf5646faf5c8b9914d147096aa4247aaaa1b8b2aeede55954f50947c"
+
+[[versions]]
+version = "0.3.4"
+package = "https://github.com/xiaohuiduan/apimocktle-openidea/releases/download/v0.3.4/apimocktle.openidea-0.3.4.oiplugin"
+sha256 = "4480b5048c498dc14e480c4ea477b25f9164f0fa2e26787be705e9e4d4696d91"
+
+[[versions]]
+version = "0.3.3"
+package = "https://github.com/xiaohuiduan/apimocktle-openidea/releases/download/v0.3.3/apimocktle.openidea-0.3.3.oiplugin"
+sha256 = "6590951f0f695042df46bddf32507becaa30c7df78ae763f8e6dd5095aad3604"
+
+[[versions]]
+version = "0.3.2"
+package = "https://github.com/xiaohuiduan/apimocktle-openidea/releases/download/v0.3.2/apimocktle.openidea-0.3.2.oiplugin"
+sha256 = "c996686d94be276f6702c4ca0e9cabf887304283535591866a4659a7a07278d3"
+
+[[versions]]
+version = "0.3.1"
+package = "https://github.com/xiaohuiduan/apimocktle-openidea/releases/download/v0.3.1/apimocktle.openidea-0.3.1.oiplugin"
+sha256 = "f54bbfb04433a857a37de8666913f3c9bdf0c6a464d8cd15d26fe7cf8e53c932"
+
+[[versions]]
+version = "0.3.0"
+package = "https://github.com/xiaohuiduan/apimocktle-openidea/releases/download/v0.3.0/apimocktle.openidea-0.3.0.oiplugin"
+sha256 = "e34d4cff8cf171e6ef7404867361371f3e6030f149328bcdb62b3fdfef75ffda"
+
+[[versions]]
+version = "0.2.7"
+package = "https://github.com/xiaohuiduan/apimocktle-openidea/releases/download/v0.2.7/apimocktle.openidea-0.2.7.oiplugin"
+sha256 = "054fbc108ac71282b51612645db8eae79b2a28273c683b9b78fe97b85d5ed158"
+
+[[versions]]
+version = "0.2.3"
+package = "https://github.com/xiaohuiduan/apimocktle-openidea/releases/download/v0.2.3/apimocktle.openidea-0.2.3.oiplugin"
+sha256 = "6ba3da7c9959ffd55b043493ab60438e25aebba3979a7ce9316f42721a2084cf"
+
+[[versions]]
+version = "0.2.2"
+package = "https://github.com/xiaohuiduan/apimocktle-openidea/releases/download/v0.2.2/apimocktle.openidea-0.2.2.oiplugin"
+sha256 = "254ffe18c988a612988f6c9468889580770db80c187e7a2e717b248450fcb130"
+
+[[versions]]
+version = "0.2.1"
+package = "https://github.com/xiaohuiduan/apimocktle-openidea/releases/download/v0.2.1/apimocktle.openidea-0.2.1.oiplugin"
+sha256 = "da413b2dcc69843e4df718aca471f8880d4a21adf7e2337c775b604ca35f0757"
+
+[[versions]]
+version = "0.2.0"
+package = "https://github.com/xiaohuiduan/apimocktle-openidea/releases/download/v0.2.0/apimocktle.openidea-0.2.0.oiplugin"
+sha256 = "43eb943efd8391d386762608a2047ce770e198893f464cc79a4f1ffe8ea7d4a1"

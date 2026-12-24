@@ -1,0 +1,16 @@
+repository = "https://github.com/itzmeadhil/openidea-merge-conflicts"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/itzmeadhil/openidea-merge-conflicts/releases/download/v0.1.0/itzmeadhil.merge-conflicts-0.1.0.oiplugin"
+sha256 = "f84efbdee2dd8c60a337621e24fc0ac7edc14a1b6116d6548d9198a999631318"
+
+[[versions]]
+version = "0.2.0"
+package = "https://github.com/itzmeadhil/openidea-merge-conflicts/releases/download/v0.2.0/itzmeadhil.merge-conflicts-0.2.0.oiplugin"
+sha256 = "dd118f359edc148f3936c4dce9e05ef0a12417962bb6fca601577f9c7ca8a9be"
+
+[[versions]]
+version = "0.2.1"
+package = "https://github.com/itzmeadhil/openidea-merge-conflicts/releases/download/v0.2.1/itzmeadhil.merge-conflicts-0.2.1.oiplugin"
+sha256 = "36683b260eae094ce1674150eb4b0350c181a0a9e0c201363b1f0a7fa21ec08f"

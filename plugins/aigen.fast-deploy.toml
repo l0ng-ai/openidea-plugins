@@ -1,0 +1,6 @@
+repository = "https://github.com/yuno1689/wb-fast-deploy"
+
+[[versions]]
+version = "0.3.0"
+package = "https://github.com/yuno1689/wb-fast-deploy/releases/download/v0.3.0/aigen.fast-deploy-0.3.0.oiplugin"
+sha256 = "6520f326fd9ea74d0a99f7a7eb3add5384164a02a214fc3db48de55aeff5baf2"

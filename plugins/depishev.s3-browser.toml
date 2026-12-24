@@ -1,0 +1,6 @@
+repository = "https://github.com/DuraCHYo/openidea-s3-browser"
+
+[[versions]]
+version = "0.1.1"
+package = "https://github.com/DuraCHYo/openidea-s3-browser/releases/download/v0.1.1/depishev.s3-browser-0.1.1.oiplugin"
+sha256 = "c2b75c1d33126228204ebfb3ece6ccf0b882410ca26b69d5324047fc83b23b67"

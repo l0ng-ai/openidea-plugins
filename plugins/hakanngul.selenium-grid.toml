@@ -1,0 +1,6 @@
+repository = "https://github.com/hakanngul/openidea-selenium-grid"
+
+[[versions]]
+version = "0.2.0"
+package = "https://github.com/hakanngul/openidea-selenium-grid/releases/download/v0.2.0/hakanngul.selenium-grid-0.2.0.oiplugin"
+sha256 = "2612c66ee4fed4e5b62a7d739b2632c19f060f3694fdee938743f5c7f73b0a1d"

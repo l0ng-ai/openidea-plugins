@@ -1,0 +1,12 @@
+repository = "https://github.com/treedeepc/oidea-learning-workshop"
+suggest = ["course.oicourse", "lessons", "teaching", "exercises", "tutorials", "examples", "docs", "README.md"]
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/treedeepc/oidea-learning-workshop/releases/download/v0.1.0/treedeep.study-0.1.0.oiplugin"
+sha256 = "8e1bc01131492977519594b3501863315fbb4e89d1fdcd712912be9f8c3d93a3"
+
+[[versions]]
+version = "0.1.8"
+package = "https://github.com/treedeepc/oidea-learning-workshop/releases/download/v0.1.8/treedeep.study-0.1.8.oiplugin"
+sha256 = "80c970a8ce5e41872b91cb6c7c4c4ea049f07db34faa964a6ea834faf1e3a2fe"

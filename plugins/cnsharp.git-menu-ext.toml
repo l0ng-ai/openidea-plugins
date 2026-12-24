@@ -1,0 +1,6 @@
+repository = "https://github.com/cnsharp/git-menu-ext-openidea"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/cnsharp/git-menu-ext-openidea/releases/download/v0.1.0/cnsharp.git-menu-ext-0.1.0.oiplugin"
+sha256 = "ecd25bc31c455bf8537d3c267723375ef3838b627928ce67d89100e857aa4651"

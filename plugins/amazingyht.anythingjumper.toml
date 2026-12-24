@@ -1,0 +1,6 @@
+repository = "https://github.com/AmazingYHT/AnythingJumper"
+
+[[versions]]
+version = "0.1.1"
+package = "https://github.com/AmazingYHT/AnythingJumper/releases/download/v0.1.1/amazingyht.anythingjumper-0.1.1.oiplugin"
+sha256 = "27e7f281bb8336a58253b79ac11572eacab0fc145c324df4900ccb7947debbfb"

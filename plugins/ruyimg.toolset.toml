@@ -1,0 +1,31 @@
+repository = "https://github.com/RuyimgByCN/openidea-toolset"
+
+[[versions]]
+version = "0.4.3"
+package = "https://github.com/RuyimgByCN/openidea-toolset/releases/download/v0.4.3/ruyimg.toolset-0.4.3.oiplugin"
+sha256 = "d51e9210cf766ce90c8edcf837f74343e948c2dda759f6ba3fc0eb3971a3c705"
+
+[[versions]]
+version = "0.6.3"
+package = "https://github.com/RuyimgByCN/openidea-toolset/releases/download/v0.6.3/ruyimg.toolset-0.6.3.oiplugin"
+sha256 = "62df9fdffd0ba9f6a710cedee0d44aa41fab91c3d9f7ce66077a7a69f23502fa"
+
+[[versions]]
+version = "0.7.1"
+package = "https://github.com/RuyimgByCN/openidea-toolset/releases/download/v0.7.1/ruyimg.toolset-0.7.1.oiplugin"
+sha256 = "4d8b75898b2f099d932b3fc64e30a53a868fe639075d7268d195140c3f369ad3"
+
+[[versions]]
+version = "0.7.2"
+package = "https://github.com/RuyimgByCN/openidea-toolset/releases/download/v0.7.2/ruyimg.toolset-0.7.2.oiplugin"
+sha256 = "8c0d45ac23033e3b7fb8799db26a19ba0b19e0fdcaf0e3a05453173165db7ff6"
+
+[[versions]]
+version = "0.7.3"
+package = "https://github.com/RuyimgByCN/openidea-toolset/releases/download/v0.7.3/ruyimg.toolset-0.7.3.oiplugin"
+sha256 = "f20d31477ac4aba715f8d89e92419bb7b938971970f86e1522e0a126a0f7e4a8"
+
+[[versions]]
+version = "0.8.0"
+package = "https://github.com/RuyimgByCN/openidea-toolset/releases/download/v0.8.0/ruyimg.toolset-0.8.0.oiplugin"
+sha256 = "11b22f21e2a83c01bb3d6090e3a9eb76320f4e2d13cedfd6c6c5ae9434549ad1"
