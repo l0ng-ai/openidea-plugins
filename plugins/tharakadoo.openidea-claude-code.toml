@@ -4,3 +4,8 @@ repository = "https://github.com/tharakadoo/openidea-claude-code"
 version = "0.1.0"
 package = "https://github.com/tharakadoo/openidea-claude-code/releases/download/v0.1.0/tharakadoo.openidea-claude-code-0.1.0.oiplugin"
 sha256 = "cc1fc173a29439b845e706876bb36ccb6244647986683b0911ced7af01850f61"
+
+[[versions]]
+version = "0.1.1"
+package = "https://github.com/tharakadoo/openidea-claude-code/releases/download/v0.1.1/tharakadoo.openidea-claude-code-0.1.1.oiplugin"
+sha256 = "dec4d59ad77475634c4ace6ce22646c95743c5bb9eef2f631c8afbf4ecf2d2a4"
