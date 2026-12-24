@@ -1,0 +1,6 @@
+repository = "https://github.com/shengyx-syx/openidea-to-json-plugin"
+
+[[versions]]
+version = "1.0.0"
+package = "https://github.com/shengyx-syx/openidea-to-json-plugin/releases/download/v1.0.0/str.to-json-1.0.0.oiplugin"
+sha256 = "2f80608acb4900c38f38204a0a945c60e4e014cf5a2601e8d0c0075edba32de4"
