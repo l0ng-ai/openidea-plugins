@@ -20,3 +20,8 @@ sha256 = "1c1c25fc1e5ee4ee4791ddae63cd999d4f37a9e41049ca7196522ee50796bd95"
 version = "1.5.7"
 package = "https://github.com/moyisuosheng/easy-deploy-openidea/releases/download/v1.5.7/moyisuosheng.easy-deploy-1.5.7.oiplugin"
 sha256 = "90458781ca27e0d97102668f4b92d0794e0407c9111cdf435cb0afed0fc59b41"
+
+[[versions]]
+version = "1.5.8"
+package = "https://github.com/moyisuosheng/easy-deploy-openidea/releases/download/v1.5.8/moyisuosheng.easy-deploy-1.5.8.oiplugin"
+sha256 = "5bb838a286831b6fac88e8a680ff9125931ffe9160ea808b8ba6da3ce6f614ea"
