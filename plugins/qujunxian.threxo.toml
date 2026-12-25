@@ -11,7 +11,11 @@ sha256 = "78aa98109a6131119eed376097f42b9f61d21654e3670179ce38af05c0ca1448"
 # 0.1.1 fixes the Extract Here context menu: it is now hidden for folders
 # (including dot-directories) and for non-archive files, and only appears for
 # supported archive extensions.
+# The 0.1.1 release asset was replaced after review: compression now passes
+# selected paths to bsdtar as literal ./ operands, so reserved leading
+# characters such as @archive or -C cannot change what gets archived, and
+# literal filename characters are preserved on Unix.
 [[versions]]
 version = "0.1.1"
 package = "https://github.com/qujunxian/Threxo-OpenIdea-Plugin/releases/download/v0.1.1/qujunxian.threxo-0.1.1.oiplugin"
-sha256 = "b3c1a743734ae6bba083b7dfd28bfa9001728816cbd0ea5db1b3454233486ce5"
+sha256 = "2e670fa2a657fac00e7b89a973ad142283d1fe5cdc9cdb77b8591d55c6252434"
