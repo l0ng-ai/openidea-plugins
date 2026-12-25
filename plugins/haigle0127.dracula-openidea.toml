@@ -1,0 +1,6 @@
+repository = "https://github.com/haigle0127/dracula-openidea"
+
+[[versions]]
+version = "1.0.0"
+package = "https://github.com/haigle0127/dracula-openidea/releases/download/v1.0.0/haigle0127.dracula-openidea-1.0.0.oiplugin"
+sha256 = "e843fddaea4981543ce3ec4eba6d3a3e63d7e855156c2592d78d003c1fb5c77c"

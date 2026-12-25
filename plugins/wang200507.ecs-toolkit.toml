@@ -4,3 +4,8 @@ repository = "https://github.com/wang200507/openidea-ecs-toolkit"
 version = "0.1.0"
 package = "https://github.com/wang200507/openidea-ecs-toolkit/releases/download/v0.1.0/wang200507.ecs-toolkit-0.1.0.oiplugin"
 sha256 = "60b55eac30319e3c1d2683df6b0d953324dce84855bdd5e426d6e2bbba8e25c6"
+
+[[versions]]
+version = "0.1.1"
+package = "https://github.com/wang200507/openidea-ecs-toolkit/releases/download/v0.1.1/wang200507.ecs-toolkit-0.1.1.oiplugin"
+sha256 = "3ba7c998778b5e42bf0fe061a5c4047084c801a39cfcfbfda13c9f4d95311806"

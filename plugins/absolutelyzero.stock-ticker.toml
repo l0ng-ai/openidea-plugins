@@ -14,3 +14,8 @@ sha256 = "adda33cc92acc73119e1b9bee30be198782fffaf3828849203cc2af4c35c39be"
 version = "0.4.5"
 package = "https://github.com/absolutelyZero/openidea-plugin-stock-ticker/releases/download/v0.4.5/absolutelyzero.stock-ticker-0.4.5.oiplugin"
 sha256 = "af268133e3040ca19e4ebb734b4f234f6e2565db918c41ac81f887b18c6557fc"
+
+[[versions]]
+version = "0.6.0"
+package = "https://github.com/absolutelyZero/openidea-plugin-stock-ticker/releases/download/v0.6.0/absolutelyzero.stock-ticker-0.6.0.oiplugin"
+sha256 = "62bba7a72db904112ddcfb3437160b2d9ee5865ff59136728aaca727b3fe522c"

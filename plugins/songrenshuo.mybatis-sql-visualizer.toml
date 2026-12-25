@@ -16,3 +16,41 @@ sha256 = "f529895f3390ab4fe1b7d364fbdec7aada11a1cb0728505ade18076ade2bd000"
 version = "2026.12.8"
 package = "https://github.com/SongRenShuo/openidea-mybatis-sql-visualizer/releases/download/2026.12.8/songrenshuo.mybatis-sql-visualizer-2026.12.8.oiplugin"
 sha256 = "2ac977adcb7cbb4bbeb76997b0f04e0e7da7e5abad130ff906576898f88fe428"
+
+# 2026.12.12：修 PR review 两项 P2——两参数 exists/notExists 保留布尔前缀（默认关闭条件不再被当成无条件 EXISTS）；README 改正 sqlv_explain 数据库执行能力口径（三模式 + database.query 高风险说明）。
+# 资产 sha256 17c3c4a58471c12d87511eabb7b85238f5e2dc387eca183b5e544bdf6ba585db（CI 自报 == GitHub/Gitee 资产 == 两端下载实算）。
+[[versions]]
+version = "2026.12.12"
+package = "https://github.com/SongRenShuo/openidea-mybatis-sql-visualizer/releases/download/2026.12.12/songrenshuo.mybatis-sql-visualizer-2026.12.12.oiplugin"
+sha256 = "17c3c4a58471c12d87511eabb7b85238f5e2dc387eca183b5e544bdf6ba585db"
+
+# 2026.12.17：SQL 日志面板行角标改为来自 agent 捕获事件的 JDBC URL，对齐 IntelliJ 原版
+# （jdbc:postgresql: → [PostgreSQL]、jdbc:vastbase: → [Vastbase] 等；无 URL 的行不显示角标、不回落配置方言）；
+# log.dataSourceBadgeDetail 从「未实现」移出并接线（默认 false 只显示方言，打开后显示「方言 · 库名@host:port」，凭据剔除）；
+# 列表按库排序、CSV 导出 db 列填角标；修复双击日志行打开的预览窗口方言跟随该行 URL 推断方言。
+# 不抬能力基线（engines.openidea 仍是 ^1.21）。资产 sha256 578917c0d62aac89779e6c4087723403aa1f589c92163f62b52ece80ddb06e6a（CI 自报 == GitHub 资产 == Gitee 资产，两端下载实算）。
+[[versions]]
+version = "2026.12.17"
+package = "https://github.com/SongRenShuo/openidea-mybatis-sql-visualizer/releases/download/2026.12.17/songrenshuo.mybatis-sql-visualizer-2026.12.17.oiplugin"
+sha256 = "578917c0d62aac89779e6c4087723403aa1f589c92163f62b52ece80ddb06e6a"
+
+# 2026.12.23（2026-12-23）：能力基线抬到插件 API 1.25（engines.openidea ^1.25，需要 OpenIDEA 0.1.62 或更高；能力清单未变，升级不需要重新授权）；
+# 编辑器右键 SQL Visualizer 菜单按文件类型收口（插件 API 1.25 起宿主才对 editor.context 菜单求 resourceExtname）；
+# 增强捕获（agent 通道）行可跳转可屏蔽（来源从候选栈与方法键派生）、栈摘要按 <- 切帧、jump_java 候选兜底、零命中判据取 max(matched, weavable)；
+# 另有 Spring Boot 彩色控制台 ANSI 转义剥离 / 索引路径归一 / Logback 缩写匹配、历史右键菜单选中修复、Oracle ROWNUM 分页变体等。
+# 本版覆盖 2026.12.17 之后全部改动（2026.12.22 未单独发行）。
+# 资产 sha256 c7e1adc304de850ffa73a5b5c664bf384f28920eed5cacf88d2e1f1abc0fc8a1（CI 自报 == GitHub 资产 == Gitee 资产，两端下载实算）。
+[[versions]]
+version = "2026.12.23"
+package = "https://github.com/SongRenShuo/openidea-mybatis-sql-visualizer/releases/download/2026.12.23/songrenshuo.mybatis-sql-visualizer-2026.12.23.oiplugin"
+sha256 = "c7e1adc304de850ffa73a5b5c664bf384f28920eed5cacf88d2e1f1abc0fc8a1"
+# 2026.12.24（2026-12-24）：增强捕获（agent 通道）队列溢出后的聚合事件保留来源 / 调用栈 / 线程 / 数据库角标 / 参数
+# （此前溢出聚合行无来源可跳、无调用栈、无角标、参数停在 ?）；日志列表不再画 [调用栈 N] 芯片与悬停弹层
+# （对齐 IntelliJ 原版：调用栈在 SQL 预览页查看），鼠标悬停 SQL 行不再弹原生白底提示；SQL 预览页调用栈
+# 内联摘要 + 悬停弹层 + 点帧跳源码；增强捕获行「跳转到 Java」改按 agent 上报的 sf/sl 源码位置跳转
+# （不依赖方法索引，IDE 重启后索引未收录也能跳）；其余为 2026.12.17 之后累积的改动。
+# 资产 sha256 5c57091e747f72055a17a3b1dd7f220bcb63e71badc78d8635b079bea9895941（CI 自报 == GitHub 资产 == Gitee 资产，两端下载实算）。
+[[versions]]
+version = "2026.12.24"
+package = "https://github.com/SongRenShuo/openidea-mybatis-sql-visualizer/releases/download/2026.12.24/songrenshuo.mybatis-sql-visualizer-2026.12.24.oiplugin"
+sha256 = "5c57091e747f72055a17a3b1dd7f220bcb63e71badc78d8635b079bea9895941"

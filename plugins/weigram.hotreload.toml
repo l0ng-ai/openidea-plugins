@@ -2,6 +2,16 @@ repository = "https://github.com/weigram/plugin-hotreload"
 suggest = ["pom.xml", "build.gradle", "build.gradle.kts"]
 
 [[versions]]
+version = "1.11.0"
+package = "https://github.com/weigram/plugin-hotreload/releases/download/v1.11.0/weigram.hotreload-1.11.0.oiplugin"
+sha256 = "7df994e7f7e24352e1450469e66cb8ed0e922fc13bb826ab5b8e68e238b798af"
+
+[[versions]]
+version = "1.7.0"
+package = "https://github.com/weigram/plugin-hotreload/releases/download/v1.7.0/weigram.hotreload-1.7.0.oiplugin"
+sha256 = "f72811e9736cb9085035f221ea2caff7ca8f23958beade312c10f89c4f87fe85"
+
+[[versions]]
 version = "1.4.1"
 package = "https://github.com/weigram/plugin-hotreload/releases/download/v1.4.1/weigram.hotreload-1.4.1.oiplugin"
 sha256 = "b1328c35e5cbc9de7d1b3a317ad65f7f1f96319c262f0951195be0a73232dcda"

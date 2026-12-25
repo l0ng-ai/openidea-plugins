@@ -67,6 +67,10 @@ there and link the plugin in your repository that uses it.
    sha256 = "<sha-256 of the package file>"
    ```
 
+Optionally, declare up to five `[[screenshots]]` in the plugin's `plugin.toml`
+(plugin API 1.26): OpenIDEA shows them on the plugin's page. They are taken from
+your package; there is nothing to add here.
+
 Optionally, list the project files that make your plugin worth suggesting:
 OpenIDEA offers it under "Suggested for This Project" when the open project
 has one of them (up to 8 project-relative paths, no globs).

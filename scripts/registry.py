@@ -5,6 +5,7 @@
     registry.py fetch OUT [--mirror URL]            # packages + index skeleton
     registry.py annotate INDEX [--assets JSON] [--history JSON]  # listing details into the index
     registry.py record HISTORY --assets JSON        # keep download counts of packages
+    registry.py catalog OUT                         # plugin ids and publisher owners
 
 `fetch` downloads every listed package version into OUT (from the mirror, the
 registry's own release, when it has the same bytes; else from the author's
@@ -22,6 +23,9 @@ the asset is replaced or dropped for a newer version. So before the index
 release changes, `record` copies every package's count into HISTORY (the
 release's downloads-history.json, by asset id), and a plugin's downloads are
 those of its packages in the release plus those of its packages gone from it.
+
+`catalog` writes the listed plugin ids and each publisher's owners (GitHub
+accounts) to OUT, for services that need to know who publishes a plugin.
 """
 
 from __future__ import annotations
@@ -500,6 +504,19 @@ def cmd_record(args) -> int:
     return 0
 
 
+def catalog(reg: Registry) -> dict:
+    return {
+        "format": 1,
+        "publishers": {p.id: p.owners for p in reg.publishers.values()},
+        "plugins": list(reg.plugins),
+    }
+
+
+def cmd_catalog(args) -> int:
+    Path(args.out).write_text(json.dumps(catalog(load(registry_files())), indent=2, sort_keys=True) + "\n")
+    return 0
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = parser.add_subparsers(dest="command", required=True)
@@ -520,6 +537,9 @@ def main() -> int:
     h.add_argument("history")
     h.add_argument("--assets", required=True, help="`gh release view index --json assets` output")
     h.set_defaults(run=cmd_record)
+    c = sub.add_parser("catalog", help="write the plugin ids and publisher owners")
+    c.add_argument("out")
+    c.set_defaults(run=cmd_catalog)
     args = parser.parse_args()
     try:
         return args.run(args)

@@ -1,0 +1,6 @@
+repository = "https://github.com/iyim/ApiFire"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/iyim/ApiFire/releases/download/v0.1.0/iyim.apifire-0.1.0.oiplugin"
+sha256 = "b7e29969c9e3cc23793c249c743d9c1f8560b00014dadb90c9c7aa94eb2bc9ea"

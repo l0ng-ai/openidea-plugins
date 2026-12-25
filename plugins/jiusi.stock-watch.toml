@@ -14,3 +14,8 @@ sha256 = "f68e10fffc94739dffd6b7b1a115cdb7117f01a6501e65938b1f7d558837b45f"
 version = "0.9.7"
 package = "https://github.com/jiusi666/openidea-stock-watch/releases/download/v0.9.7/jiusi.stock-watch-0.9.7.oiplugin"
 sha256 = "06c776650c25004d697d2a333ce1da70c7a2cbecf9b520691b118c54aea9001f"
+
+[[versions]]
+version = "0.11.0"
+package = "https://github.com/haoyu688/openidea-stock-watch/releases/download/v0.11.0/jiusi.stock-watch-0.11.0.oiplugin"
+sha256 = "ed49d77651a239dfcdafb55c17921c44ab39321f51f8985b23f5207e3f9e5431"

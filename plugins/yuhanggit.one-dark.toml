@@ -1,0 +1,6 @@
+repository = "https://github.com/YuHangGit/one-dark-openidea"
+
+[[versions]]
+version = "1.0.0"
+package = "https://github.com/YuHangGit/one-dark-openidea/releases/download/v1.0.0/yuhanggit.one-dark-1.0.0.oiplugin"
+sha256 = "cbb6b9eeb1ff31e6eaf7a7c93a642d0ed1299b9d404b436260c1a577682cc48b"

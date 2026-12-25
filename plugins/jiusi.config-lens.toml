@@ -1,0 +1,7 @@
+repository = "https://github.com/haoyu688/openidea-config-lens"
+suggest = ["src/main/resources/application.yml", "src/main/resources/application.properties", "src/main/resources/application-dev.yml", "src/main/resources/bootstrap.yml", "config/application.yml", "docker-compose.yml", ".env", "config.toml"]
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/haoyu688/openidea-config-lens/releases/download/v0.1.0/jiusi.config-lens-0.1.0.oiplugin"
+sha256 = "3e1d0bf85cd9915f4f5328cb2787b87b5dd9c05d6b74e49c3eb94e8acaef959a"

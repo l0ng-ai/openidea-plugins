@@ -1,0 +1,6 @@
+repository = "https://github.com/aSen-chen/openidea-rainbow"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/aSen-chen/openidea-rainbow/releases/download/v0.1.0/asen-chen.rainbow-0.1.0.oiplugin"
+sha256 = "045f6c4cbc9b420bec63d14afe26b730a447d7bea965db5c6c379f45a0dd90be"

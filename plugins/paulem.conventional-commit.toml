@@ -1,0 +1,7 @@
+repository = "https://github.com/Paulem79/openidea-conventional-commit"
+suggest = ["conventionalcommit.json"]
+
+[[versions]]
+version = "1.0.1"
+package = "https://github.com/Paulem79/openidea-conventional-commit/releases/download/v1.0.1/paulem.conventional-commit-1.0.1.oiplugin"
+sha256 = "fbb8175bd1ec9735283ef30c4496b818346e3f59ff15c8bb335eaf2ede7a9159"

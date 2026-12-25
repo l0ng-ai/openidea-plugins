@@ -9,3 +9,8 @@ sha256 = "1e170755d8124bbfee507806f14768a8c0ff1d2cbd2e0a3ba1275d84b5e63787"
 version = "1.1.0"
 package = "https://github.com/MrBoombastic/OpenIDEA-AICommit/releases/download/v1.1.0/mrboombastic.ai-commit-1.1.0.oiplugin"
 sha256 = "49bafb6d33846bb977a15a7ec23cad6031be423382f95a548c9ed4ad76f4e4c9"
+
+[[versions]]
+version = "1.2.0"
+package = "https://github.com/MrBoombastic/OpenIDEA-AICommit/releases/download/v1.2.0/mrboombastic.ai-commit-1.2.0.oiplugin"
+sha256 = "8ab6b4e8a9bd9da7f20bd96e4838e1e794afed2c16b3c529a6e08e62901eafcc"

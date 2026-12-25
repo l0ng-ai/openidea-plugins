@@ -1,0 +1,42 @@
+repository = "https://github.com/blutterz/code2api"
+suggest = ["pom.xml", "build.gradle", "build.gradle.kts"]
+
+[[versions]]
+version = "0.4.0"
+package = "https://github.com/blutterz/code2api/releases/download/v0.4.0/blutterz.code2api-0.4.0.oiplugin"
+sha256 = "95a351aa770a91bd2c3444c9b1725a8dbdd1024b176a4d7c94c8d2f3b0ad9db7"
+
+[[versions]]
+version = "0.4.1"
+package = "https://github.com/blutterz/code2api/releases/download/v0.4.1/blutterz.code2api-0.4.1.oiplugin"
+sha256 = "31ae45783534aee8eced90cc390e1e29a579fd8901595de39693f6493389221c"
+
+[[versions]]
+version = "0.5.0"
+package = "https://github.com/blutterz/code2api/releases/download/v0.5.0/blutterz.code2api-0.5.0.oiplugin"
+sha256 = "0de72d606f16fb388e26ab682892915c063afcf03404e309f0ae6d59cd6c1a8d"
+
+[[versions]]
+version = "0.5.1"
+package = "https://github.com/blutterz/code2api/releases/download/v0.5.1/blutterz.code2api-0.5.1.oiplugin"
+sha256 = "2ffbd5b5ece4e08636156c956985356c707e0729a469c95ac4c2f441f3e25dfb"
+
+[[versions]]
+version = "0.5.2"
+package = "https://github.com/blutterz/code2api/releases/download/v0.5.2/blutterz.code2api-0.5.2.oiplugin"
+sha256 = "ef9b0afe8dd33491206020cd67031d9d5af0d3e3c724294847e6e9037d07fb58"
+
+[[versions]]
+version = "0.6.0"
+package = "https://github.com/blutterz/code2api/releases/download/v0.6.0/blutterz.code2api-0.6.0.oiplugin"
+sha256 = "47718d45eec004f8afa24f4269e0f3b4c70cba6419fa1e302946d7d89ab1d4e6"
+
+[[versions]]
+version = "0.7.0"
+package = "https://github.com/blutterz/code2api/releases/download/v0.7.0/blutterz.code2api-0.7.0.oiplugin"
+sha256 = "f9579679c29308d55ca5d692a2dc439c165a890460a3c805c439fbcbc7b64b08"
+
+[[versions]]
+version = "0.7.1"
+package = "https://github.com/blutterz/code2api/releases/download/v0.7.1/blutterz.code2api-0.7.1.oiplugin"
+sha256 = "c3fb84eceb9beb2d23367ef1ad58b5df7a2a8675011c7c00b000ee564e2ddf06"

@@ -5,3 +5,8 @@ suggest = ["pom.xml", "build.gradle", "build.gradle.kts"]
 version = "0.1.2"
 package = "https://github.com/yunmx/openidea-restfulbox/releases/download/v0.1.2/yunmx.restfulbox-0.1.2.oiplugin"
 sha256 = "8ed665087613027a3941d2e9c5f69854ea251c83258b13a5781944ec3e1c447a"
+
+[[versions]]
+version = "0.1.5"
+package = "https://github.com/yunmx/openidea-restfulbox/releases/download/v0.1.5/yunmx.restfulbox-0.1.5.oiplugin"
+sha256 = "58ff81ac798b1766387f3194f290c4111c6036827ccb106f1078956133886a5a"

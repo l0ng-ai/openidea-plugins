@@ -1,0 +1,6 @@
+repository = "https://github.com/GnepNus/openidea-sogou-english"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/GnepNus/openidea-sogou-english/releases/download/v0.1.0/pnus.sogou-english-0.1.0.oiplugin"
+sha256 = "5470e470035bbeda426bfeb3aab46d4920c73f9a6109c4740fefad39658b925f"

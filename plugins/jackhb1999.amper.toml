@@ -1,0 +1,28 @@
+repository = "https://github.com/jackhb1999/amper"
+
+# 0.1.5 refreshes views immediately after tree expansion/collapse, dependency
+# selection, and tool-window reveal. It also includes the 0.1.4 activation,
+# toolbar, tree, and dependency-search improvements.
+[[versions]]
+version = "0.1.5"
+package = "https://github.com/jackhb1999/amper/releases/download/v0.1.5/jackhb1999.amper-0.1.5.oiplugin"
+sha256 = "62b233a67152bc2d9d34445806ad1c3c5e5b8b715918b3d63d5fc2d2c9d6cb7c"
+
+# 0.1.6 adds a project-bundled Kotlin CLI switch, IDE Run window launches with
+# live output and Stop support, separate library modules, Kotlin-themed icons,
+# and an immediate dependency-form refresh on platform changes.
+[[versions]]
+version = "0.1.6"
+package = "https://github.com/jackhb1999/amper/releases/download/v0.1.6/jackhb1999.amper-0.1.6.oiplugin"
+sha256 = "02291d8449bd39a2c93f04c8e9e250660f33188f940f394f556b7b3d710304d2"
+
+# 0.1.7 adds a Kotlin project wizard driven by `kotlin new` (with an older-CLI
+# fallback), an official Toolchain plugin scaffold and user-guide links; the New
+# Project action is hidden behind a setting. The dependency page becomes a modern
+# sandboxed HTML view with debounced search, a labelled platform selector, panels
+# that fill the tool window, distinct IntelliJ New UI icons, static `web/` assets
+# delivered by message, and a Google Rust style guide refactor.
+[[versions]]
+version = "0.1.7"
+package = "https://github.com/jackhb1999/amper/releases/download/v0.1.7/jackhb1999.amper-0.1.7.oiplugin"
+sha256 = "d48bcf29502b0f91837628df1048d0f6c278fd05bf6df281502ad5da44d65715"

@@ -1,0 +1,6 @@
+repository = "https://github.com/YunMeng6364/openidea-pangu"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/YunMeng6364/openidea-pangu/releases/download/v0.1.0/yunmeng6364.pangu-0.1.0.oiplugin"
+sha256 = "90c048626431171962a7ed6692580bebf10d6e162b9bac35fc1e337bdf4283ae"

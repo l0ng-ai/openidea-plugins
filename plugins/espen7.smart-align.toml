@@ -1,0 +1,6 @@
+repository = "https://github.com/espen7/openidea-smart-align"
+
+[[versions]]
+version = "0.1.1"
+package = "https://github.com/espen7/openidea-smart-align/releases/download/v0.1.1/espen7.smart-align-0.1.1.oiplugin"
+sha256 = "4bdee16bbc24d3a36b7d0be792d468cee3b98495a63e94b91ab92604c0251f0a"

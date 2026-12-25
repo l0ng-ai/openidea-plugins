@@ -1,0 +1,7 @@
+repository = "https://github.com/NoroSaroyan/openidea-go-endpoints"
+suggest = ["go.mod", "go.work"]
+
+[[versions]]
+version = "0.1.4"
+package = "https://github.com/NoroSaroyan/openidea-go-endpoints/releases/download/v0.1.4/norosaroyan.go-endpoints-0.1.4.oiplugin"
+sha256 = "3b361aaeec7a44d7553f21cd984c9f8afb77c96a2f6711035f5785bc0f26ca18"

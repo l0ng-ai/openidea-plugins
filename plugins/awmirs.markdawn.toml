@@ -5,3 +5,8 @@ suggest = ["README.md", ".mdstyle.toml"]
 version = "0.1.1"
 package = "https://github.com/awmirs/Markdawn/releases/download/v0.1.1/awmirs.markdawn-0.1.1.oiplugin"
 sha256 = "765698c68d69eed97066786b83657325ca57fa2878c4191a706afd20d718f4dc"
+
+[[versions]]
+version = "0.2.1"
+package = "https://github.com/awmirs/Markdawn/releases/download/v0.2.1/awmirs.markdawn-0.2.1.oiplugin"
+sha256 = "7cc6f19c4008bc4bfca60eafebb56b444e45842aada27247ce888bb97aeb1e17"

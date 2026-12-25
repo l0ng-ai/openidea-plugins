@@ -1,0 +1,6 @@
+repository = "https://github.com/sengitwang/openidea-git-lens"
+
+[[versions]]
+version = "0.1.9"
+package = "https://github.com/sengitwang/openidea-git-lens/releases/download/v0.1.9/sengitwang.git-lens-0.1.9.oiplugin"
+sha256 = "3392e55a21f30d33b609bc6a40840b4b16e5ff73da07b4cee805a125001529fa"

@@ -38,3 +38,28 @@ sha256 = "392d44c1f858118ab89860e293f29f664da86b2f364b37d40055aab8b3cad5e0"
 version = "0.6.3"
 package = "https://github.com/RuyimgByCN/openidea-mybatis-pro/releases/download/v0.6.3/ruyimg.mybatis-pro-0.6.3.oiplugin"
 sha256 = "eb2e62c4cc2cdcab43caf2753e2dddf4e4a4b5ae4652ce6e2034a4863377adb9"
+
+[[versions]]
+version = "0.7.0"
+package = "https://github.com/RuyimgByCN/openidea-mybatis-pro/releases/download/v0.7.0/ruyimg.mybatis-pro-0.7.0.oiplugin"
+sha256 = "77ffb13e47e4e3b1485e4a644a9b46ce1adfdd6329191c81a2a9f99049e4a7a6"
+
+[[versions]]
+version = "0.7.1"
+package = "https://github.com/RuyimgByCN/openidea-mybatis-pro/releases/download/v0.7.1/ruyimg.mybatis-pro-0.7.1.oiplugin"
+sha256 = "57c283bebf6971b63ad3bf431b196db4431f12bca0ffb3f6ee649bf09eb8e5a8"
+
+[[versions]]
+version = "0.7.2"
+package = "https://github.com/RuyimgByCN/openidea-mybatis-pro/releases/download/v0.7.2/ruyimg.mybatis-pro-0.7.2.oiplugin"
+sha256 = "092e0e9bfe06000b847267f63d49a246f2df2da24288c8333d17e696a9b8d38f"
+
+[[versions]]
+version = "0.7.3"
+package = "https://github.com/RuyimgByCN/openidea-mybatis-pro/releases/download/v0.7.3/ruyimg.mybatis-pro-0.7.3.oiplugin"
+sha256 = "3960f0f96c5d2f37e7528200ea840660d7db902d3272cbb465e9e02e59fb4e2f"
+
+[[versions]]
+version = "0.8.0"
+package = "https://github.com/RuyimgByCN/openidea-mybatis-pro/releases/download/v0.8.0/ruyimg.mybatis-pro-0.8.0.oiplugin"
+sha256 = "91d79699073da8b69a11f1d908e16f40189c8e3140199c779e4d429eec994459"

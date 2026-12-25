@@ -1,0 +1,7 @@
+repository = "https://github.com/DUO-1080/django-orm-lsp"
+suggest = ["manage.py"]
+
+[[versions]]
+version = "0.1.1"
+package = "https://github.com/DUO-1080/django-orm-lsp/releases/download/v0.1.1/zenon.django-orm-lsp-0.1.1.oiplugin"
+sha256 = "365f7a74f7984000d54b65a208ff2fa77ce91c07925a6388631272c704f77f5d"

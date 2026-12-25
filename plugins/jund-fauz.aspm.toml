@@ -1,0 +1,6 @@
+repository = "https://github.com/jund-fauz/openidea-aspm"
+
+[[versions]]
+version = "0.6.0"
+package = "https://github.com/jund-fauz/openidea-aspm/releases/download/v0.6.0/jund-fauz.aspm-0.6.0.oiplugin"
+sha256 = "fa9380badca8a80996576c31f0ac7a35c8095f54e5fe40f1e97ea5749caab149"

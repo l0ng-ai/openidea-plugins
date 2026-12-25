@@ -1,0 +1,11 @@
+repository = "https://gitee.com/bjyjy/openidea-json-formatter"
+
+[[versions]]
+version = "0.1.3"
+package = "https://gitee.com/bjyjy/openidea-json-formatter/releases/download/release-0.1.3/youjiuyun.json-formatter-0.1.3.oiplugin"
+sha256 = "e9028a8a08322927a46db6588ef7a595b44b6e9de34f8dd7828579b65ba4cda3"
+
+[[versions]]
+version = "0.1.4"
+package = "https://gitee.com/bjyjy/openidea-json-formatter/releases/download/release-0.1.4/youjiuyun.json-formatter-0.1.4.oiplugin"
+sha256 = "f1c2f96cbf028f2b4383f6c705fa48eb7949c135d26d2833a818d480a499a23d"

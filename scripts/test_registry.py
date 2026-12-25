@@ -28,6 +28,12 @@ class Load(unittest.TestCase):
         skeleton = r.index_skeleton(reg)
         self.assertEqual(skeleton["publishers"][0]["keys"], [{"key": KEY, "revoked": False}])
 
+    def test_the_catalog_names_plugins_and_owners(self):
+        reg = r.load({"publishers/alice.toml": publisher(), "plugins/alice.arthas.toml": plugin()})
+        self.assertEqual(
+            r.catalog(reg), {"format": 1, "publishers": {"alice": ["alice"]}, "plugins": ["alice.arthas"]}
+        )
+
     def test_endorsements_pass_into_the_index(self):
         new = base64.b64encode(bytes([1]) * 32).decode()
         sig = base64.b64encode(bytes(64)).decode()

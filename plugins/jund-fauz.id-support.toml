@@ -1,0 +1,11 @@
+repository = "https://github.com/jund-fauz/openidea-id-support"
+
+[[versions]]
+version = "0.1.1"
+package = "https://github.com/jund-fauz/openidea-id-support/releases/download/v0.1.1/jund-fauz.id-support-0.1.1.oiplugin"
+sha256 = "17cd54f1684c19dd7f2f2f172eac88c893ca63b423ef3a9bdd24e916158a41d0"
+
+[[versions]]
+version = "0.2.0"
+package = "https://github.com/jund-fauz/openidea-id-support/releases/download/v0.2.0/jund-fauz.id-support-0.2.0.oiplugin"
+sha256 = "04fd6f130010b2c2b66e8c01212adf5fd067677bf5b02e3ddc64c84a8aee0ee1"

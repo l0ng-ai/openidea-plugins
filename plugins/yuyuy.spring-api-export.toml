@@ -2,6 +2,11 @@ repository = "https://github.com/YUYUY9527/spring-api-export"
 suggest = ["pom.xml", "build.gradle.kts", "build.gradle"]
 
 [[versions]]
+version = "0.2.0"
+package = "https://github.com/YUYUY9527/spring-api-export/releases/download/v0.2.0/yuyuy.spring-api-export-0.2.0.oiplugin"
+sha256 = "09cb423e4945998d2a3fb14077da07204a0f3d29327586c6d0c366aa501cb501"
+
+[[versions]]
 version = "0.1.2"
 package = "https://github.com/YUYUY9527/spring-api-export/releases/download/v0.1.2/yuyuy.spring-api-export-0.1.2.oiplugin"
 sha256 = "c70029e8fdd1178b3157411ddca0bafaef79f2001a5c5221d90e9202c19c12c2"

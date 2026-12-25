@@ -1,0 +1,16 @@
+repository = "https://github.com/jund-fauz/openidea-apps-script-plugin"
+
+[[versions]]
+version = "0.5.0"
+package = "https://github.com/jund-fauz/openidea-apps-script-plugin/releases/download/v0.5.0/jund-fauz.apps-script-0.5.0.oiplugin"
+sha256 = "0d807a639e8c1ee35783b93c59f129d54043d31c6ba246dcae0821d82dfac757"
+
+[[versions]]
+version = "0.6.0"
+package = "https://github.com/jund-fauz/openidea-apps-script-plugin/releases/download/v0.6.0/jund-fauz.apps-script-0.6.0.oiplugin"
+sha256 = "fb3e7f67801881a76f7b3bfc819adaef89217e523d1e3f579c600aa77b39da02"
+
+[[versions]]
+version = "0.7.0"
+package = "https://github.com/jund-fauz/openidea-apps-script-plugin/releases/download/v0.7.0/jund-fauz.apps-script-0.7.0.oiplugin"
+sha256 = "f985770fc0c7211068be174e08b03454bbd4ed20310881c72f95501caadfeab7"

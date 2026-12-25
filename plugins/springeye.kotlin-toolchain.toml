@@ -1,0 +1,56 @@
+repository = "https://github.com/springeye/kotlin-toolchain"
+
+# 0.1.2 first marketplace release. Mirrors the editing experience of the
+# official JetBrains Kotlin Toolchain plugin on SDK 1.23: schema-driven YAML
+# completion/navigation/diagnostics for module.yaml & project.yaml, catalog
+# reference handling with Gradle alias folding, quick fixes (catalog <-> Maven
+# coordinate, template refactoring, apply-reference repair), inlay hints with
+# version-upgrade arrows, per-module run/test configurations with platform
+# icons, a Kotlin Modules tool window, and Kotlin Toolchain CLI command
+# integration. High-risk capability usage is documented in the README
+# Permissions section (process:powershell downloads the JetBrains Kotlin LSP
+# distribution on the user's behalf; no net: capability is declared).
+#
+# Built against the 1.23-era SDK rev so the component is accepted by the
+# latest stable IDE release (v0.1.60, plugin API 1.23.0).
+[[versions]]
+version = "0.1.2"
+package = "https://github.com/springeye/kotlin-toolchain/releases/download/v0.1.2/springeye.kotlin-toolchain-0.1.2.oiplugin"
+sha256 = "d535636d1f4a727b36153dd64d5ed631ff393e525c173a65c3dd9e31ff215985"
+
+# 0.1.3 targets plugin API 1.24 (IDE v0.1.61): New Project wizard
+# integration via contributes.projectGenerators (five CLI-accurate template
+# forms, KMP platform multi-select, wrapper scripts in generated projects),
+# wrapper-aware run/test configurations, wrapper detection with a one-click
+# "Add Kotlin wrapper scripts" fix, CLI version compatibility hints, official
+# New File skeletons, and full Kotlin CLI 0.15.0 alignment (schema, builtin
+# catalogue aliases, diagnostics).
+[[versions]]
+version = "0.1.3"
+package = "https://github.com/springeye/kotlin-toolchain/releases/download/v0.1.3/springeye.kotlin-toolchain-0.1.3.oiplugin"
+sha256 = "f92a28c554628d1e06b4971847d851ada710d852738823817b7f0401021c00ef"
+
+[[versions]]
+version = "0.1.4"
+package = "https://github.com/springeye/kotlin-toolchain/releases/download/v0.1.4/springeye.kotlin-toolchain-0.1.4.oiplugin"
+sha256 = "963b96335e91596531ec67e246588b5d6ad8fd6fe756cf7d4b57ea4c135a0836"
+
+[[versions]]
+version = "0.1.5"
+package = "https://github.com/springeye/kotlin-toolchain/releases/download/v0.1.5/springeye.kotlin-toolchain-0.1.5.oiplugin"
+sha256 = "bb4742787451c215629bc213c4085de5c477703356e5137ac4f90c3dfb69fbae"
+
+[[versions]]
+version = "0.1.6"
+package = "https://github.com/springeye/kotlin-toolchain/releases/download/v0.1.6/springeye.kotlin-toolchain-0.1.6.oiplugin"
+sha256 = "33ac12db12bff17e573950731857be4dce9ee616b34e7d637f5e8203e32a0aa7"
+
+[[versions]]
+version = "0.1.7"
+package = "https://github.com/springeye/kotlin-toolchain/releases/download/v0.1.7/springeye.kotlin-toolchain-0.1.7.oiplugin"
+sha256 = "d534b5b91a2a4209e488ada8238bc444973df037113899c89cee1c159b1d735a"
+
+[[versions]]
+version = "0.1.8"
+package = "https://github.com/springeye/kotlin-toolchain/releases/download/v0.1.8/springeye.kotlin-toolchain-0.1.8.oiplugin"
+sha256 = "e13b055fd622e1f1d0d844d412c14c0be92dccf854f422bf43beef280bf1f72f"

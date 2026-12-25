@@ -1,0 +1,26 @@
+repository = "https://github.com/sengitwang/openidea-freemarker"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/sengitwang/openidea-freemarker/releases/download/v0.1.0/sengitwang.freemarker-0.1.0.oiplugin"
+sha256 = "2dc0f2f14e0a1205b8cde59a2dc08b3a7a79a165598a25b6a146bbc528a6d6fd"
+
+[[versions]]
+version = "0.2.0"
+package = "https://github.com/sengitwang/openidea-freemarker/releases/download/v0.2.0/sengitwang.freemarker-0.2.0.oiplugin"
+sha256 = "caf8e19f7c98fcaa91ad82db883062cf8168ae20e610677ca55190f2c83c3dae"
+
+[[versions]]
+version = "0.3.0"
+package = "https://github.com/sengitwang/openidea-freemarker/releases/download/v0.3.0/sengitwang.freemarker-0.3.0.oiplugin"
+sha256 = "491aa8f1dd76d9b0a78b296372c2eb352653a3404d716d84203532e2e630ea8a"
+
+[[versions]]
+version = "0.4.0"
+package = "https://github.com/sengitwang/openidea-freemarker/releases/download/v0.4.0/sengitwang.freemarker-0.4.0.oiplugin"
+sha256 = "8e8f5d772418d2f31f2872fdc4d540bc2ca75c8cb226aa69bc29bdfa88d75b31"
+
+[[versions]]
+version = "0.4.1"
+package = "https://github.com/sengitwang/openidea-freemarker/releases/download/v0.4.1/sengitwang.freemarker-0.4.1.oiplugin"
+sha256 = "cba40202710bbd007a57173619ccd7fca9335b690640729f58e2712fa6c70285"

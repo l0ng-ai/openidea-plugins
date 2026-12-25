@@ -23,3 +23,23 @@ sha256 = "cbc01ebd208d7dc97d6e8de19f161dc43441b8d54967dcb83f8afc0321fb0890"
 version = "0.3.1"
 package = "https://github.com/RuyimgByCN/openidea-smart-tomcat-pro/releases/download/v0.3.1/ruyimg.smart-tomcat-pro-0.3.1.oiplugin"
 sha256 = "760f6108e66b6e0fd7922fe608f555ecf0e951b194c72b8f084631a97236e230"
+
+[[versions]]
+version = "0.3.2"
+package = "https://github.com/RuyimgByCN/openidea-smart-tomcat-pro/releases/download/v0.3.2/ruyimg.smart-tomcat-pro-0.3.2.oiplugin"
+sha256 = "6348f91eeb21956dc21626d20b120efb5beb1eab598fe465163a0037465eae3c"
+
+[[versions]]
+version = "0.3.3"
+package = "https://github.com/RuyimgByCN/openidea-smart-tomcat-pro/releases/download/v0.3.3/ruyimg.smart-tomcat-pro-0.3.3.oiplugin"
+sha256 = "8a0074367edbcb78efce46a7953438a7664eb403c8283cd2bbcc9ba1d327d015"
+
+[[versions]]
+version = "0.3.4"
+package = "https://github.com/RuyimgByCN/openidea-smart-tomcat-pro/releases/download/v0.3.4/ruyimg.smart-tomcat-pro-0.3.4.oiplugin"
+sha256 = "b1fe0416db6de2858d37f4388446d5cc947a911ab7a3e18480ed03185a869689"
+
+[[versions]]
+version = "0.3.5"
+package = "https://github.com/RuyimgByCN/openidea-smart-tomcat-pro/releases/download/v0.3.5/ruyimg.smart-tomcat-pro-0.3.5.oiplugin"
+sha256 = "b4cbe4f263a3da52df3ae6a58df643ea397029c9f863b722fa0d25f14cee25f6"

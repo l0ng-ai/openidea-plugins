@@ -1,0 +1,11 @@
+repository = "https://github.com/fidelee/Convert-YML-And-Properties"
+
+[[versions]]
+version = "1.0.2"
+package = "https://github.com/fidelee/Convert-YML-And-Properties/releases/download/v1.0.2/fidelee.convert-yml-and-properties-1.0.2.oiplugin"
+sha256 = "5c107b3e0c39c6d4409bec085292abde66b0907fca32cdf8a370895db78a8e1a"
+
+[[versions]]
+version = "1.0.3"
+package = "https://github.com/fidelee/Convert-YML-And-Properties/releases/download/v1.0.3/fidelee.convert-yml-and-properties-1.0.3.oiplugin"
+sha256 = "af6706688d0c75247e9522afa08b55004a0d9e18c96546d6923b301a7831bac6"

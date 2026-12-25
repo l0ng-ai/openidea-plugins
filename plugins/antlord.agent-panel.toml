@@ -1,0 +1,56 @@
+repository = "https://github.com/antlordGit/openidea-plugins"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/antlordGit/openidea-plugins/releases/download/v0.1.0/antlord.agent-panel-0.1.0.oiplugin"
+sha256 = "d85c47c7c9bc78de3849e4b3d0e3b7ca10844aa260a366f6e0f7ce6728165bd5"
+
+[[versions]]
+version = "0.1.1"
+package = "https://github.com/antlordGit/openidea-plugins/releases/download/v0.1.1/antlord.agent-panel-0.1.1.oiplugin"
+sha256 = "54e004863d43f2c9bb42a03ed20efdbe64fc2f7f56bf54f82a8798bd0833f79a"
+
+[[versions]]
+version = "0.1.2"
+package = "https://github.com/antlordGit/openidea-plugins/releases/download/v0.1.2/antlord.agent-panel-0.1.2.oiplugin"
+sha256 = "f668156959bdf382b8564a2073944193d73fba88f1ac99e1f510459304e6ce07"
+
+[[versions]]
+version = "0.1.3"
+package = "https://github.com/antlordGit/openidea-plugins/releases/download/v0.1.3/antlord.agent-panel-0.1.3.oiplugin"
+sha256 = "97af6a797bc453de0a50efa8969cdbe68b13d13ce590866a54f0f983aafa36a1"
+
+[[versions]]
+version = "0.1.4"
+package = "https://github.com/antlordGit/openidea-plugins/releases/download/v0.1.4/antlord.agent-panel-0.1.4.oiplugin"
+sha256 = "01cd5c9322df9f4466ebc569f9131c95a7eedc67858be76fc2084caf877f9aed"
+
+[[versions]]
+version = "0.1.5"
+package = "https://github.com/antlordGit/openidea-plugins/releases/download/v0.1.5/antlord.agent-panel-0.1.5.oiplugin"
+sha256 = "f92b982d3f406956850796f72ddf4e57928beda6e02877f62efbb08d0feb9da1"
+
+[[versions]]
+version = "0.1.6"
+package = "https://github.com/antlordGit/openidea-plugins/releases/download/v0.1.6/antlord.agent-panel-0.1.6.oiplugin"
+sha256 = "f88a62cbcd4d97ca7555cf80dbe6b7fbee85c04d4b93072d04c504dc4511f1ae"
+
+[[versions]]
+version = "0.1.7"
+package = "https://github.com/antlordGit/openidea-plugins/releases/download/v0.1.7/antlord.agent-panel-0.1.7.oiplugin"
+sha256 = "d9565e371ae53cedb309be98abe235e3c6a70a6462f0f8c9438328434f97a235"
+
+[[versions]]
+version = "0.1.9"
+package = "https://github.com/antlordGit/openidea-plugins/releases/download/v0.1.9/antlord.agent-panel-0.1.9.oiplugin"
+sha256 = "06e4497cab46726f1fd104e80d2a0f15c62a5ef6013257dec0e114b24134d350"
+
+[[versions]]
+version = "0.1.11"
+package = "https://github.com/antlordGit/openidea-plugins/releases/download/v0.1.11/antlord.agent-panel-0.1.11.oiplugin"
+sha256 = "264c30e6d7462b08137fb65797e50eb8143ac6a2d7b504e5a1353c584c7a883e"
+
+[[versions]]
+version = "0.2.0"
+package = "https://github.com/antlordGit/openidea-plugins/releases/download/v0.2.0/antlord.agent-panel-0.2.0.oiplugin"
+sha256 = "445ae04b77ad77003a42077636076ccac151bea31900fe120f097149f6509e83"

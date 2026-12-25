@@ -1,0 +1,6 @@
+repository = "https://github.com/YuHangGit/generate-all-setter-openidea"
+
+[[versions]]
+version = "1.0.0"
+package = "https://github.com/YuHangGit/generate-all-setter-openidea/releases/download/v1.0.0/yuhanggit.generate-all-setter-1.0.0.oiplugin"
+sha256 = "2eb1a9072957b2073f0dd475effbeea447a0cdec83e4596b58b7c29db5081638"

@@ -1,0 +1,21 @@
+repository = "https://github.com/antlordGit/openidea-plugins"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/antlordGit/openidea-plugins/releases/download/v0.1.0/antlord.commit-0.1.0.oiplugin"
+sha256 = "de9ff96951af5e10244b1e5b817e91ff1c1dbb106bdc0b5f9d5e743e9bb8ce16"
+
+[[versions]]
+version = "0.1.2"
+package = "https://github.com/antlordGit/openidea-plugins/releases/download/v0.1.2/antlord.commit-0.1.2.oiplugin"
+sha256 = "d3287bf2f7809785289f90d9f7c00e7bccf84beae29ad0eef99a7874c7b02a9d"
+
+[[versions]]
+version = "0.1.5"
+package = "https://github.com/antlordGit/openidea-plugins/releases/download/v0.1.5/antlord.commit-0.1.5.oiplugin"
+sha256 = "271ab7712f631fcecfcfb947fd7caa5d8147b058c4920da7322bd5f7fff0aef5"
+
+[[versions]]
+version = "0.1.11"
+package = "https://github.com/antlordGit/openidea-plugins/releases/download/v0.1.11/antlord.commit-0.1.11.oiplugin"
+sha256 = "4a834d2bd827bb911b0cbf3a7ebcf22a534825e4c501af4cc69631e917ab7cc5"

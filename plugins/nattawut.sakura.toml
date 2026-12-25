@@ -1,0 +1,6 @@
+repository = "https://github.com/non-nattawut/openidea-sakura-theme"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/non-nattawut/openidea-sakura-theme/releases/download/v0.1.0/nattawut.sakura-0.1.0.oiplugin"
+sha256 = "c7f1db85c96850a7f68d41c038a3b76013c1290d1ca62ba828388dee2388b802"

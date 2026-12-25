@@ -5,3 +5,8 @@ suggest = ["package.json", "tsconfig.json", "composer.json"]
 version = "0.1.1"
 package = "https://github.com/jiusi666/openidea-json-smith/releases/download/v0.1.1/jiusi.json-smith-0.1.1.oiplugin"
 sha256 = "cf239d37ef6c70d658db86ec5bd2263daff03757ceb4d17e9e51ec8c3aa806c1"
+
+[[versions]]
+version = "0.3.0"
+package = "https://github.com/haoyu688/openidea-json-smith/releases/download/v0.3.0/jiusi.json-smith-0.3.0.oiplugin"
+sha256 = "b7b636976a5a87e3433cd3ded3b5fef1c00bacfcd6473ad34795802b61c55d48"

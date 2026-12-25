@@ -1,0 +1,22 @@
+repository = "https://github.com/sillage-sun/agent-gui-plugin"
+
+[[versions]]
+version = "0.2.2"
+package = "https://github.com/sillage-sun/agent-gui-plugin/releases/download/v0.2.2/sillage-sun.agent-gui-0.2.2.oiplugin"
+sha256 = "7641910f2f45d72f26f0b8495a417c56cb019e4984cde0d2ee269e293ab7a3d4"
+
+
+[[versions]]
+version = "0.3.0"
+package = "https://github.com/sillage-sun/agent-gui-plugin/releases/download/v0.3.0/sillage-sun.agent-gui-0.3.0.oiplugin"
+sha256 = "5dda14567cc025b3d62f41c6c093e8eabb08ba9b43e37437cb4ee21c761ca055"
+
+[[versions]]
+version = "0.3.1"
+package = "https://github.com/sillage-sun/agent-gui-plugin/releases/download/v0.3.1/sillage-sun.agent-gui-0.3.1.oiplugin"
+sha256 = "ec9c3c1e39d3048d7cc058396b4c21473822ccc249e8c583482ae6bc451ab1f9"
+
+[[versions]]
+version = "0.3.2"
+package = "https://github.com/sillage-sun/agent-gui-plugin/releases/download/v0.3.2/sillage-sun.agent-gui-0.3.2.oiplugin"
+sha256 = "19c3d66e46188c6bd6dc8cc27e1ca210217f60e250c36c45a92fe3832b803fca"

@@ -1,0 +1,6 @@
+repository = "https://github.com/shamork/openidea-pinyin-completion"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/shamork/openidea-pinyin-completion/releases/download/v0.1.0/shamork.pinyin-completion-0.1.0.oiplugin"
+sha256 = "fc79a31738a82b5115098f08a80507b260801b213b24baa950ab6aaaf94face4"

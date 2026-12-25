@@ -1,0 +1,7 @@
+repository = "https://github.com/arookieofc/openidea-rainbow-yaml"
+suggest = ["pnpm-lock.yaml", "docker-compose.yml", "docker-compose.yaml"]
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/arookieofc/openidea-rainbow-yaml/releases/download/v0.1.0/arookieofc.rainbow-yaml-0.1.0.oiplugin"
+sha256 = "7a7f13556af739513cba848db99b822909305368993dd9109ec966f922e268e9"

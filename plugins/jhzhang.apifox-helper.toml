@@ -30,3 +30,23 @@ sha256 = "7370c3bf970e82c51389feae9bd0f3338ddcbc57ac0891e320040432592adab8"
 version = "0.1.20"
 package = "https://github.com/jhzhang09/apifox-helper-openidea/releases/download/v0.1.20/jhzhang.apifox-helper-0.1.20.oiplugin"
 sha256 = "d4e29dc564f564113c3843a88a2018b5d4a126a5c71f96d3bda8a139b6940192"
+
+[[versions]]
+version = "0.1.22"
+package = "https://github.com/jhzhang09/apifox-helper-openidea/releases/download/v0.1.22/jhzhang.apifox-helper-0.1.22.oiplugin"
+sha256 = "a01ed930625980ca6ea4065c6f42887b5166148b6c674c7dd7eea9e6775b4ea1"
+
+[[versions]]
+version = "0.1.24"
+package = "https://github.com/jhzhang09/apifox-helper-openidea/releases/download/v0.1.24/jhzhang.apifox-helper-0.1.24.oiplugin"
+sha256 = "75e48c4d0a3be2a0e60ab6d2f41e13abc6877fb70bece22b25c1fec30b1dffb6"
+
+[[versions]]
+version = "0.1.25"
+package = "https://github.com/jhzhang09/apifox-helper-openidea/releases/download/v0.1.25/jhzhang.apifox-helper-0.1.25.oiplugin"
+sha256 = "a0e2454d499fadbc5324764ac6efa182d1af2f8594dd34a716547415beaa1392"
+
+[[versions]]
+version = "0.1.26"
+package = "https://github.com/jhzhang09/apifox-helper-openidea/releases/download/v0.1.26/jhzhang.apifox-helper-0.1.26.oiplugin"
+sha256 = "e11c71b32de7623d44c68b7de5af6d9095bc8fde433875e6a7beadf89455d80e"

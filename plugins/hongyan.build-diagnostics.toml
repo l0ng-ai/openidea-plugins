@@ -1,0 +1,7 @@
+repository = "https://github.com/HongYan789/openidea-build-diagnostics"
+suggest = ["settings.gradle", "settings.gradle.kts", "build.gradle", "build.gradle.kts", "pom.xml"]
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/HongYan789/openidea-build-diagnostics/releases/download/v0.1.0/hongyan.build-diagnostics-0.1.0.oiplugin"
+sha256 = "0d80e2e69a4d8c6f116ba2609247ae1c3a2b9eaf909e42a9c6b060288b27ad68"
