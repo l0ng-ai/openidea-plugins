@@ -1,3 +1,4 @@
+# Copy to l0ng-ai/openidea-plugins: plugins/str.to-json.toml
 repository = "https://github.com/shengyx-syx/openidea-to-json-plugin"
 
 [[versions]]
@@ -13,4 +14,4 @@ sha256 = "56777cc2f0066a42c86ae43113b97da8ff89d57b3d71a2629f5ae619606ccf39"
 [[versions]]
 version = "1.1.0"
 package = "https://github.com/shengyx-syx/openidea-to-json-plugin/releases/download/v1.1.0/str.to-json-1.1.0.oiplugin"
-sha256 = "8c1168f8965a49f1cc048826abb39e57ddaf15ddd6924fe72ec7c3980c709a6d"
+sha256 = "baef56d9ca2030638df5ef2ebbc473b293329d2a97cc0f0b7c0e1bf5c8183604"
