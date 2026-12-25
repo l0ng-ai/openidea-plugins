@@ -1,0 +1,6 @@
+repository = "https://github.com/s9797456/git-commit-helper-openidea"
+
+[[versions]]
+version = "0.2.3"
+package = "https://github.com/s9797456/git-commit-helper-openidea/releases/download/v0.2.3/s9797456.commit-helper-0.2.3.oiplugin"
+sha256 = "ab23aa632205d7a721166a7053ea32979f02289ed31addf9551ab250dde1c83f"
