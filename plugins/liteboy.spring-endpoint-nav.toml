@@ -1,0 +1,7 @@
+repository = "https://github.com/kubage88/openidea-spring-endpoint-nav"
+suggest = ["pom.xml", "build.gradle", "build.gradle.kts"]
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/kubage88/openidea-spring-endpoint-nav/releases/download/v0.1.0/liteboy.spring-endpoint-nav-0.1.0.oiplugin"
+sha256 = "2f207995574a02203c22d45d5b29a0ee3b418130c873093d91380d53406fe48b"
