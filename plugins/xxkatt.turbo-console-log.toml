@@ -1,5 +1,5 @@
 repository = "https://github.com/xxkatt/openidea-turbo-console-log"
-suggest = ["package.json", "tsconfig.json", "jsconfig.json"]
+suggest = ["package.json", "pyproject.toml", "requirements.txt", "pom.xml", "build.gradle", "build.gradle.kts", "go.mod", "Cargo.toml"]
 
 [[versions]]
 version = "0.1.1"
@@ -20,3 +20,8 @@ sha256 = "0ffb05259f20a77fe04d1ffc4e180f242b28aba8122c7f6b038ee076c9fffcf4"
 version = "0.1.4"
 package = "https://github.com/xxkatt/openidea-turbo-console-log/releases/download/v0.1.4/xxkatt.turbo-console-log-0.1.4.oiplugin"
 sha256 = "f2b43f9550c8959c5c05ed906cc0f43623eccc70bd11503bff3895f06f5ae4f9"
+
+[[versions]]
+version = "0.2.0"
+package = "https://github.com/xxkatt/openidea-turbo-console-log/releases/download/v0.2.0/xxkatt.turbo-console-log-0.2.0.oiplugin"
+sha256 = "d838adc27c1471019dc0cb4885f9ac754c506c6a736783273ef20b0ab9d9a617"

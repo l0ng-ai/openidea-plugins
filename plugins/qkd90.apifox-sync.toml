@@ -1,0 +1,6 @@
+repository = "https://github.com/qkd90/openidea-apifox-sync"
+
+[[versions]]
+version = "0.1.1"
+package = "https://github.com/qkd90/openidea-apifox-sync/releases/download/v0.1.1/qkd90.apifox-sync-0.1.1.oiplugin"
+sha256 = "0742274721d60fbb592c85f53ca82f459a9700e3a9c4e563a0f762e26620e0db"

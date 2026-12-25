@@ -5,3 +5,8 @@ suggest = [".gitlab-ci.yml"]
 version = "0.2.0"
 package = "https://github.com/RuyimgByCN/openidea-gitlab/releases/download/v0.2.0/ruyimg.gitlab-0.2.0.oiplugin"
 sha256 = "18e6d17e460bb51a647bedb4475b08d21c3dd59a056ef31080ca7249e16948a1"
+
+[[versions]]
+version = "0.4.0"
+package = "https://github.com/RuyimgByCN/openidea-gitlab/releases/download/v0.4.0/ruyimg.gitlab-0.4.0.oiplugin"
+sha256 = "e753cce8f3a01af248133d6cd566f3503be2fa6a0b62228ee3f7208c184c38dd"
