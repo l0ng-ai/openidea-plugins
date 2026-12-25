@@ -1,0 +1,6 @@
+repository = "https://github.com/ctro15547/switchim"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/ctro15547/switchim/releases/download/v0.1.0/switchim.vim-ime-0.1.0.oiplugin"
+sha256 = "ba2f4361dff357631382b62991919244bb54abcb88f763297487b61a0b5886c6"
