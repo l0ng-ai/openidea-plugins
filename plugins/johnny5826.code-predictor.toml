@@ -1,0 +1,6 @@
+repository = "https://github.com/Johnny5826/Code-Predictor"
+
+[[versions]]
+version = "0.2.0"
+package = "https://github.com/Johnny5826/Code-Predictor/releases/download/v0.2.0/johnny5826.code-predictor-0.2.0.oiplugin"
+sha256 = "84652bbe823efb0f85c7491e317d0debe59212a9ec4c0859973337dd3c2206d6"
