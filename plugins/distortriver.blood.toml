@@ -1,0 +1,7 @@
+repository = "https://github.com/distortriver/openidea-blood"
+suggest = ["package.blood", "workspace.blood"]
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/distortriver/openidea-blood/releases/download/v0.1.0/distortriver.blood-0.1.0.oiplugin"
+sha256 = "070e0254af61c2002d63108ba29af33223cc47258a6e895da4fef927bb1d3ec7"
