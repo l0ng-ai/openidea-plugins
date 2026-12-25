@@ -2,6 +2,6 @@ repository = "https://github.com/distortriver/openidea-blood"
 suggest = ["package.blood", "workspace.blood"]
 
 [[versions]]
-version = "0.1.0"
-package = "https://github.com/distortriver/openidea-blood/releases/download/v0.1.0/distortriver.blood-0.1.0.oiplugin"
-sha256 = "070e0254af61c2002d63108ba29af33223cc47258a6e895da4fef927bb1d3ec7"
+version = "0.1.1"
+package = "https://github.com/distortriver/openidea-blood/releases/download/v0.1.1/distortriver.blood-0.1.1.oiplugin"
+sha256 = "d8176d2fb572e7e3f1f04a46d45e2ad8df17b03758a47eada36e07a04df3aa1a"
