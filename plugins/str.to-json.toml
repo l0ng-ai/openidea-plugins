@@ -13,4 +13,4 @@ sha256 = "56777cc2f0066a42c86ae43113b97da8ff89d57b3d71a2629f5ae619606ccf39"
 [[versions]]
 version = "1.1.0"
 package = "https://github.com/shengyx-syx/openidea-to-json-plugin/releases/download/v1.1.0/str.to-json-1.1.0.oiplugin"
-sha256 = "fa5d177057baf1c1e5bfe7f42f7fe27bf1ed13f93f5dc964ebf6cf00d46d994a"
+sha256 = "8c1168f8965a49f1cc048826abb39e57ddaf15ddd6924fe72ec7c3980c709a6d"
