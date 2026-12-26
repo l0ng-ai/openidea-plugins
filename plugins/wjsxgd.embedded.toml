@@ -2,6 +2,6 @@ repository = "https://github.com/wjsxgd-wj/openidea-embedded"
 suggest = ["CMakePresets.json", "mcu-tools.toml", "Kconfig", "chips"]
 
 [[versions]]
-version = "0.2.1"
-package = "https://github.com/wjsxgd-wj/openidea-embedded/releases/download/v0.2.1/wjsxgd.embedded-0.2.1.oiplugin"
-sha256 = "4709510c95322f6521cd926d4c8ca3f452c927d1c640f51368124ae224bf3e48"
+version = "0.2.2"
+package = "https://github.com/wjsxgd-wj/openidea-embedded/releases/download/v0.2.2/wjsxgd.embedded-0.2.2.oiplugin"
+sha256 = "e034c3a25cc8dd937c82908e15e3ae0ebc4e31af7f11339b3fbd74e25a802d13"
