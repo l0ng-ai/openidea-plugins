@@ -1,0 +1,7 @@
+repository = "https://github.com/dbin-util/dbin-debug-tools"
+suggest = ["pom.xml", "build.gradle", "build.gradle.kts"]
+
+[[versions]]
+version = "0.3.9"
+package = "https://github.com/dbin-util/dbin-debug-tools/releases/download/v0.3.9/dbin.debug-tools-0.3.9.oiplugin"
+sha256 = "e66fd9e09f2dde8784f0a78dadd4e15c11530fe6c8da44465be5a8a22c376a64"
