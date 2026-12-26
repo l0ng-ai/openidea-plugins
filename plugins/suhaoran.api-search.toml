@@ -5,3 +5,8 @@ suggest = ["pom.xml", "build.gradle", "build.gradle.kts"]
 version = "0.1.0"
 package = "https://github.com/suhaoran99/openidea-api-search/releases/download/v0.1.0/suhaoran.api-search-0.1.0.oiplugin"
 sha256 = "616bcbaea86f4b1f1927c8ac777fdb68aaa5aa9182f28e7d8d82fb4149b995d4"
+
+[[versions]]
+version = "0.1.1"
+package = "https://github.com/suhaoran99/openidea-api-search/releases/download/v0.1.1/suhaoran.api-search-0.1.1.oiplugin"
+sha256 = "ed19942e536455c6039c970a7a3c6d9a1907c95449d922bedf622bfc96923885"
