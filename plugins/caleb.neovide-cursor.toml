@@ -1,0 +1,6 @@
+repository = "https://github.com/CalebCao9420/openidea-neovide-cursor"
+
+[[versions]]
+version = "0.2.3"
+package = "https://github.com/CalebCao9420/openidea-neovide-cursor/releases/download/v0.2.3/caleb.neovide-cursor-0.2.3.oiplugin"
+sha256 = "977046319868a945ede92084fb68909f410c3075e390ce90dae4305b00497664"

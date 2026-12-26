@@ -1,0 +1,6 @@
+repository = "https://github.com/furkankayam/mcp-request-openidea"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/furkankayam/mcp-request-openidea/releases/download/v0.1.0/furkankayam.mcp-request-0.1.0.oiplugin"
+sha256 = "f5c83222a3f9fa7711a4ca29f930d7ad020421b3e9e09881305d9b32531030c5"

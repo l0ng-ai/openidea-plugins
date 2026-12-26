@@ -10,3 +10,13 @@ sha256 = "3ceea5cc762dac0c233c47315d04fec58f5325c8f6546386288d4d756c0accb6"
 version = "0.4.0"
 package = "https://github.com/iSaddam/OpenIdea-MybatisX/releases/download/v0.4.0/isaddam.mybatisx-0.4.0.oiplugin"
 sha256 = "b0be9d15c8998fa79cda6c7c7369563b2b6305d2a67cd570fd3b39fe33a96e72"
+
+[[versions]]
+version = "0.5.0"
+package = "https://github.com/iSaddam/OpenIdea-MybatisX/releases/download/v0.5.0/isaddam.mybatisx-0.5.0.oiplugin"
+sha256 = "41a7ad18e398d7cc11606396cfbb4c8905d8f438b7c6e56e26dafe06663ef174"
+
+[[versions]]
+version = "0.5.1"
+package = "https://github.com/iSaddam/OpenIdea-MybatisX/releases/download/v0.5.1/isaddam.mybatisx-0.5.1.oiplugin"
+sha256 = "acecfd857dda5244a6da761520f764e0190fdbc7d5317a386acbae8e76bf806c"

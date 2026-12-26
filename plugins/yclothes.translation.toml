@@ -1,0 +1,6 @@
+repository = "https://github.com/yClothes/openidea-translation"
+
+[[versions]]
+version = "0.2.5"
+package = "https://github.com/yClothes/openidea-translation/releases/download/v0.2.5/yclothes.translation-0.2.5.oiplugin"
+sha256 = "7655c861b2d1b5830fe0af973282224b68b0a14afa8d9a3ad9bb810fb101d79a"

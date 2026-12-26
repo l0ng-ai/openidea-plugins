@@ -15,3 +15,8 @@ sha256 = "094d95652c9a8f3ae156ee14ea71194c004960b382451d69b96d1c2e7f5aa993"
 version = "1.2.1"
 package = "https://github.com/HongYan789/openidea-http-client/releases/download/v1.2.1/hongyan.http-client-1.2.1.oiplugin"
 sha256 = "774785bf4591e652f980607c0de537dc1ed04ceb2b137ac820ce5eb86aeb1fa2"
+
+[[versions]]
+version = "1.2.2"
+package = "https://github.com/HongYan789/openidea-http-client/releases/download/v1.2.2/hongyan.http-client-1.2.2.oiplugin"
+sha256 = "2b8909094dada2afe3139e65810524e8c2d60865c5b3d89f6ab25975f5e2fe18"

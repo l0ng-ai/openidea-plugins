@@ -1,0 +1,7 @@
+repository = "https://github.com/yClothes/openidea-smart-switch"
+
+[[versions]]
+version = "0.2.0"
+package = "https://github.com/yClothes/openidea-smart-switch/releases/download/v0.2.0/yclothes.smart-switch-0.2.0.oiplugin"
+sha256 = "8226850cc3eb377f9c3c9bcc0ad2cb27ff39399cf0ee2bf961218707b204aa69"
+

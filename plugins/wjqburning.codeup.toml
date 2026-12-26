@@ -4,3 +4,18 @@ repository = "https://github.com/wjqburning/openidea-codeup"
 version = "0.2.0"
 package = "https://github.com/wjqburning/openidea-codeup/releases/download/v0.2.0/wjqburning.codeup-0.2.0.oiplugin"
 sha256 = "3206711a7fffcf58fda3f7eba8ab64542fe7e1c464290a900bac4bc51b3e16a4"
+
+[[versions]]
+version = "0.3.0"
+package = "https://github.com/wjqburning/openidea-codeup/releases/download/v0.3.0/wjqburning.codeup-0.3.0.oiplugin"
+sha256 = "632b9381754e543146a3e50eb3bbe28174cc4dd318b1330b0b097a60f129c238"
+
+[[versions]]
+version = "0.4.0"
+package = "https://github.com/wjqburning/openidea-codeup/releases/download/v0.4.0/wjqburning.codeup-0.4.0.oiplugin"
+sha256 = "b6b3db1408d20305824e43559a842c9e43e58cce8ccbce69bb78e305743b006f"
+
+[[versions]]
+version = "0.5.0"
+package = "https://github.com/wjqburning/openidea-codeup/releases/download/v0.5.0/wjqburning.codeup-0.5.0.oiplugin"
+sha256 = "5c519f3925d27d029969798c89cff02fe07311da1c85e0f492c08050d58a5fa3"

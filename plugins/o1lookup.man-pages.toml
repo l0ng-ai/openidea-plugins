@@ -1,0 +1,6 @@
+repository = "https://github.com/o1lookup/openidea-man-pages"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/o1lookup/openidea-man-pages/releases/download/v0.1.0/o1lookup.man-pages-0.1.0.oiplugin"
+sha256 = "46ff5029f04a46ab9931bf098cbdb5bdbc03868f08ba7b2e9e6725fd0e11f067"

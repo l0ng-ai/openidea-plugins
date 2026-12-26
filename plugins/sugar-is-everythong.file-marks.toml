@@ -9,3 +9,13 @@ sha256 = "9aed70cfe078e6915ec29fcaabda8cb869e91f02a9cd2217176badc52ff368de"
 version = "0.1.2"
 package = "https://github.com/sugar-is-everythong/openidea-file-mark/releases/download/0.1.2/sugar-is-everythong.file-marks-0.1.2.oiplugin"
 sha256 = "a9d8b06af6a485795c810f7527798341e280127947670a03419a906b59186dcc"
+
+[[versions]]
+version = "0.2.0"
+package = "https://github.com/sugar-is-everythong/openidea-file-mark/releases/download/0.2.0/sugar-is-everythong.file-marks-0.2.0.oiplugin"
+sha256 = "3519d5a0d34a21ee26c8d1157682f8cb77c64c9f537d99c089d9b4a442d7ac3e"
+
+[[versions]]
+version = "0.2.1"
+package = "https://github.com/sugar-is-everythong/openidea-file-mark/releases/download/0.2.1/sugar-is-everythong.file-marks-0.2.1.oiplugin"
+sha256 = "ebe12fc2d948adfcb03784ec6f9a3b573584d91534b34db13757e6cca1f5d88c"

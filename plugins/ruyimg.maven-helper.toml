@@ -30,3 +30,13 @@ sha256 = "4f7a1ce4168e7f428285b7c2bbbde22e5f1aacbcf247e83c9348cfe88c73cb5f"
 version = "1.1.6"
 package = "https://github.com/RuyimgByCN/openidea-maven-helper/releases/download/v1.1.6/ruyimg.maven-helper-1.1.6.oiplugin"
 sha256 = "d0cff374e7ae560448bd1ed3c3df4056d379ea71c18117380f81a4d72b0cea4d"
+
+[[versions]]
+version = "1.2.0"
+package = "https://github.com/RuyimgByCN/openidea-maven-helper/releases/download/v1.2.0/ruyimg.maven-helper-1.2.0.oiplugin"
+sha256 = "fb735689a9a27d22eff753d959b290ac7697b71334d8a20e9e811f7fc9b41a27"
+
+[[versions]]
+version = "1.2.1"
+package = "https://github.com/RuyimgByCN/openidea-maven-helper/releases/download/v1.2.1/ruyimg.maven-helper-1.2.1.oiplugin"
+sha256 = "66856cdb48d23a680ec4cabd4b62073c58993c9267e1fda63e3c69d8d3e8d9e8"

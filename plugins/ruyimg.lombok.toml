@@ -5,3 +5,8 @@ suggest = ["lombok.config"]
 version = "0.2.0"
 package = "https://github.com/RuyimgByCN/openidea-lombok/releases/download/v0.2.0/ruyimg.lombok-0.2.0-signed.oiplugin"
 sha256 = "9a9a7702f29b9106734506b5213389df73a926583dbc371d806843fea9705ee0"
+
+[[versions]]
+version = "0.3.0"
+package = "https://github.com/RuyimgByCN/openidea-lombok/releases/download/v0.3.0/ruyimg.lombok-0.3.0.oiplugin"
+sha256 = "bde8d200452f612cab249edce41551daada018ebfa3be42cca5cfdc6658573db"

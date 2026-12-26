@@ -113,3 +113,23 @@ sha256 = "7505a94b945d522e159ff27d1a550233409a1a5fd4b72233f643072050b85ee8"
 version = "0.7.42"
 package = "https://github.com/allon2/mybatis-helper/releases/download/v0.7.42/allon2.mybatis-helper-0.7.42.oiplugin"
 sha256 = "4459a1c02854d1ec2a6bd0039059f0564cc030455bddbd6c14a1fac90bd2f6e6"
+
+# 0.7.43 fixes issue #7 (Java-side arrows missing after an IDE start): a
+# failed or cancelled namespace lookup — the host's file index is still
+# building — is an uncertain miss and is not cached at all, so the next
+# editor call retries and the arrows appear as soon as the host can answer
+# (a proven miss is cached 8 seconds instead of 30, and a mapper XML created
+# or changed drops the project's cached misses at once). Opening the mapper
+# XML fixes the Java side immediately: the XML just parsed records its
+# namespace in the index (merged into the existing entry, persisted), so the
+# mapper that missed it resolves without any lookup — the reporter's own
+# workaround, made automatic. The refresh after an XML is opened or created
+# carries no path, so every Java/Kotlin editor re-asks its provider (a
+# path-scoped refresh would only reach the editor showing that exact XML
+# file). Namespace lookups write to the IDE log at debug level, so a "no
+# arrows" report is a log grep away. Built for plugin API 1.26
+# (engines ^1.26, OpenIDEA 0.1.63+).
+[[versions]]
+version = "0.7.43"
+package = "https://github.com/allon2/mybatis-helper/releases/download/v0.7.43/allon2.mybatis-helper-0.7.43.oiplugin"
+sha256 = "4be4c5f15b0fcd472d9fbbb29e057c6ac793cce53f40305ff7e650791493ebeb"

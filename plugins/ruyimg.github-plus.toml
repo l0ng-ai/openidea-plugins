@@ -1,0 +1,7 @@
+repository = "https://github.com/RuyimgByCN/openidea-github-plus"
+suggest = [".github/workflows"]
+
+[[versions]]
+version = "0.1.3"
+package = "https://github.com/RuyimgByCN/openidea-github-plus/releases/download/v0.1.3/ruyimg.github-plus-0.1.3.oiplugin"
+sha256 = "88ce9dbdd12c490468c9a503544bf03d18a7660b729ee5c7c287624291cfe1d1"

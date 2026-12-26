@@ -1,0 +1,11 @@
+repository = "https://github.com/gggtttfff/openidea-ai-code-explainer"
+
+[[versions]]
+version = "0.3.0"
+package = "https://github.com/gggtttfff/openidea-ai-code-explainer/releases/download/v0.3.0/pieory.ai-code-explainer-0.3.0.oiplugin"
+sha256 = "5b83a589d0cb3e512b9b62b48190c4e2cf59d534fe67ffb410dffaa6dc3c1c0a"
+
+[[versions]]
+version = "0.3.1"
+package = "https://github.com/gggtttfff/openidea-ai-code-explainer/releases/download/v0.3.1/pieory.ai-code-explainer-0.3.1.oiplugin"
+sha256 = "cce65bc3c3e6b7aeee96795146700a7eb65c00c55b34e65e375a8bba0c8127ba"

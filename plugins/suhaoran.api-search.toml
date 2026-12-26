@@ -1,0 +1,7 @@
+repository = "https://github.com/suhaoran99/openidea-api-search"
+suggest = ["pom.xml", "build.gradle", "build.gradle.kts"]
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/suhaoran99/openidea-api-search/releases/download/v0.1.0/suhaoran.api-search-0.1.0.oiplugin"
+sha256 = "616bcbaea86f4b1f1927c8ac777fdb68aaa5aa9182f28e7d8d82fb4149b995d4"

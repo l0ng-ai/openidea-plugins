@@ -1,0 +1,7 @@
+repository = "https://gitee.com/xrr314/open-idea-rest-kit"
+suggest = ["pom.xml", "build.gradle", "build.gradle.kts"]
+
+[[versions]]
+version = "0.1.0"
+package = "https://gitee.com/xrr314/open-idea-rest-kit/releases/download/v0.1.0/xrr.rest-kit-0.1.0.oiplugin"
+sha256 = "9201d602fe564786e65e4516a062d1dde14178582980cee8cf491a6ea084aba5"
