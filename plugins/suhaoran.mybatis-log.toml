@@ -1,0 +1,7 @@
+repository = "https://github.com/suhaoran99/openidea-mybatis-log"
+suggest = ["pom.xml", "build.gradle", "build.gradle.kts"]
+
+[[versions]]
+version = "0.1.1"
+package = "https://github.com/suhaoran99/openidea-mybatis-log/releases/download/v0.1.1/suhaoran.mybatis-log-0.1.1.oiplugin"
+sha256 = "20a2fbd49d0082d10c55d763353f87ee905d04b629cab9c48c2fa354636ea92f"
