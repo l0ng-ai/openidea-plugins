@@ -1,0 +1,7 @@
+repository = "https://github.com/suhaoran99/openidea-apifox-helper"
+suggest = ["pom.xml", "build.gradle", "build.gradle.kts"]
+
+[[versions]]
+version = "1.0.0"
+package = "https://github.com/suhaoran99/openidea-apifox-helper/releases/download/v1.0.0/suhaoran.apifox-helper-1.0.0.oiplugin"
+sha256 = "cbb5c6f9fdcb4acd312ab74c34073432cba964ac1d243de4be290913609439b0"
