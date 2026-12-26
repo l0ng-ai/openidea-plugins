@@ -1,0 +1,6 @@
+repository = "https://github.com/cnsharp/YOLO-OpenIDEA"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/cnsharp/YOLO-OpenIDEA/releases/download/v0.1.0/yolo.openidea-0.1.0.oiplugin"
+sha256 = "7ef8e70a15c847d8ba05f08db220545d931a40117f612b87712eb2c163e593c3"
