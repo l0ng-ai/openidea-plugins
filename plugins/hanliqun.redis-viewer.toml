@@ -10,3 +10,8 @@ sha256 = "d22f99148e1462392b763d2cacdc2419a0bc641f7b7d9c1f92f4cf15a3f9b207"
 version = "0.1.1"
 package = "https://github.com/Leo-Lion-h/openidea-redis-viewer/releases/download/v0.1.1/hanliqun.redis-viewer-0.1.1.oiplugin"
 sha256 = "6bc46f8997ef4ebdd9ebdb2443f3b31c776ca5c4bbf5b3a988cd0e05c29af1af"
+
+[[versions]]
+version = "0.1.2"
+package = "https://github.com/Leo-Lion-h/openidea-redis-viewer/releases/download/v0.1.2/hanliqun.redis-viewer-0.1.2.oiplugin"
+sha256 = "e5714fe496a4c97981238b0124f5197f0d63a004379db63ca069936866278f09"
