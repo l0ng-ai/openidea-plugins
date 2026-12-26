@@ -1,0 +1,5 @@
+
+[[versions]]
+version = "0.1.1"
+package = "https://github.com/suhaoran99/openidea-api-search/releases/download/v0.1.1/suhaoran.api-search-0.1.1.oiplugin"
+sha256 = "97e4a4a979e504ffc0b5ca5b990ff27712800ff15793f0aa1ccca608e2d5b7e7"
