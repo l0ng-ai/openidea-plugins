@@ -1,0 +1,6 @@
+repository = "https://github.com/congmingdexiong/openidea-mcp-status"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/congmingdexiong/openidea-mcp-status/releases/download/v0.1.0/congmingdexiong.mcp-status-0.1.0.oiplugin"
+sha256 = "31fc85d0111ae0700f1fef329cf453ccd9cb499e6328cc9c3b518f062f51ec5f"
