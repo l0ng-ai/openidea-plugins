@@ -5,3 +5,8 @@ suggest = ["pom.xml", "build.gradle", "build.gradle.kts"]
 version = "0.1.0"
 package = "https://github.com/suhaoran99/openidea-apifox-helper/releases/download/v0.1.0/suhaoran.apifox-helper-0.1.0.oiplugin"
 sha256 = "0fcf55abf2488aaf145fbd36f084c3ab087cd67382b4ca10e8aa1703517bcd30"
+
+[[versions]]
+version = "0.1.1"
+package = "https://github.com/suhaoran99/openidea-apifox-helper/releases/download/v0.1.1/suhaoran.apifox-helper-0.1.1.oiplugin"
+sha256 = "3e30248b519cd643931784c1a1856879b973d5b38b8a9c8308a66f6873e48842"

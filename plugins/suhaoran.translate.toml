@@ -4,3 +4,8 @@ repository = "https://github.com/suhaoran99/openidea-translate"
 version = "0.1.0"
 package = "https://github.com/suhaoran99/openidea-translate/releases/download/v0.1.0/suhaoran.translate-0.1.0.oiplugin"
 sha256 = "81b4cb34737e763440f7c8fe5bf9185ba96cd5189da221a6063541f4e6eafd06"
+
+[[versions]]
+version = "0.1.1"
+package = "https://github.com/suhaoran99/openidea-translate/releases/download/v0.1.1/suhaoran.translate-0.1.1.oiplugin"
+sha256 = "1f7de3c3cb125a22994d068dcb3bcd7f7ac6bf392fd5b8e776c5f25853e20f94"
