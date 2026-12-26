@@ -1,0 +1,7 @@
+repository = "https://github.com/simewei/openidea-protobuf"
+suggest = ["buf.yaml", "buf.work.yaml", "buf.gen.yaml"]
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/simewei/openidea-protobuf/releases/download/v0.1.0/simewei.protobuf-0.1.0.oiplugin"
+sha256 = "89542b2f00624bd61c0abc8e555dedc748e2540041f1973bb6feb1573302896f"
