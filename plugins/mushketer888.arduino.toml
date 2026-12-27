@@ -9,3 +9,8 @@ sha256 = "18d3bc95823469940afecb304c053646be20393150a7cf03d1bd784e2f2180fb"
 version = "0.1.4"
 package = "https://github.com/mushketer888/openidea-arduino/releases/download/v0.1.4/mushketer888.arduino-0.1.4.oiplugin"
 sha256 = "15c32896af819ccef35de3423dd1fbc911085a043cae102eb5fa0754463f4372"
+
+[[versions]]
+version = "0.1.5"
+package = "https://github.com/mushketer888/openidea-arduino/releases/download/v0.1.5/mushketer888.arduino-0.1.5.oiplugin"
+sha256 = "b6d29ffd4bcbf68f09a64860c95dc62fcdbdf4a9a5b41e1265f1e19ebeefeb14"
