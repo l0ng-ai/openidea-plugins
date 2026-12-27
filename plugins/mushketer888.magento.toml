@@ -4,3 +4,8 @@ repository = "https://github.com/mushketer888/openidea-magento"
 version = "0.1.0"
 package = "https://github.com/mushketer888/openidea-magento/releases/download/v0.1.0/mushketer888.magento-0.1.0.oiplugin"
 sha256 = "aaf1372d2e353b423bb705d6b23ce6c4be0c859c6615b0b4b515d06e75169ff4"
+
+[[versions]]
+version = "0.1.2"
+package = "https://github.com/mushketer888/openidea-magento/releases/download/v0.1.2/mushketer888.magento-0.1.2.oiplugin"
+sha256 = "274d24883c4015b5cfe5a418370e9a14a8d0b27b430a4706f910c7adccefec42"
