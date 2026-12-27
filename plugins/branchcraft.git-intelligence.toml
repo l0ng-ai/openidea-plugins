@@ -1,0 +1,6 @@
+repository = "https://github.com/freewhite4/branchcraft-openidea"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/freewhite4/branchcraft-openidea/releases/download/v0.1.0/branchcraft.git-intelligence-0.1.0.oiplugin"
+sha256 = "fe7b5f1ddd20782e88ec3af7b4d596a579dac888f5ad21dc854bc4c8d55e36c7"
