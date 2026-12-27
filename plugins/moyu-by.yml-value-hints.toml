@@ -1,0 +1,8 @@
+# Upload release/moyu-by.yml-value-hints-0.1.0.oiplugin to GitHub Release tag v0.1.0 first!
+repository = "https://github.com/moyu-by/openidea-yml-value-hints"
+suggest = ["pom.xml", "build.gradle", "build.gradle.kts"]
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/moyu-by/openidea-yml-value-hints/releases/download/v0.1.0/moyu-by.yml-value-hints-0.1.0.oiplugin"
+sha256 = "0c9cd75d351e86cbfb832f0eb9463929ce3884639d0e6029c089cc9dcf419953"
