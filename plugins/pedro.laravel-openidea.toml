@@ -19,3 +19,8 @@ sha256 = "d3104899da2e533ecdc1f0fad337190a11a6a0779874eb67a5dfa983f0741589"
 version = "0.17.1"
 package = "https://github.com/yzPeedro/laravel-openidea/releases/download/v0.17.1/pedro.laravel-openidea-0.17.1.oiplugin"
 sha256 = "cbda51a269221ce3a624ff1590d33a14415def3216c1022b6c710cedc1f3e2a7"
+
+[[versions]]
+version = "0.18.0"
+package = "https://github.com/yzPeedro/laravel-openidea/releases/download/v0.18.0/pedro.laravel-openidea-0.18.0.oiplugin"
+sha256 = "5c1eb1bdded0adf2064fbefeb50603b81239d5c9649450590c2c93b0ac26f5be"
