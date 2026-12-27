@@ -15,3 +15,8 @@ sha256 = "2c41407e9057eef44c566e740f169e2fe0243ba840a561229d22f64e359c4a58"
 version = "0.3.2"
 package = "https://github.com/x1aolone/openidea-anydoor/releases/download/v0.3.2/x1aolone.anydoor-0.3.2.oiplugin"
 sha256 = "b4246389484450418c5b14df96b24bafa1d27ae078b39b1477d408317cb7082d"
+
+[[versions]]
+version = "0.3.4"
+package = "https://github.com/x1aolone/openidea-anydoor/releases/download/v0.3.4/x1aolone.anydoor-0.3.4.oiplugin"
+sha256 = "8a0c75534b9782153a78dff2f2356efe72fe96d19621095751167006a4831d79"
