@@ -2,6 +2,11 @@ repository = "https://github.com/Litexplorer/openidea-restfultoolkit"
 suggest = ["pom.xml", "build.gradle", "build.gradle.kts", "requirements.txt", "pyproject.toml"]
 
 [[versions]]
+version = "0.5.9"
+package = "https://github.com/Litexplorer/openidea-restfultoolkit/releases/download/v0.5.9/litexplorer.restful-toolkit-0.5.9.oiplugin"
+sha256 = "c3280c46bd654648f7b14676465400da07e3b9b1e34e65cad9f3d212b2fd8cc5"
+
+[[versions]]
 version = "0.5.7"
 package = "https://github.com/Litexplorer/openidea-restfultoolkit/releases/download/v0.5.7/litexplorer.restful-toolkit-0.5.7.oiplugin"
 sha256 = "7c27a36e55c2e3585287bd7b2a6d859c4586e24f4cd1659c354fff759f1c205f"
