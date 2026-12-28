@@ -2,6 +2,11 @@ repository = "https://github.com/yizems/openidea-emberjs"
 suggest = ["ember-cli-build.js"]
 
 [[versions]]
+version = "0.5.0"
+package = "https://github.com/yizems/openidea-emberjs/releases/download/v0.5.0/yizems.openidea-emberjs-0.5.0.oiplugin"
+sha256 = "4695f136fc319b9e3b4c57f47239a69510dde52afbcdc2102d2346d7478a4dd1"
+
+[[versions]]
 version = "0.4.0"
 package = "https://github.com/yizems/openidea-emberjs/releases/download/v0.4.0/yizems.openidea-emberjs-0.4.0.oiplugin"
 sha256 = "39aa6bd70a5d204f268df10eb606960705abc0dcf686435987aa175547cb4585"
