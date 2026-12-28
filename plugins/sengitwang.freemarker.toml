@@ -29,3 +29,8 @@ sha256 = "cba40202710bbd007a57173619ccd7fca9335b690640729f58e2712fa6c70285"
 version = "0.5.0"
 package = "https://github.com/sengitwang/openidea-freemarker/releases/download/v0.5.0/sengitwang.freemarker-0.5.0.oiplugin"
 sha256 = "f5aadb4b82fdd81ef9fa36d457c346b371a57198eb959e3dece7f91ee9f3153f"
+
+[[versions]]
+version = "0.11.0"
+package = "https://github.com/sengitwang/openidea-freemarker/releases/download/v0.11.0/sengitwang.freemarker-0.11.0.oiplugin"
+sha256 = "ad2f8037e3f398e6539cf86562357c46c0bb662aff567eae814a945cb01d4c9c"
