@@ -1,0 +1,6 @@
+repository = "https://github.com/Kronos-orm/Kronos-openidea-plugin"
+
+[[versions]]
+version = "0.5.0"
+package = "https://github.com/Kronos-orm/Kronos-openidea-plugin/releases/download/0.5.0/kronos-orm.kotlin-0.5.0.oiplugin"
+sha256 = "a62c3fc568c674cc785ce54428319d29cda517d7d5e2afc8132a3b38af2c41ed"
