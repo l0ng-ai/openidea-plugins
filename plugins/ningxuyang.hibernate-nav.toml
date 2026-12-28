@@ -1,6 +1,11 @@
 repository = "https://github.com/ningxuyang/openidea-hibernate-nav-plugin"
 
 [[versions]]
+version = "0.2.0"
+package = "https://github.com/ningxuyang/openidea-hibernate-nav-plugin/releases/download/v0.2.0/ningxuyang.hibernate-nav-0.2.0.oiplugin"
+sha256 = "fb795c47f18915c4cad93f3b7b945b4c111b5a589dc039fa06659fa9ae4f2c5e"
+
+[[versions]]
 version = "0.1.0"
 package = "https://github.com/ningxuyang/openidea-hibernate-nav-plugin/releases/download/v0.1.0/ningxuyang.hibernate-nav-0.1.0.oiplugin"
 sha256 = "3f6aa82fa93b1e29c70937759e5e4325f234db332723a0f126b40d367f18b9a0"
