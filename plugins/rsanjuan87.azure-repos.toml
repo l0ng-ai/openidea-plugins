@@ -2,6 +2,6 @@ repository = "https://github.com/rsanjuan87/openidea-azure"
 suggest = ["azure-pipelines.yml"]
 
 [[versions]]
-version = "0.11.1"
-package = "https://github.com/rsanjuan87/openidea-azure/releases/download/v0.11.1/rsanjuan87.azure-repos-0.11.1.oiplugin"
-sha256 = "595ad707a47b7967469976dbe06fa13494505c67a2fb56f7fad1e950a2881b47"
+version = "0.12.0"
+package = "https://github.com/rsanjuan87/openidea-azure/releases/download/v0.12.0/rsanjuan87.azure-repos-0.12.0.oiplugin"
+sha256 = "27a1993ad1a769e035f5ae886d3e58b20e1f2c1bd2421509d85d884af9fb859c"
