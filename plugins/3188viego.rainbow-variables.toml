@@ -1,0 +1,6 @@
+repository = "https://github.com/3188viego/openidea-rainbow-variables"
+
+[[versions]]
+version = "1.0.0"
+package = "https://github.com/3188viego/openidea-rainbow-variables/releases/download/v1.0.0/3188viego.rainbow-variables-1.0.0.oiplugin"
+sha256 = "718bb26a225dab58277660f9336237cf81bb44ec82c0f57ff1324e0c5943576a"
