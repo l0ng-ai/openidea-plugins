@@ -1,6 +1,6 @@
 repository = "https://github.com/Wangxinyu-qlz/ssh-deck"
 
 [[versions]]
-version = "0.3.5"
-package = "https://github.com/Wangxinyu-qlz/ssh-deck/releases/download/v0.3.5/xywang.ssh-deck-0.3.5.oiplugin"
-sha256 = "54b17f05c755e02a65aae58e5c8dfeb1bf5112bce46dcdbc3c916ae47cf89ae9"
+version = "0.3.6"
+package = "https://github.com/Wangxinyu-qlz/ssh-deck/releases/download/v0.3.6/xywang.ssh-deck-0.3.6.oiplugin"
+sha256 = "68860410527d07fc39b4f0814b484ad596b24a28d46432fbc7f632be3f0195d0"
