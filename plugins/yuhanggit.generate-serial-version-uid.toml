@@ -1,0 +1,6 @@
+repository = "https://github.com/YuHangGit/generate-serial-version-uid-openidea"
+
+[[versions]]
+version = "1.0.0"
+package = "https://github.com/YuHangGit/generate-serial-version-uid-openidea/releases/download/v1.0.0/yuhanggit.generate-serial-version-uid-1.0.0.oiplugin"
+sha256 = "1c37a223c9c8f23ba4d4be33f1c6268f706840220e5c2ab1361776e29028c41b"
