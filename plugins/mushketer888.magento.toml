@@ -19,3 +19,8 @@ sha256 = "7a64fe368e2e5ebfe0b9f04039c69140f4a1a364d5d0a1a5c519de7dc6dd2043"
 version = "0.3.0"
 package = "https://github.com/mushketer888/openidea-magento/releases/download/v0.3.0/mushketer888.magento-0.3.0.oiplugin"
 sha256 = "7dafb8d97eacdcdd0b75dab236470f7a7e355f8a6d40ec9589532847b0e638ce"
+
+[[versions]]
+version = "0.3.1"
+package = "https://github.com/mushketer888/openidea-magento/releases/download/v0.3.1/mushketer888.magento-0.3.1.oiplugin"
+sha256 = "1fd2d2b0ab18c26ab703cde4d4951817ce684702f5c1c7b578a9d5812a7c6fc5"
