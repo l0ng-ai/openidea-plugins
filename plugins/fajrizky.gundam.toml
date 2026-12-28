@@ -4,3 +4,8 @@ repository = "https://github.com/Fajrizky/openidea-gundam"
 version = "0.2.2"
 package = "https://github.com/Fajrizky/openidea-gundam/releases/download/v0.2.2/fajrizky.gundam-0.2.2.oiplugin"
 sha256 = "20e69fb7145dff94ed04d3c9ae6928fb44a4314faebd8ed6ba90ab110e2d9bef"
+
+[[versions]]
+version = "0.2.3"
+package = "https://github.com/Fajrizky/openidea-gundam/releases/download/v0.2.3/fajrizky.gundam-0.2.3.oiplugin"
+sha256 = "fb0377c7e43488b72b250e1dc5626027c0d32aeb80ff535dbf880e96017f24fa"
