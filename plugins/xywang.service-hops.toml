@@ -1,0 +1,6 @@
+repository = "https://github.com/Wangxinyu-qlz/service-hops"
+
+[[versions]]
+version = "0.1.3"
+package = "https://github.com/Wangxinyu-qlz/service-hops/releases/download/v0.1.3/xywang.service-hops-0.1.3.oiplugin"
+sha256 = "4c7fcc8aa1f9ad5fe026e9ca6691d87102c47e21218ae460c76654407ca87470"
