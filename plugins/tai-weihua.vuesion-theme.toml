@@ -1,0 +1,6 @@
+repository = "https://github.com/Tai-Weihua/Vuesion-Theme"
+
+[[versions]]
+version = "1.0.0"
+package = "https://github.com/Tai-Weihua/Vuesion-Theme/releases/download/v1.0.0/tai-weihua.vuesion-theme-1.0.0.oiplugin"
+sha256 = "151ccae8bb29382311521ebef017b932ebf552b75914e3f0acf60605a103bc17"
