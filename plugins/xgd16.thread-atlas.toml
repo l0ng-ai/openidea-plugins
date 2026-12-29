@@ -1,6 +1,6 @@
 repository = "https://github.com/xgd16/thread-atlas"
 
 [[versions]]
-version = "0.1.1"
-package = "https://github.com/xgd16/thread-atlas/releases/download/v0.1.1/xgd16.thread-atlas-0.1.1.oiplugin"
-sha256 = "a26cc6961a7b9f9b0620e36a9e623cb4ba80ff2078ba3c6427b22199b04518e8"
+version = "0.1.2"
+package = "https://github.com/xgd16/thread-atlas/releases/download/v0.1.2/xgd16.thread-atlas-0.1.2.oiplugin"
+sha256 = "edb37432fccdd6fda2c33e6dc512ce2920969c1dbe93078b3b2b26c793b3897e"
