@@ -35,3 +35,8 @@ sha256 = "23e2bb8c53a9a370afe484a46ae027c1796d6dc9d0e702817e98c01e8ef4d8e0"
 version = "0.2.3"
 package = "https://github.com/xuekangli/uniapp-support/releases/download/v0.2.3/lixuekang.uniapp-0.2.3.oiplugin"
 sha256 = "20f381992eb7bbc2272e737b95071cc9b59bbae8ba43acb5569121eb0ac3302a"
+
+[[versions]]
+version = "0.2.4"
+package = "https://github.com/xuekangli/uniapp-support/releases/download/v0.2.4/lixuekang.uniapp-0.2.4.oiplugin"
+sha256 = "b94b204c75c1b7e6f09d00d296fdf9e48dae9aa1a9353dc14a0710e452be9ad9"
