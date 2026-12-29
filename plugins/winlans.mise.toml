@@ -14,3 +14,8 @@ sha256 = "1072214c83d38a6216a9f859a1bae817c30d04b064a3129960c904f788a304b7"
 version = "0.3.0"
 package = "https://github.com/winlans/openidea-mise/releases/download/v0.3.0/winlans.mise-0.3.0.oiplugin"
 sha256 = "07785a6c214854e88944bd7ba5357d53ee34873982bc520cb919576d5f0ed410"
+
+[[versions]]
+version = "0.3.1"
+package = "https://github.com/winlans/openidea-mise/releases/download/v0.3.1/winlans.mise-0.3.1.oiplugin"
+sha256 = "cd73e636e853da1e7a3f10c27caa19edf44e41019b5229bc9f67fff74f26cc7d"
