@@ -1,0 +1,6 @@
+repository = "https://github.com/usongon/code-diff-inbox"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/usongon/code-diff-inbox/releases/download/openidea-v0.1.0/usongon.code-diff-inbox-0.1.0.oiplugin"
+sha256 = "85436eddc11a4378d05416d951bde0fca23329a8a4874fafc98223605fc4345a"
