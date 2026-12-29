@@ -4,3 +4,8 @@ repository = "https://github.com/Fajrizky/openidea-liquid-glass"
 version = "1.0.0"
 package = "https://github.com/Fajrizky/openidea-liquid-glass/releases/download/v1.0.0/fajrizky.liquid-glass-1.0.0.oiplugin"
 sha256 = "896a6b9b2f7de41645f19d97ce4f52e5282498e269d9a44daf9656e355e51569"
+
+[[versions]]
+version = "1.0.2"
+package = "https://github.com/Fajrizky/openidea-liquid-glass/releases/download/v1.0.2/fajrizky.liquid-glass-1.0.2.oiplugin"
+sha256 = "adbda3559a6708b4a9c956737475e9ac4a93479f6bc76f4fb500b10d013344b1"
