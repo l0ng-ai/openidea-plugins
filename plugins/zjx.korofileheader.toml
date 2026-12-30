@@ -3,4 +3,4 @@ repository = "https://github.com/zijiaxing/koro-file-header"
 [[versions]]
 version = "0.1.1"
 package = "https://github.com/zijiaxing/koro-file-header/releases/download/v0.1.1/zjx.koro1FileHeader.0.1.1.oiplugin"
-sha256 = "34cdb206c0d52b524d32baa8e6b8d2631bbffd4bddc2d0190f966ed379570e1f"
+sha256 = "7e00c8e2e247df9bfd51836c7d4a9816a032d565df6b2818c4e177d93a3cc91d"
