@@ -1,0 +1,6 @@
+repository = "https://github.com/526077247/openidea-cocos"
+
+[[versions]]
+version = "0.2.0"
+package = "https://github.com/526077247/openidea-cocos/releases/download/v0.2.0/cocos.creator-0.2.0.oiplugin"
+sha256 = "39b9b081f3e00e8c43dd8ce6cef69bdfd031ce347090b1875af392f419e3c107"
