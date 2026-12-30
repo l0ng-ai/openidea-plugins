@@ -49,4 +49,4 @@ sha256 = "2ff441b47982c8971c9e94086fd41026124cc674264b70d78b9ade5096492e79"
 [[versions]]
 version = "0.8.0"
 package = "https://github.com/blutterz/code2api/releases/download/v0.8.0/blutterz.code2api-0.8.0.oiplugin"
-sha256 = "d56e385e9da0dc080f405bc51803e7fee6ba5bc9ffb03cdaf05307fd5311c9ee"
+sha256 = "41ef9a2b4f21347508aa91885db6a6d5c6479c47a6e57cfcce1b82731c6a5d68"
