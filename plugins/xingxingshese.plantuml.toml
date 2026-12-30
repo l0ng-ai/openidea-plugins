@@ -1,0 +1,6 @@
+repository = "https://github.com/xingxingshese/openidea-plugin-plantuml"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/xingxingshese/openidea-plugin-plantuml/releases/download/v0.1.0/xingxingshese.plantuml-0.1.0.oiplugin"
+sha256 = "4cd34624c70631c4ce914b4ad44d801352565153baab2b8556c5257d405e31f5"
