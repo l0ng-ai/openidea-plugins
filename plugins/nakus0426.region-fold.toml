@@ -1,0 +1,6 @@
+repository = "https://github.com/Nakus0426/openidea-region-fold"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/Nakus0426/openidea-region-fold/releases/download/v0.1.0/nakus0426.region-fold-0.1.0.oiplugin"
+sha256 = "1c269040ddf14aa5437799912622111af3e5fca6d85ab19fd627b4acdeec0bd8"

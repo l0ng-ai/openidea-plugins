@@ -1,0 +1,6 @@
+repository = "https://github.com/gejun123456/openidea-dbx-sql"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/gejun123456/openidea-dbx-sql/releases/download/v0.1.0/gejun123456.dbx-sql-0.1.0.oiplugin"
+sha256 = "3efcdd9e92cc1b9ea52fc4361392889e4705cb9566d4097a04900843c3a1f8e2"
