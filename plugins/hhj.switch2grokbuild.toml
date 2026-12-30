@@ -1,0 +1,6 @@
+repository = "https://gitee.com/gitee-hhj/switch2-grok-build"
+
+[[versions]]
+version = "1.0.0"
+package = "https://gitee.com/gitee-hhj/switch2-grok-build/releases/download/v1.0.0/hhj.switch2grokbuild-1.0.0.oiplugin"
+sha256 = "2efa337fb8473f529dae2cc8657a77fe59d57ba196a206ac218a8372db3c2c0d"
