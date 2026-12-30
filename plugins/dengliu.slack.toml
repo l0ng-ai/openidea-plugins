@@ -1,0 +1,6 @@
+repository = "https://github.com/dengliu/openidea-slack"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/dengliu/openidea-slack/releases/download/v0.1.0/dengliu.slack-0.1.0.oiplugin"
+sha256 = "ed74e771cd6a2120870be8da36b0e4248cc1af32fa5f5d70fbf9321fba53808f"
