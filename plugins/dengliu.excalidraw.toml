@@ -9,3 +9,8 @@ sha256 = "60f85710ba71db01c93f4d67b16a7f1bee26fb65816df4eab2e657fe89698736"
 version = "0.2.0"
 package = "https://github.com/dengliu/openidea-excalidraw/releases/download/v0.2.0/dengliu.excalidraw-0.2.0.oiplugin"
 sha256 = "55be78e0c0700aa1ef6e7070a105ab647ad67377f5503c88a73c9d55712a62be"
+
+[[versions]]
+version = "0.2.1"
+package = "https://github.com/dengliu/openidea-excalidraw/releases/download/v0.2.1/dengliu.excalidraw-0.2.1.oiplugin"
+sha256 = "b0ace0967d36f152b41d15e0d9e648fde6b1c9af9ef5f9aa93d9d572589567a4"
