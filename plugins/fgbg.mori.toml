@@ -9,3 +9,8 @@ sha256 = "5dedd1c2e892f8dd38e47fc113a18fd185b79582325efea945c3ab0d8d8f9088"
 version = "0.3.0"
 package = "https://github.com/xuhuafeifei/fgbg-mori/releases/download/v0.3.0/fgbg.mori-0.3.0.oiplugin"
 sha256 = "1175d7efd5199069491cc65b049c7feb9d1a5fd245f71d0248b10e85fa5eb0c6"
+
+[[versions]]
+version = "0.3.1"
+package = "https://github.com/xuhuafeifei/fgbg-mori/releases/download/v0.3.1/fgbg.mori-0.3.1.oiplugin"
+sha256 = "02b55ff95c96e1bef9375753798b7f34c90f4a2a4b0fbe6ac4d2bc2715717b0a"
