@@ -10,3 +10,8 @@ sha256 = "9e6ed7d43bbe9ab122acab8c9cc7f65d65da20c48f87988994825cd2a26fd8b4"
 version = "0.2.0"
 package = "https://github.com/Johnny5826/openidea-jsp-plugin/releases/download/v0.2.0/johnny5826.openidea-jsp-0.2.0.oiplugin"
 sha256 = "8afa60a6caa6caed04388dcaaf9c8894e0e02ddaf191c8b516de3621512c0b12"
+
+[[versions]]
+version = "0.2.1"
+package = "https://github.com/Johnny5826/openidea-jsp-plugin/releases/download/v0.2.1/johnny5826.openidea-jsp-0.2.1.oiplugin"
+sha256 = "bab08a4ed19e9e4468fc0aaa6f60f96dd8f7e74afecc249bf852837e793ad7e7"
