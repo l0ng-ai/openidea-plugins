@@ -14,3 +14,8 @@ sha256 = "fb3e7f67801881a76f7b3bfc819adaef89217e523d1e3f579c600aa77b39da02"
 version = "0.7.0"
 package = "https://github.com/jund-fauz/openidea-apps-script-plugin/releases/download/v0.7.0/jund-fauz.apps-script-0.7.0.oiplugin"
 sha256 = "f985770fc0c7211068be174e08b03454bbd4ed20310881c72f95501caadfeab7"
+
+[[versions]]
+version = "0.8.0"
+package = "https://github.com/jund-fauz/openidea-apps-script-plugin/releases/download/v0.8.0/jund-fauz.apps-script-0.8.0.oiplugin"
+sha256 = "a98fbd6dd2a061283cb24ca77050f547b9d9a7e29812750f47750f5e24431566"

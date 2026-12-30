@@ -1,0 +1,7 @@
+repository = "https://github.com/JHJMK/oi-gozero-plugin"
+suggest = ["go.mod"]
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/JHJMK/oi-gozero-plugin/releases/download/v0.1.0/jamesjang.gozero-api-0.1.0.oiplugin"
+sha256 = "d58e281e8e3c3c7976488d0d6bdce826c3791ae168ca74d3ae168617365a531a"

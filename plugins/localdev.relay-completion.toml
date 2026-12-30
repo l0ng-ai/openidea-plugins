@@ -1,0 +1,6 @@
+repository = "https://github.com/sgwl163/openidea-coderelay"
+
+[[versions]]
+version = "0.1.8"
+package = "https://github.com/sgwl163/openidea-coderelay/releases/download/v0.1.8/localdev.relay-completion-0.1.8.oiplugin"
+sha256 = "b3115da59bf87e663d2a41d3e4748c8e884e08b3ebc677a28ee7e940b162641f"

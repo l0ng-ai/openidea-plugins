@@ -1,0 +1,16 @@
+repository = "https://github.com/xgd16/thread-atlas"
+
+[[versions]]
+version = "0.1.2"
+package = "https://github.com/xgd16/thread-atlas/releases/download/v0.1.2/xgd16.thread-atlas-0.1.2.oiplugin"
+sha256 = "edb37432fccdd6fda2c33e6dc512ce2920969c1dbe93078b3b2b26c793b3897e"
+
+[[versions]]
+version = "0.2.0"
+package = "https://github.com/xgd16/thread-atlas/releases/download/v0.2.0/xgd16.thread-atlas-0.2.0.oiplugin"
+sha256 = "56850c60ae8e0b6bd8f4d5a3de29de0c99ef5a585fd37d78bc3fcb99b35ade2c"
+
+[[versions]]
+version = "0.3.0"
+package = "https://github.com/xgd16/thread-atlas/releases/download/v0.3.0/xgd16.thread-atlas-0.3.0.oiplugin"
+sha256 = "e519ea4acfdf4a97ae2ca8ee59da71d0bf6a454858bc0adb428c004f406e81a4"

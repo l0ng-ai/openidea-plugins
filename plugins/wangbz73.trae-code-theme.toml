@@ -1,0 +1,6 @@
+repository = "https://github.com/wangbz73/TraeCodeTheme"
+
+[[versions]]
+version = "1.0.1"
+package = "https://github.com/wangbz73/TraeCodeTheme/releases/download/v1.0.1/wangbz73.trae-code-theme-1.0.1.oiplugin"
+sha256 = "bacee6b0d7a5b3d9d444acd046fa9371ba04cdf363f080668f1ea609f85493e1"

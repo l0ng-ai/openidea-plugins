@@ -4,3 +4,18 @@ repository = "https://github.com/MoRnan-Chen/openidea-xidl"
 version = "0.1.0"
 package = "https://github.com/MoRnan-Chen/openidea-xidl/releases/download/v0.1.0/mornan-chen.xidl-0.1.0.oiplugin"
 sha256 = "a0650fb468b1ab66672a90c4340ff1a1c9cea757e7b6672d77c30a85c11b5712"
+
+[[versions]]
+version = "0.1.1"
+package = "https://github.com/MoRnan-Chen/openidea-xidl/releases/download/v0.1.1/mornan-chen.xidl-0.1.1.oiplugin"
+sha256 = "9f77ab4953fde1d5c2c56136c70f2db030158bd7208625ac2b5e1e2778148216"
+
+[[versions]]
+version = "0.2.0"
+package = "https://github.com/MoRnan-Chen/openidea-xidl/releases/download/v0.2.0/mornan-chen.xidl-0.2.0.oiplugin"
+sha256 = "ebbf99ad34e314280bec87d295e7ec4cfe2dadd1da3566736f5f1aec70b18604"
+
+[[versions]]
+version = "0.3.0"
+package = "https://github.com/MoRnan-Chen/openidea-xidl/releases/download/v0.3.0/mornan-chen.xidl-0.3.0.oiplugin"
+sha256 = "7fe868006db4e4e22f80968c0eab1730373db676cc05eb65b26f880b771dbac9"

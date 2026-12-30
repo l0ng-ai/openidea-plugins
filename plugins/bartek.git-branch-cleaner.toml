@@ -4,3 +4,8 @@ repository = "https://github.com/bartekczyz/openidea-plugins"
 version = "0.1.4"
 package = "https://github.com/bartekczyz/git-branch-cleaner/releases/download/v0.1.4/bartek.git-branch-cleaner-0.1.4.oiplugin"
 sha256 = "e7f4c5d2ce285730babfde8db5a62ee8df311fac4acd0cab8c1944bbe5c7c24f"
+
+[[versions]]
+version = "1.0.0"
+package = "https://github.com/bartekczyz/openidea-plugins/releases/download/git-branch-cleaner-v1.0.0/bartek.git-branch-cleaner-1.0.0.oiplugin"
+sha256 = "f898fe9c3d44b0c393f0ec2349e87b5d12da9e29731a7503ece9f8c9d745fde7"

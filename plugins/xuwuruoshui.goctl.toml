@@ -1,0 +1,6 @@
+repository = "https://github.com/xuwuruoshui/openidea-goctl"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/xuwuruoshui/openidea-goctl/releases/download/v0.1.0/xuwuruoshui.goctl-0.1.0.oiplugin"
+sha256 = "95ac592fb19ebc87d43a1dc00521d76bbe3f925b38d60a7c08729612179b2162"

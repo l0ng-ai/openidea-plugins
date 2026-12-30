@@ -20,3 +20,8 @@ version = "0.2.0"
 package = "https://github.com/dengliu/openidea-gitlink/releases/download/v0.2.0/dengliu.gitlink-0.2.0.oiplugin"
 sha256 = "51bc3bb03b498a5cb5706d07155cc06d68489c923ab5ea0fd5a5a40a07ba1a7f"
 
+[[versions]]
+version = "0.2.1"
+package = "https://github.com/dengliu/openidea-gitlink/releases/download/v0.2.1/dengliu.gitlink-0.2.1.oiplugin"
+sha256 = "3350ff7bead1e938a7eefb425f39e3a606beeb3622aaa395da3542f5daabef59"
+

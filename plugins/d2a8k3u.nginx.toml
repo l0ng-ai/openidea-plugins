@@ -1,0 +1,16 @@
+repository = "https://github.com/d2a8k3u/openidea-nginx-support"
+suggest = [
+  "nginx.conf",
+  "nginx/nginx.conf",
+  "docker/nginx.conf",
+  "docker/nginx/nginx.conf",
+  "conf/nginx.conf",
+  "nginx/default.conf",
+  "docker/nginx/default.conf",
+  "nginx/conf.d/default.conf",
+]
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/d2a8k3u/openidea-nginx-support/releases/download/v0.1.0/d2a8k3u.nginx-0.1.0.oiplugin"
+sha256 = "f421cb7e43b352e5d5aa819140f52fac95bdc3fce32619ad18fa07fc743e97bd"

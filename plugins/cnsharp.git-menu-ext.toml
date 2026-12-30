@@ -4,3 +4,8 @@ repository = "https://github.com/cnsharp/git-menu-ext-openidea"
 version = "0.1.0"
 package = "https://github.com/cnsharp/git-menu-ext-openidea/releases/download/v0.1.0/cnsharp.git-menu-ext-0.1.0.oiplugin"
 sha256 = "ecd25bc31c455bf8537d3c267723375ef3838b627928ce67d89100e857aa4651"
+
+[[versions]]
+version = "0.1.2"
+package = "https://github.com/cnsharp/git-menu-ext-openidea/releases/download/v0.1.2/cnsharp.git-menu-ext-0.1.2.oiplugin"
+sha256 = "1cd4fb7f3e17ba5949bd2b11691aca428fb55a8546837fce8d3d674703a391aa"

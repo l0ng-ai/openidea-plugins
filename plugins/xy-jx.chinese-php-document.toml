@@ -96,3 +96,8 @@ sha256 = "41930474cae6e31ee4983578b982930eea0ce7474ce27c2f98e504db9c18549b"
 version = "0.6.3"
 package = "https://github.com/XY-JX/chinese-php-document-openidea/releases/download/v0.6.3/xy-jx.chinese-php-document-0.6.3.oiplugin"
 sha256 = "d24e6933f0d47ffb3cf550390859a662f55cdba0438eebc221a792d49655eae9"
+
+[[versions]]
+version = "0.6.4"
+package = "https://github.com/XY-JX/chinese-php-document-openidea/releases/download/v0.6.4/xy-jx.chinese-php-document-0.6.4.oiplugin"
+sha256 = "ff6867e6827571d046c996f821527ee33423cc7577ec9226a6691e50570e5188"

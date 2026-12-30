@@ -1,0 +1,6 @@
+repository = "https://github.com/SunsetSail/SmartIME"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/SunsetSail/SmartIME/releases/download/v0.1.0/smartime.openidea-0.1.0.oiplugin"
+sha256 = "4d384ad22c6f441ec5e8ce6f596a119bda96bf0f4453116148e7c04fdcdd8915"

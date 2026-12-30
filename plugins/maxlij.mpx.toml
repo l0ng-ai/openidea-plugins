@@ -1,0 +1,6 @@
+repository = "https://github.com/MaxLij/openidea-mpx"
+
+[[versions]]
+version = "0.1.1"
+package = "https://github.com/MaxLij/openidea-mpx/releases/download/v0.1.1/maxlij.mpx-0.1.1.oiplugin"
+sha256 = "4b42de5b34e8da55441bf3ae369f43c3edfc7fb11b612ccf4246eaaf1149a86b"

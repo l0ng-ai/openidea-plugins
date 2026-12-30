@@ -9,3 +9,8 @@ sha256 = "e09572d4792f8b51663fc42ecebeb1a97fbce6e3487a224bcca90db0d79cea66"
 version = "0.4.3"
 package = "https://github.com/guqihao-7/openidea-weread/releases/download/v0.4.3/guqihao.weread-0.4.3.oiplugin"
 sha256 = "0aeadf4536df07ba8f8aa19fa4ac8411ef5bb5154935721581db9dd5cf44448d"
+
+[[versions]]
+version = "0.4.5"
+package = "https://github.com/guqihao-7/openidea-weread/releases/download/v0.4.5/guqihao.weread-0.4.5.oiplugin"
+sha256 = "e27d5978f94256556f6d31141e1073654e872442fde7e47b94450c21abceda5f"

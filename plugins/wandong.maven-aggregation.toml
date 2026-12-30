@@ -1,0 +1,6 @@
+repository = "https://github.com/tingyu9315/openidea-maven-aggregation"
+
+[[versions]]
+version = "0.1.1"
+package = "https://github.com/tingyu9315/openidea-maven-aggregation/releases/download/v0.1.1/wandong.maven-aggregation-0.1.1.oiplugin"
+sha256 = "1efff50551a472352cfa86dfff6ea6fe6191e404cdf3fec8672500d180143fb9"

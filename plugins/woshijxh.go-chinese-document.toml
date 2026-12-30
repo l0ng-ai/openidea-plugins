@@ -29,3 +29,8 @@ sha256 = "9af4e425dd62eb6a1d73eb4fe4ef527a85c1c467158f713eab0956b2f005ef40"
 version = "0.3.1"
 package = "https://github.com/woshijxh/go-chinese-document/releases/download/v0.3.1/woshijxh.go-chinese-document-0.3.1.oiplugin"
 sha256 = "fc2641e1008e760bd5f58f2bd953fe130da9b99c5feaca8a3759ff81dbcd307a"
+
+[[versions]]
+version = "0.3.2"
+package = "https://github.com/woshijxh/go-chinese-document/releases/download/v0.3.2/woshijxh.go-chinese-document-0.3.2.oiplugin"
+sha256 = "5213c257944468c2f854c1862b684616b1718ef773509066e580ab746e46e34f"

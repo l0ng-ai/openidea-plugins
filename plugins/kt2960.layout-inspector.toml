@@ -1,0 +1,7 @@
+repository = "https://github.com/KT2960/openidea-android-layout-inspector"
+suggest = ["build.gradle", "build.gradle.kts", "settings.gradle", "settings.gradle.kts"]
+
+[[versions]]
+version = "0.1.1"
+package = "https://github.com/KT2960/openidea-android-layout-inspector/releases/download/v0.1.1/kt2960.layout-inspector-0.1.1-signed.oiplugin"
+sha256 = "99750747bd1d5297b7f3b7b80083fbe611254e7880432f683b44ca0338147733"

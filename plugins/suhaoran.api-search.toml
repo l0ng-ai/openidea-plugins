@@ -10,3 +10,8 @@ sha256 = "616bcbaea86f4b1f1927c8ac777fdb68aaa5aa9182f28e7d8d82fb4149b995d4"
 version = "0.1.2"
 package = "https://github.com/suhaoran99/openidea-api-search/releases/download/v0.1.2/suhaoran.api-search-0.1.2.oiplugin"
 sha256 = "3d3625f26be25a56fabd79ea5a96acb634296dc2c9827d938745c009ea8df08a"
+
+[[versions]]
+version = "0.1.3"
+package = "https://github.com/suhaoran99/openidea-api-search/releases/download/v0.1.3/suhaoran.api-search-0.1.3.oiplugin"
+sha256 = "47ec89df817c000e13e05dea4a0125005b90dff24c02af711be72db65c237958"

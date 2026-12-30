@@ -1,0 +1,21 @@
+repository = "https://github.com/DeoGM2911/openidea-latex"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/DeoGM2911/openidea-latex/releases/download/v0.1.0/deogm2911.latex-0.1.0.oiplugin"
+sha256 = "bb9b42f3eef7d01dafb565dfee2164af8f0d9878d1c9fbf9b20f380117885867"
+
+[[versions]]
+version = "0.2.0"
+package = "https://github.com/DeoGM2911/openidea-latex/releases/download/v0.2.0/deogm2911.latex-0.2.0.oiplugin"
+sha256 = "7587067d6a21b3613eb747590c07d593613558668286ec450675eb13e70b3ef5"
+
+[[versions]]
+version = "0.3.0"
+package = "https://github.com/DeoGM2911/openidea-latex/releases/download/v0.3.0/deogm2911.latex-0.3.0.oiplugin"
+sha256 = "383a98e9343cbbaaaaacc90aa611458ed221cc31c3d732720443ea0e18631432"
+
+[[versions]]
+version = "0.4.0"
+package = "https://github.com/DeoGM2911/openidea-latex/releases/download/v0.4.0/deogm2911.latex-0.4.0.oiplugin"
+sha256 = "affb748dc26f3ffc8b32fb53bedc0d6f5236d6e5521dd308830c8cd5cc5f6c4d"

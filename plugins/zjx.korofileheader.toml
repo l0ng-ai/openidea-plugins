@@ -1,0 +1,6 @@
+repository = "https://github.com/zijiaxing/koro-file-header"
+
+[[versions]]
+version = "0.1.2"
+package = "https://github.com/zijiaxing/koro-file-header/releases/download/v0.1.2/zjx.korofileheader-v0.1.2.oiplugin"
+sha256 = "0d7cf70e735a5155129e89eebd851a3a82dd08f12e26c73f70277acbd90f34bf"

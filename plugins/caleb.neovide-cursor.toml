@@ -9,3 +9,8 @@ sha256 = "977046319868a945ede92084fb68909f410c3075e390ce90dae4305b00497664"
 version = "0.2.4"
 package = "https://github.com/CalebCao9420/openidea-neovide-cursor/releases/download/v0.2.4/caleb.neovide-cursor-0.2.4.oiplugin"
 sha256 = "fdf8e5623a9016d32e56ed82bf74af70fc4aab1b44a3be5ed8dc5f3f6afb5d6a"
+
+[[versions]]
+version = "0.3.0"
+package = "https://github.com/CalebCao9420/openidea-neovide-cursor/releases/download/v0.3.0/caleb.neovide-cursor-0.3.0.oiplugin"
+sha256 = "81ff812dde929044aee498a7f129607ceced2ad47c7c0636608cd10f298f049b"

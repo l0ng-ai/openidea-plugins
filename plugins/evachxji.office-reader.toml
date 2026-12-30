@@ -1,0 +1,6 @@
+repository = "https://github.com/evachxji/openidea-office-reader"
+
+[[versions]]
+version = "1.0.0"
+package = "https://github.com/evachxji/openidea-office-reader/releases/download/v1.0.0/evachxji.office-reader-1.0.0.oiplugin"
+sha256 = "41983ab59f0ad1971eac1baf212afbac9d9afc69e1ca0bb09c1d55b9abef219e"

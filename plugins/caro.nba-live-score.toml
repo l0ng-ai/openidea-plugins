@@ -1,0 +1,6 @@
+repository = "https://github.com/CaroNiu/openidea-nba-live-score"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/CaroNiu/openidea-nba-live-score/releases/download/oi-v0.1.0/caro.nba-live-score-0.1.0.oiplugin"
+sha256 = "fd90dab0610e2aa3b31a3d3dc1bd3d59a85d40ee438a03d711e154492f636aa1"

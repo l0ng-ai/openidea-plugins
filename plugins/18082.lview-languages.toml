@@ -1,0 +1,6 @@
+repository = "https://github.com/18082/openidea-leaf-language"
+
+[[versions]]
+version = "0.2.0"
+package = "https://github.com/18082/openidea-leaf-language/releases/download/v0.2.0/leaf-language-0.2.0.oiplugin"
+sha256 = "a6a8e537368ac32f6a31afe73222e338aedc968517adbab4315883dac2ae559b"

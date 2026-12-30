@@ -5,3 +5,8 @@ suggest = ["app.wxss", "miniprogram/app.wxss", "weapp/app.wxss", "src/app.wxss",
 version = "0.1.0"
 package = "https://github.com/exitNA/openidea-wechat-miniprogram/releases/download/v0.1.0/wechat-miniprogram-0.1.0.oiplugin"
 sha256 = "0a0fdf673f638fde61af4a1108b907ae3c1e022839468a4a3d9f885ce990be0a"
+
+[[versions]]
+version = "0.1.1"
+package = "https://github.com/exitNA/openidea-wechat-miniprogram/releases/download/v0.1.1/wechat-miniprogram-0.1.1.oiplugin"
+sha256 = "e3ae1e1a9e1bc62651747f2c901505fd1d48be3df414d4172202e758bcf65c47"

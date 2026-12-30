@@ -1,0 +1,15 @@
+repository = "https://github.com/jackhb1999/Vetur"
+
+# Root files a Vue 2 project has; matching is exact (no globs).
+suggest = [
+  "package.json",
+  "jsconfig.json",
+  "tsconfig.json",
+  "vue.config.js",
+  "webpack.config.js",
+]
+
+[[versions]]
+version = "0.0.1"
+package = "https://github.com/jackhb1999/Vetur/releases/download/v0.0.1/jackhb1999.vetur-0.0.1.oiplugin"
+sha256 = "f5cf4b5551b0042d711e2f6d455efd7f5367ff7b1ae5feeb7c94e1803ef499ea"
