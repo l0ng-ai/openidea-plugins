@@ -4,4 +4,4 @@ suggest = [ "ansible.cfg", "site.yml", "playbook.yml", "group_vars", "host_vars"
 [[versions]]
 version = "1.1.0"
 package = "https://github.com/lfuelling/openidea-ansible-plugin/releases/download/v1.1.0/lfuelling.ansible-1.1.0.oiplugin"
-sha256 = "02a1fbda076653bd1ec323cb4283a3fb023d175e74655987a9cecb7ef757ae8e"
+sha256 = "f83fb7fc6a75b3319f2624f858ddea7b4a873b3d0ac61c7f8c440efb9576f7d2"
