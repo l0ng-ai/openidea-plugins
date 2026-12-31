@@ -1,0 +1,6 @@
+repository = "https://github.com/jackhb1999/aceJump"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/jackhb1999/aceJump/releases/download/v0.1.0/jackhb1999.acejump-0.1.0.oiplugin"
+sha256 = "87de5e837c9cf91a06d7a19263e673f53b5572a6a6949dc1674a6241405f6641"
