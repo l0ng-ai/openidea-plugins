@@ -79,3 +79,8 @@ sha256 = "db4cb43a24217c64c2b86cffe0b049f26fd0be9be42dbe305ca9f47fd30c2be0"
 version = "0.1.17"
 package = "https://github.com/springeye/kotlin-toolchain/releases/download/v0.1.17/springeye.kotlin-toolchain-0.1.17.oiplugin"
 sha256 = "73d4ef488e1f79bfffce19c1121a55f046778418b48ec5671237ecfc1e9e50cd"
+
+[[versions]]
+version = "0.1.18"
+package = "https://github.com/springeye/kotlin-toolchain/releases/download/v0.1.18/springeye.kotlin-toolchain-0.1.18.oiplugin"
+sha256 = "e4aeec339eebc13134d08ce2d02e34a26745acc8df214125894a0a4f084ee0bc"
