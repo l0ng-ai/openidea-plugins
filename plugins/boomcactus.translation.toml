@@ -16,6 +16,6 @@ package = "https://github.com/boomcactus/OpenIdea-TranslationPlugin/releases/dow
 sha256 = "e18743d1ada30254ff547b9ff8a771ecdd405623fd0a331e42af819684519c6c"
 
 [[versions]]
-version = "0.2.2"
-package = "https://github.com/boomcactus/OpenIdea-TranslationPlugin/releases/download/v0.2.2/boomcactus.translation-0.2.2.oiplugin"
-sha256 = "73770f2628c3fbffe393e8d15233fbc357924199bcc897b3b0b5ab929b52c9d8"
+version = "0.2.3"
+package = "https://github.com/boomcactus/OpenIdea-TranslationPlugin/releases/download/v0.2.3/boomcactus.translation-0.2.3.oiplugin"
+sha256 = "a064760baf2c37545441aa49c5cce77ff7ac43edcd1e89897ce1ad39e45600ca"
