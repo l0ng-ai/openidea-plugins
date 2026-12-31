@@ -28,3 +28,8 @@ sha256 = "156d9caf044ac38a125f6b5b667e70d8e5067dd7479ad76b81761f52ded2e5da"
 version = "0.0.4"
 package = "https://github.com/jackhb1999/Vetur/releases/download/v0.0.4/jackhb1999.vetur-0.0.4.oiplugin"
 sha256 = "fed28ab93205e3dff640b3ea155713c0d2f98b499b1e6127a2bc13a00d3ab866"
+
+[[versions]]
+version = "0.0.5"
+package = "https://github.com/jackhb1999/Vetur/releases/download/v0.0.5/jackhb1999.vetur-0.0.5.oiplugin"
+sha256 = "e9f4d84e0c80cec29f059f66d428eb81701359f7235f7a1dc46d11d11c03ee49"
