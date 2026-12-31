@@ -1,0 +1,7 @@
+repository = "https://github.com/Lengbumo/openidea-py-all-nav"
+suggest = ["pyproject.toml", "requirements.txt", "setup.py", "setup.cfg"]
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/Lengbumo/openidea-py-all-nav/releases/download/v0.1.0/lengbumo.python-all-navigation-0.1.0.oiplugin"
+sha256 = "10c60714590149f6bf28c087bd2811678446ba550367feea0fb3ee502ff3f247"
