@@ -4,3 +4,8 @@ repository = "https://github.com/xxkatt/fenbi-tools-rust"
 version = "0.1.0"
 package = "https://github.com/xxkatt/fenbi-tools-rust/releases/download/v0.1.0/xxkatt.fenbi-tools-0.1.0.oiplugin"
 sha256 = "75999b8201acb477b99d89076261d28f99cc96b0abbcdb4f4e815f51708c1eaf"
+
+[[versions]]
+version = "0.1.1"
+package = "https://github.com/xxkatt/fenbi-tools-rust/releases/download/v0.1.1/xxkatt.fenbi-tools-0.1.1.oiplugin"
+sha256 = "1757ed6febd85105567e3bbde9a59826abbf0f45aa3d0773c7722c0685114119"
