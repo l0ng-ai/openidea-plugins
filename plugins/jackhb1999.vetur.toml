@@ -13,3 +13,8 @@ suggest = [
 version = "0.0.1"
 package = "https://github.com/jackhb1999/Vetur/releases/download/v0.0.1/jackhb1999.vetur-0.0.1.oiplugin"
 sha256 = "f5cf4b5551b0042d711e2f6d455efd7f5367ff7b1ae5feeb7c94e1803ef499ea"
+
+[[versions]]
+version = "0.0.2"
+package = "https://github.com/jackhb1999/Vetur/releases/download/v0.0.2/jackhb1999.vetur-0.0.2.oiplugin"
+sha256 = "0ab66d1f092a12c0ba521f10f61469301960a2bd9f947b4cf220ee94ba750133"
