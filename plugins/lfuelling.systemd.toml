@@ -2,6 +2,6 @@ repository = "https://github.com/lfuelling/openidea-systemd-plugin"
 suggest = [ "systemd", "units", "etc/systemd/system", "usr/lib/systemd/system", "lib/systemd/system", "etc/systemd/network", "usr/lib/systemd/network", "lib/systemd/network" ]
 
 [[versions]]
-version = "1.0.0"
-package = "https://github.com/lfuelling/openidea-systemd-plugin/releases/download/v1.0.0/lfuelling.systemd-1.0.0.oiplugin"
-sha256 = "3675e8f1c6c87cb9dfa32cd67d8cf67a1eaf42294f4bea603be21aad2afcc9ee"
+version = "1.0.1"
+package = "https://github.com/lfuelling/openidea-systemd-plugin/releases/download/v1.0.1/lfuelling.systemd-1.0.1.oiplugin"
+sha256 = "655ac52a1a9b3dc3801cf89931a660d042e83c9fbcb5b9c5fc721d5c2c82e3ae"
