@@ -5,3 +5,8 @@ suggest = ["go.mod"]
 version = "0.1.0"
 package = "https://github.com/JHJMK/oi-gozero-plugin/releases/download/v0.1.0/jamesjang.gozero-api-0.1.0.oiplugin"
 sha256 = "d58e281e8e3c3c7976488d0d6bdce826c3791ae168ca74d3ae168617365a531a"
+
+[[versions]]
+version = "0.2.0"
+package = "https://github.com/JHJMK/oi-gozero-plugin/releases/download/v0.2.0/jamesjang.gozero-api-0.2.0.oiplugin"
+sha256 = "3cca234ec6f5912380bf45644552834cd235bd527f6905bd69ff955239799d5b"
