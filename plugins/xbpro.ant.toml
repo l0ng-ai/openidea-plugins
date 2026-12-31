@@ -1,0 +1,7 @@
+repository = "https://github.com/fangpeng0011/openidea-ant"
+suggest = ["build.xml", "ant.xml", "build-ant.xml", "build-idea.xml", ".idea/ant.xml"]
+
+[[versions]]
+version = "0.1.4"
+package = "https://github.com/fangpeng0011/openidea-ant/releases/download/v0.1.4/xbpro.ant-0.1.4.oiplugin"
+sha256 = "e29c1ee099b56521dedcef4576a816c3852a2d66a0495fa6f185ff5f26c7d53b"
