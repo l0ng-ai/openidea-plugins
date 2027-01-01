@@ -1,0 +1,7 @@
+repository = "https://github.com/d2a8k3u/openidea-key-promoter"
+suggest = [".idea"]
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/d2a8k3u/openidea-key-promoter/releases/download/v0.1.0/d2a8k3u.key-promoter-0.1.0.oiplugin"
+sha256 = "cd9189b88eaf6b0f4509a7afbbe3dca6a418b4716b52a9b9b649556faf0c8141"
