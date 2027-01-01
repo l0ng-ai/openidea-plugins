@@ -15,3 +15,8 @@ sha256 = "8dc70cff96b2b0f652fc43cb4280c0000c8a7f271146ddc2a8fff439c40c8ab4"
 version = "0.9.2"
 package = "https://github.com/sj96/gauge-open-idea-plugin/releases/download/v0.9.2/sj96.gauge-0.9.2.oiplugin"
 sha256 = "8b26d188532fe7eb0cd570c9dfd43672092bb1a1d1af7710e2a2a90abd67ef36"
+
+[[versions]]
+version = "0.9.3"
+package = "https://github.com/sj96/gauge-open-idea-plugin/releases/download/v0.9.3/sj96.gauge-0.9.3.oiplugin"
+sha256 = "c20a3de15c091d3a8b84708c11c5a74fe0531f8955a5eb20afb0ba6c46821b77"
