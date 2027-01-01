@@ -1,0 +1,6 @@
+repository = "https://github.com/maicol07/openidea-multiplatform-project-view"
+
+[[versions]]
+version = "0.5.0"
+package = "https://github.com/maicol07/openidea-multiplatform-project-view/releases/download/v0.5.0/maicol07.multiplatform-project-view-0.5.0.oiplugin"
+sha256 = "dc75e2f6ab3e325f15cac223d375f5725b6e845efe0da1beb0c726bcdf93d1d7"
