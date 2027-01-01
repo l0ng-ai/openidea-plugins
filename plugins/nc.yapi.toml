@@ -40,3 +40,8 @@ sha256 = "3a6fd7d8e33855228e488ccd230f9e69ae9a77632156e2931211d8e254ccc306"
 version = "0.2.7"
 package = "https://github.com/qiany-sui/openidea-yapi/releases/download/v0.2.7/nc.yapi-0.2.7.oiplugin"
 sha256 = "d6a18e132c0b6c4283954f16a0a65695c0634733417a2ee93a6b4e3349166008"
+
+[[versions]]
+version = "0.2.8"
+package = "https://github.com/qiany-sui/openidea-yapi/releases/download/v0.2.8/nc.yapi-0.2.8.oiplugin"
+sha256 = "e3669aec5bf14501c49e4622f4739450a079d203092653141a988091cf650ba5"
