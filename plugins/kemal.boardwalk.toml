@@ -1,0 +1,6 @@
+repository = "https://github.com/kemalbastak/boardwalk"
+
+[[versions]]
+version = "1.2.0"
+package = "https://github.com/kemalbastak/boardwalk/releases/download/v1.2.0/kemal.boardwalk-1.2.0.oiplugin"
+sha256 = "143b5b8cacdb2465629eb0780d6c7608d34f7277b95fd648e09236d01eea598f"
