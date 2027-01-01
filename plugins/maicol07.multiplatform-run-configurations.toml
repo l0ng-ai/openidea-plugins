@@ -1,0 +1,6 @@
+repository = "https://github.com/maicol07/openidea-multiplatform-run-configurations"
+
+[[versions]]
+version = "0.2.0"
+package = "https://github.com/maicol07/openidea-multiplatform-run-configurations/releases/download/v0.2.0/maicol07.multiplatform-run-configurations-0.2.0.oiplugin"
+sha256 = "2f9bcac0e09b577ef2a222e7ceeb6b287e56ad3c4ff75f014925da084ff7dafd"
