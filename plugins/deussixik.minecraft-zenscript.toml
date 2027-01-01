@@ -1,0 +1,7 @@
+repository = "https://github.com/DeusSixik/openidea-CraftTweaker-ZenScript"
+suggest = ["scripts/.probe/index.json", "minecraft/scripts/.probe/index.json", ".minecraft/scripts/.probe/index.json", "run/scripts/.probe/index.json"]
+
+[[versions]]
+version = "0.9.1"
+package = "https://github.com/DeusSixik/openidea-CraftTweaker-ZenScript/releases/download/0.9.1/deussixik.minecraft-zenscript-0.9.1.oiplugin"
+sha256 = "8b7350ddddfb93e9a0686c406cb3e882061e92d5f4fa4ae63d7c42f69241817d"
