@@ -1,13 +1,7 @@
 repository = "https://github.com/jackhb1999/Vetur"
 
-# Root files a Vue 2 project has; matching is exact (no globs).
-suggest = [
-  "package.json",
-  "jsconfig.json",
-  "tsconfig.json",
-  "vue.config.js",
-  "webpack.config.js",
-]
+# Suggest the plugin in Vue CLI / webpack projects; matching is exact (no globs).
+suggest = ["vue.config.js"]
 
 [[versions]]
 version = "0.0.1"
@@ -38,3 +32,8 @@ sha256 = "e9f4d84e0c80cec29f059f66d428eb81701359f7235f7a1dc46d11d11c03ee49"
 version = "0.0.6"
 package = "https://github.com/jackhb1999/Vetur/releases/download/v0.0.6/jackhb1999.vetur-0.0.6.oiplugin"
 sha256 = "f7851cd73643a43672bc09e70e197deb975fcf5b41675d513e68e328d3737ab1"
+
+[[versions]]
+version = "0.0.7"
+package = "https://github.com/jackhb1999/Vetur/releases/download/v0.0.7/jackhb1999.vetur-0.0.7.oiplugin"
+sha256 = "560a02b3f6d81fc7fa28f82b17620511bf0f8f6c6d7e20b62d332fdc0dda2086"
