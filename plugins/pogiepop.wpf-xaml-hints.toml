@@ -11,7 +11,6 @@ version = "0.2.0"
 package = "https://github.com/PogiePop/openidea-wpf-xaml/releases/download/v0.2.0/pogiepop.wpf-xaml-hints-0.2.0.oiplugin"
 sha256 = "adc079eac83b4a83ac03d0cbf9a1ab8d56fa01805bb9a708bfb17a6b71a4d2d2"
 
-
 [[versions]]
 version = "0.3.0"
 package = "https://github.com/PogiePop/openidea-wpf-xaml/releases/download/v0.3.0/pogiepop.wpf-xaml-hints-0.3.0.oiplugin"
