@@ -1,0 +1,6 @@
+repository = "https://github.com/mariusbertram/openidea-devspaces"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/mariusbertram/openidea-devspaces/releases/download/v0.1.0/mariusbertram.devspaces-0.1.0.oiplugin"
+sha256 = "2a39d756ca1328cd3cb649e4333482d8dea42b9b66bfa9783881d28619aa520b"

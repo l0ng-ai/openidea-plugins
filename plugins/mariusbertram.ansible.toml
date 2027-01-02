@@ -1,0 +1,7 @@
+repository = "https://github.com/mariusbertram/openidea-ansible"
+suggest = ["ansible.cfg"]
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/mariusbertram/openidea-ansible/releases/download/v0.1.0/mariusbertram.ansible-0.1.0.oiplugin"
+sha256 = "8659d17610e19e2aa7a6ad8dacfa826d371c0d4b7de3553054dcae43d4a39c29"
