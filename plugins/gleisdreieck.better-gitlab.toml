@@ -35,3 +35,8 @@ sha256 = "eb368e718f002999b3b90e3b9596894b83c3a210a9623d046a31220858285dfb"
 version = "1.0.6"
 package = "https://github.com/siriusfreak/better-gitlab/releases/download/v1.0.6/gleisdreieck.better-gitlab-1.0.6.oiplugin"
 sha256 = "3c27d06738b818161eb8059d679569ccc1b19e2650dbaca42a7ff31c34c0c1b4"
+
+[[versions]]
+version = "1.1.0"
+package = "https://github.com/siriusfreak/better-gitlab/releases/download/v1.1.0/gleisdreieck.better-gitlab-1.1.0.oiplugin"
+sha256 = "b025f89ea6f9da61d95540a51a22a1bd4a4d5e6934e791c8a6b274705fb8a217"
