@@ -1,12 +1,5 @@
-repository = "https://github.com/PogiePop/openidea-wpf-xaml"
-suggest = ["App.xaml", "MainWindow.xaml"]
 
 [[versions]]
-version = "0.1.0"
-package = "https://github.com/PogiePop/openidea-wpf-xaml/releases/download/v0.1.0/pogiepop.wpf-xaml-hints-0.1.0.oiplugin"
-sha256 = "aea8e8e0821693711f897a9c8b5fd2b8607300572bb85343c5f582edcd22ef7d"
-
-[[versions]]
-version = "0.2.0"
-package = "https://github.com/PogiePop/openidea-wpf-xaml/releases/download/v0.2.0/pogiepop.wpf-xaml-hints-0.2.0.oiplugin"
-sha256 = "adc079eac83b4a83ac03d0cbf9a1ab8d56fa01805bb9a708bfb17a6b71a4d2d2"
+version = "0.3.0"
+package = "https://github.com/PogiePop/openidea-wpf-xaml/releases/download/v0.3.0/pogiepop.wpf-xaml-hints-0.3.0.oiplugin"
+sha256 = "b2227d64390473fe093d6f31dbf9bbb1edb3294c9003bd9b0cda2d69e7c74963"
