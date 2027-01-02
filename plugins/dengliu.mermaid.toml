@@ -1,0 +1,6 @@
+repository = "https://github.com/dengliu/openidea-mermaid"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/dengliu/openidea-mermaid/releases/download/v0.1.0/dengliu.mermaid-0.1.0.oiplugin"
+sha256 = "30eebe9b8085d35b56b2b193eb7e752fbbefe887b742b7d6ea5d5dc38cab972a"
