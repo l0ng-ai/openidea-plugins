@@ -9,3 +9,8 @@ sha256 = "04218644797f0085b4e742745a0d213af375f846a981d01c50fc563ac0146ddb"
 version = "0.2.1"
 package = "https://github.com/d2a8k3u/carrot-theme/releases/download/v0.2.1/d2a8k3u.carrot-0.2.1.oiplugin"
 sha256 = "a8a2487ff1e73a2fa44aca1f27e0e9a8a54f6e20f2adce196d4131b804cc4a90"
+
+[[versions]]
+version = "0.2.2"
+package = "https://github.com/d2a8k3u/carrot-theme/releases/download/v0.2.2/d2a8k3u.carrot-0.2.2.oiplugin"
+sha256 = "a8bece47141c413ba94d463b73b622635ef22311ceeb7d9b75fe4ba046e66921"
