@@ -1,0 +1,7 @@
+repository = "https://github.com/luyanfeng/myhope-sync-openidea-plugin"
+suggest = ["pom.xml", "build.gradle", "build.gradle.kts"]
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/luyanfeng/myhope-sync-openidea-plugin/releases/download/v0.1.0/luyanfeng.myhope-sync-0.1.0.oiplugin"
+sha256 = "73593b918fba80ac615b13adf98d19caf5ffee7c3e630f6f85e5b1c479ba7f33"
