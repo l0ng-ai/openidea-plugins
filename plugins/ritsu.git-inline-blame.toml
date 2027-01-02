@@ -1,4 +1,13 @@
-repository = "https://gitee.com/ralfsqual/openidea-git-inline-blame"
+repository = "https://github.com/ralfsqual/openidea-git-inline-blame"
+
+[[versions]]
+version = "0.1.5"
+package = "https://github.com/ralfsqual/openidea-git-inline-blame/releases/download/v0.1.5/ritsu.git-inline-blame-0.1.5.oiplugin"
+sha256 = "af3f08476d5cf5bc2a3ef940a8127b1117f83a6ae65d5f7db95773bea771086e"
+[[versions]]
+version = "0.1.4"
+package = "https://github.com/ralfsqual/openidea-git-inline-blame/releases/download/v0.1.4/ritsu.git-inline-blame-0.1.4.oiplugin"
+sha256 = "e5b22b65410bc7f85a4b67e82da94d525ef39e892d557cc472b4c9ac195ce0b7"
 
 [[versions]]
 version = "0.1.3"
