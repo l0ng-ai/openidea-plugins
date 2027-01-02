@@ -5,3 +5,8 @@ suggest = ["ansible.cfg"]
 version = "0.1.0"
 package = "https://github.com/mariusbertram/openidea-ansible/releases/download/v0.1.0/mariusbertram.ansible-0.1.0.oiplugin"
 sha256 = "8659d17610e19e2aa7a6ad8dacfa826d371c0d4b7de3553054dcae43d4a39c29"
+
+[[versions]]
+version = "0.1.1"
+package = "https://github.com/mariusbertram/openidea-ansible/releases/download/v0.1.1/mariusbertram.ansible-0.1.1.oiplugin"
+sha256 = "f439f942b9ebf87813135aaa19a612de05eca253e91e45c24281e79b952cbd9c"
