@@ -34,3 +34,7 @@ sha256 = "6ce505669d47374737ee18b0c031a5247d941c2e007f9120b3366e04dfc13b50"
 version = "0.6.1"
 package = "https://github.com/PogiePop/openidea-wpf-xaml/releases/download/v0.6.1/pogiepop.wpf-xaml-hints-0.6.1.oiplugin"
 sha256 = "d38d300b1c3e6650ce716d44801533c39a807336476018e65c9b133ba2c49d84"
+[[versions]]
+version = "0.6.2"
+package = "https://github.com/PogiePop/openidea-wpf-xaml/releases/download/v0.6.2/pogiepop.wpf-xaml-hints-0.6.2.oiplugin"
+sha256 = "ba6e8e8f8d81a356b64bb3b0ec9cf3290b57e18975cce4ffd8799e87711fc861"
