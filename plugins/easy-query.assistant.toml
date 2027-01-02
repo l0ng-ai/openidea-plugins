@@ -1,0 +1,6 @@
+repository = "https://github.com/xuejmnet/eq-oi-plugin"
+
+[[versions]]
+version = "1.0.0"
+package = "https://github.com/xuejmnet/eq-oi-plugin/releases/download/v1.0.0/easy-query.assistant-1.0.0.oiplugin"
+sha256 = "e98e4feb5a6c7c21351159d3ce4de630f0a303023fb52d0ed15602d40e18e478"
